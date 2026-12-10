@@ -1,5 +1,5 @@
 {
- "taranma": "2026-12-09T16:52",
+ "taranma": "2026-12-10T07:26",
  "surum": "0.4",
  "iller": [
   {
@@ -132,7 +132,7 @@
    "il": "Çanakkale",
    "durum": "ok",
    "host": "canakkale.tsf.org.tr",
-   "adet": 1
+   "adet": 0
   },
   {
    "il": "Çankırı",
@@ -174,7 +174,7 @@
    "il": "Elazığ",
    "durum": "ok",
    "host": "elazig.tsf.org.tr",
-   "adet": 4
+   "adet": 8
   },
   {
    "il": "Erzincan",
@@ -186,7 +186,7 @@
    "il": "Erzurum",
    "durum": "ok",
    "host": "erzurum.tsf.org.tr",
-   "adet": 1
+   "adet": 2
   },
   {
    "il": "Eskişehir",
@@ -300,7 +300,7 @@
    "il": "Kırklareli",
    "durum": "ok",
    "host": "kirklareli.tsf.org.tr",
-   "adet": 1
+   "adet": 3
   },
   {
    "il": "Kırşehir",
@@ -414,7 +414,7 @@
    "il": "Sinop",
    "durum": "ok",
    "host": "sinop.tsf.org.tr",
-   "adet": 1
+   "adet": 0
   },
   {
    "il": "Sivas",
@@ -1917,6 +1917,27 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Balıkesir",
+   "name": "TÜRKİYE KUPASI BALIKESİR SATRANÇ İL BİRİNCİLİĞİ TURNUVASI",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://balikesir.tsf.org.tr/satranc-haberleri/988-tuerkiye-kupasi-balikesir-satranc-il-birinciligi-turnuvasi",
+   "kaynak": "site",
+   "kaynak_metin": "TÜRKİYE KUPASI BALIKESİR SATRANÇ İL BİRİNCİLİĞİ TURNUVASI TÜRKİYE KUPASI BALIKESİR SATRANÇ İL BİRİNCİLİĞİ TURNUVASI Turnuva TÜRKİYE KUPASI BALIKESİR SATRANÇ İL BİRİNCİLİĞİ Organizasyon BALIKESİR GSHİM & BALIKESİR TSF İL TEMSİLCİLİĞİ Turnuva Tarihi 01-03 OCAK 2027 CUMA-CUMARTESİ-PAZAR Turnuva Yeri YASEMİN ADAR SPOR KOMPLEKSİ SATRANÇ SALONU Kategoriler AÇIK KATEGORİ Kontenjan Sınır yok Tempo 45' + 30\" Eklemeli Tempo Tur Sayısı Katılımcı Sayısına Göre YARIŞMA YÖNERGESİ Başvuru Şartları 2020 ve önce"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Balıkesir",
    "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1.GELENEKSEL SATRANÇ TURNUVASI",
    "start": "2026-12-10",
    "end": "2026-12-10",
@@ -2082,9 +2103,29 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Balıkesir",
+   "name": "KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://balikesir.tsf.org.tr/satranc-haberleri",
+   "kaynak": "site",
+   "kaynak_metin": "KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ Satranç Haberleri TÜRKİYE KUPASI BALIKESİR SATRANÇ İL BİRİNCİLİĞİ TURNUVASI Turnuva TÜRKİYE KUPASI BALIKESİR SATRANÇ İL BİRİNCİLİĞİ Organizasyon BALIKESİR GSHİM & BALIKESİR TSF İL TEMSİLCİLİĞİ Turnuva Tarihi 01-03 OCAK 2027 CUMA-CUMARTESİ-PAZAR Turnuva Yeri YASEMİN ADAR SPOR KOMPLEKSİ SATRANÇ SALONU Kategoriler AÇIK KATEGORİ Kontenjan Sınır yok Tempo 45' + 30\" Eklemeli Tempo Tur Sayısı Katılımcı Sayısına Göre YARIŞMA YÖNERGESİ Başvuru Şartları 2020 ve ön"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Balıkesir",
    "name": "EMEKTARLAR BALIKESİR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
    "status": "a",
    "reyting_turu": null,
    "sections": [
@@ -2095,47 +2136,7 @@
    ],
    "url": "https://balikesir.tsf.org.tr/satranc-haberleri",
    "kaynak": "site",
-   "kaynak_metin": "EMEKTARLAR BALIKESİR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI Satranç Haberleri KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ Turnuva KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ Organizasyon BALIKESİR GSHİM & BALIKESİR TSF İL TEMSİLCİLİĞİ Turnuva Tarihi 19-20 ARALIK 2026 CUMARTESİ-PAZAR Turnuva Yeri YASEMİN ADAR SPOR KOMPLEKSİ SATRANÇ SALONU Kategoriler Açık Kategori Kontenjan Sınır bulunmamaktadır. Tempo 45' + 30\" Eklemeli Tempo Tur Sayısı Katılımcı Sayısına Göre Belirlenir. YARIŞMA YÖNERGESİ Başvuru Şartlar"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Balıkesir",
-   "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1.GELENEKSEL SATRANÇ TURNUVASI",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://balikesir.tsf.org.tr/satranc-haberleri",
-   "kaynak": "site",
-   "kaynak_metin": "ÖZEL EDREMİT GİRNE KOLEJİ 1.GELENEKSEL SATRANÇ TURNUVASI Satranç Haberleri KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ Turnuva KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ Organizasyon BALIKESİR GSHİM & BALIKESİR TSF İL TEMSİLCİLİĞİ Turnuva Tarihi 19-20 ARALIK 2026 CUMARTESİ-PAZAR Turnuva Yeri YASEMİN ADAR SPOR KOMPLEKSİ SATRANÇ SALONU Kategoriler Açık Kategori Kontenjan Sınır bulunmamaktadır. Tempo 45' + 30\" Eklemeli Tempo Tur Sayısı Katılımcı Sayısına Göre Belirlenir. YARIŞMA YÖNERGESİ Başvuru Şart"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Balıkesir",
-   "name": "2026 Dünya Emektarlar Satranç Şampiyonası Sona Erdi!",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://balikesir.tsf.org.tr/satranc-haberleri",
-   "kaynak": "site",
-   "kaynak_metin": "2026 Dünya Emektarlar Satranç Şampiyonası Sona Erdi! Satranç Haberleri KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ Turnuva KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ Organizasyon BALIKESİR GSHİM & BALIKESİR TSF İL TEMSİLCİLİĞİ Turnuva Tarihi 19-20 ARALIK 2026 CUMARTESİ-PAZAR Turnuva Yeri YASEMİN ADAR SPOR KOMPLEKSİ SATRANÇ SALONU Kategoriler Açık Kategori Kontenjan Sınır bulunmamaktadır. Tempo 45' + 30\" Eklemeli Tempo Tur Sayısı Katılımcı Sayısına Göre Belirlenir. YARIŞMA YÖNERGESİ Başvuru Şartları"
+   "kaynak_metin": "EMEKTARLAR BALIKESİR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI Satranç Haberleri TÜRKİYE KUPASI BALIKESİR SATRANÇ İL BİRİNCİLİĞİ TURNUVASI Turnuva TÜRKİYE KUPASI BALIKESİR SATRANÇ İL BİRİNCİLİĞİ Organizasyon BALIKESİR GSHİM & BALIKESİR TSF İL TEMSİLCİLİĞİ Turnuva Tarihi 01-03 OCAK 2027 CUMA-CUMARTESİ-PAZAR Turnuva Yeri YASEMİN ADAR SPOR KOMPLEKSİ SATRANÇ SALONU Kategoriler AÇIK KATEGORİ Kontenjan Sınır yok Tempo 45' + 30\" Eklemeli Tempo Tur Sayısı Katılımcı Sayısına Göre YARIŞMA YÖNERGESİ Başvuru Şartlar"
   },
   {
    "c": "TR",
@@ -2436,7 +2437,7 @@
    ],
    "url": "https://bolu.tsf.org.tr/",
    "kaynak": "site",
-   "kaynak_metin": "2026 Türkiye Küçükler ve Yıldızlar İl Birinciliği Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Bolu İl Birinciliği 12-13 Aralık 2026 Tarihlerinde Bolu Satranç Salonunda ( Yedigöller Gençlik Merkezi Konum İçin Tıklayınız... ) Yapılacaktır. Turnuvamız 7-18 Yaş Arası Sporcuların Kız - Erkek Ayrı Ayrı Kendi Yaş Kategorisinde Toplam 24 Kategoride Gerçekleşecektir. Aşağıdaki Linklerden Yönergeleri Dikkatlice Okuyarak Kayıt Olabilirsiniz. Son Başvuru 11 Aralık 2026 Saat: 17:00 dır. Aşağıda 07.12.2"
+   "kaynak_metin": "2026 Türkiye Küçükler ve Yıldızlar İl Birinciliği Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Bolu İl Birinciliği 12-13 Aralık 2026 Tarihlerinde Bolu Satranç Salonunda ( Yedigöller Gençlik Merkezi Konum İçin Tıklayınız... ) Yapılacaktır. Turnuvamız 7-18 Yaş Arası Sporcuların Kız - Erkek Ayrı Ayrı Kendi Yaş Kategorisinde Toplam 24 Kategoride Gerçekleşecektir. Aşağıdaki Linklerden Yönergeleri Dikkatlice Okuyarak Kayıt Olabilirsiniz. Son Başvuru 11 Aralık 2026 Saat: 17:00 dır. Aşağıda 09.12.2"
   },
   {
    "c": "TR",
@@ -2538,27 +2539,6 @@
    "url": "https://bursa.tsf.org.tr/turnuvaduyurulari/1979-2026-tuerkiye-hzl-ve-yldrm-satranc-sampiyonas",
    "kaynak": "site",
    "kaynak_metin": "2026 Türkiye Hızlı ve Yıldırım Satranç Şampiyonası 2026 Türkiye Hızlı ve Yıldırım Satranç Şampiyonası Yarışma Yönergeleri Turnuva 2026 Türkiye Hızlı ve Yıldırım Satranç Şampiyonası Organizasyon Türkiye Satranç Federasyonu & Bursa Yıldırım Belediyesi Turnuva Tarihi 18 Aralık 2026 Cuma - 20 Aralık 2026 Pazar Turnuva Yeri Naim Süleymanoğlu Spor Kompleksi (Yiğitler M. Ankara Yolu C. No:636/A PK:16300 Yıldırım/Bursa) Başvuru Formu Başvuru Yapmak İçin Tıklayın < Önceki Sonraki >"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Çanakkale",
-   "name": "ELLE CAFE MİNİKLER SATRANÇ ŞENLİĞİ",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://canakkale.tsf.org.tr/",
-   "kaynak": "site",
-   "kaynak_metin": "ELLE CAFE MİNİKLER SATRANÇ ŞENLİĞİ Minikler satranç etkinliğine lisans çıkmaması nedeniyle turnuva kayıt bölümünden kayıt olamayan sporcular turnuva direktörü ile iletişime geçerek başvuru yapabilirler. (Turnuva Direktörü Atilla Aksoy 05304620684) Tüm katılımcılara Monkey Jungle oyun alanında geçerli 30 dk. süreli giriş kartı verilecektir. Turnuva ELLE CAFE MİNİKLER SATRANÇ ŞENLİĞİ Organizasyon ELLE CAFE & DORUK SATRANÇ SPOR KULÜBÜ Turnuva Tarihi 1.GRUP 12 ARALIK 2026 2.GRUP 13 ARALIK 2026 Turnu"
   },
   {
    "c": "TR",
@@ -3278,9 +3258,51 @@
      "age": true
     }
    ],
-   "url": "https://elazig.tsf.org.tr/satranc-haberleri/677-elazig-kuecuekler-il-birinciligi-satranc-turnuvasi-7",
+   "url": "https://elazig.tsf.org.tr/satranc-haberleri/681-elazig-kuecuekler-il-birinciligi-satranc-turnuvasi-8",
    "kaynak": "site",
    "kaynak_metin": "2026-2027 ELAZIĞ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI (13-18 YAŞ) 2026-2027 ELAZIĞ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI (13-18 YAŞ) Elazığ Yıldızlar İl Birinciliği (2009-2014 Yılları ve Arası Doğan Sporcular) Satranç Turnuvası 19-20 Aralık 2026 tarihlerinde Elazığ Atatürk Stadyumu Satranç Salonunda gerçekleştirilecektir. Turnuvaya Gençlik ve Spor İl/İlçe Müdürlükleri tarafından düzenlenen TSF lisansına sahip, 2026-2027 yılı vizesi yapılmış 2009-2014 yılları ve arasında doğan T.C. vat"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Elazığ",
+   "name": "ENGELLİLER HAFTASI HIZLI SATRANÇ TURNUVASI",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://elazig.tsf.org.tr/satranc-haberleri/680-sporokullarihizlisatrancturnuvasi-6",
+   "kaynak": "site",
+   "kaynak_metin": "ENGELLİLER HAFTASI HIZLI SATRANÇ TURNUVASI ENGELLİLER HAFTASI HIZLI SATRANÇ TURNUVASI Engelliler Haftası Hızlı Satranç Turnuvası 27 Aralık 2026 Pazar günü Elazığ Atatürk Stadyumu Satranç Salonunda yapılacaktır. 10 dakika + 5 saniye eklemeli tempo ile tek kategoride oynanacak olan turnuda i lk beş dereceyi elde eden sporculara madalya verilecektir. Turnuvaya katılan tüm sporculara başarılar dileriz. YÖNERGE TURNUVA KAYIT Bizi İnstagramdan , X hesabımızdan veya whatsapp kanalımızdan takip edebilir"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Elazığ",
+   "name": "2027 TÜRKİYE KUPASI ELAZIĞ İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://elazig.tsf.org.tr/satranc-haberleri/679-2026-tuerkiye-kupasi-elazig-il-birinciligi-satranc-turnuvasi-4",
+   "kaynak": "site",
+   "kaynak_metin": "2027 TÜRKİYE KUPASI ELAZIĞ İL BİRİNCİLİĞİ SATRANÇ TURNUVASI 2027 TÜRKİYE KUPASI ELAZIĞ İL BİRİNCİLİĞİ SATRANÇ TURNUVASI 2027 Türkiye Kupası Elazığ İl Birinciliği Satranç Turnuvası 08-09-10 Ocak 2027 tarihlerinde Elazığ Atatürk Stadyumu Satranç Salonunda yapılacaktır. Turnuvaya Gençlik ve Spor İl / İlçe Müdürlükleri tarafından düzenlenen TSF lisansına sahip, 2026-2027 yılı vizesi yapılmış 2020 ve önceki yıllarda doğan T.C. vatandaşı sporcular katılabilirler. Turnuva tek kategoride düzenlenecektir"
   },
   {
    "c": "TR",
@@ -3343,6 +3365,46 @@
    "url": "https://elazig.tsf.org.tr/satranc-haberleri/638-okul-sporlar-satranc-elazg-13",
    "kaynak": "site",
    "kaynak_metin": "2025-2026 ÖĞRETİM YILI ELAZIĞ OKUL SPORLARI SATRANÇ TURNUVALARI 2025-2026 ÖĞRETİM YILI ELAZIĞ OKUL SPORLARI SATRANÇ TURNUVALARI Gençlik ve Spor İl Müdürlüğümüzün 2025-2026 Eğitim Öğ retim Yılı Okul Sporları faaliyetleri kapsamında, TSF Elazığ İl Temsilciliği tarafından düzenlenecek olan Okul Sporları S atranç Turnuvaları 17-27 Şubat tarihlerinde Elazığ Atatürk Stadyumu Satranç Salonunda yapılacaktır. Turnuva toplam 10 kategoride gerçekleştirilecektir. Turnuvaya kayıtlarınızı aşağıda bulunan ilgi"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Elazığ",
+   "name": "ENGELLİLER HAFTASI HIZLI SATRANÇ TURNUVASI",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "status": "a",
+   "reyting_turu": "ELO",
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://elazig.tsf.org.tr/satranc-haberleri",
+   "kaynak": "site",
+   "kaynak_metin": "ENGELLİLER HAFTASI HIZLI SATRANÇ TURNUVASI Satranç Haberleri 2026-2027 ELAZIĞ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI (13-18 YAŞ) Elazığ Yıldızlar İl Birinciliği (2009-2014 Yılları ve Arası Doğan Sporcular) Satranç Turnuvası 19-20 Aralık 2026 tarihlerinde Elazığ Atatürk Stadyumu Satranç Salonunda gerçekleştirilecektir. Turnuvaya Gençlik ve Spor İl/İlçe Müdürlükleri tarafından düzenlenen TSF lisansına sahip, 2026-2027 yılı vizesi yapılmış 2009-2014 yılları ve arasında doğan T.C. vatandaşı olan"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Elazığ",
+   "name": "2027 TÜRKİYE KUPASI ELAZIĞ İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "status": "a",
+   "reyting_turu": "ELO",
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://elazig.tsf.org.tr/satranc-haberleri",
+   "kaynak": "site",
+   "kaynak_metin": "2027 TÜRKİYE KUPASI ELAZIĞ İL BİRİNCİLİĞİ SATRANÇ TURNUVASI Satranç Haberleri 2026-2027 ELAZIĞ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI (13-18 YAŞ) Elazığ Yıldızlar İl Birinciliği (2009-2014 Yılları ve Arası Doğan Sporcular) Satranç Turnuvası 19-20 Aralık 2026 tarihlerinde Elazığ Atatürk Stadyumu Satranç Salonunda gerçekleştirilecektir. Turnuvaya Gençlik ve Spor İl/İlçe Müdürlükleri tarafından düzenlenen TSF lisansına sahip, 2026-2027 yılı vizesi yapılmış 2009-2014 yılları ve arasında doğan T."
   },
   {
    "c": "TR",
@@ -3449,9 +3511,29 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Erzurum",
+   "name": "YILDIZLAR(13-18 YAŞ) ERZURUM SATRANÇ İL BİRİNCİLİĞİ 2027",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://erzurum.tsf.org.tr/",
+   "kaynak": "site",
+   "kaynak_metin": "YILDIZLAR(13-18 YAŞ) ERZURUM SATRANÇ İL BİRİNCİLİĞİ 2027 Yıldızlar (13-18 Yaş) Satranç Erzurum İl Birinciliği Turnuvası, 19–20 Aralık 2026 tarihlerinde Yakutiye’de gerçekleştirilecektir. TURNUVA BİLGİLERİ * Turnuva Tarihi: 19–20 Aralık 2026 * Turnuva Yeri: Yakutiye Buz Hokeyi Antrenman Binası Satranç Salonu * Son Başvuru: 18 Aralık 2026 Cuma, saat 17.00 * Kategori: 12 Kategoride düzenlenecektir. * Sistem: Bireysel İsviçre Sistemi * Tur Sayısı: 7 Tur * Düşünme Süresi: 45 dakika + hamle başına 30 "
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Erzurum",
    "name": "♟️ TÜRKİYE KUPASI SATRANÇ ERZURUM İL BİRİNCİLİĞİ",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
    "status": "a",
    "reyting_turu": null,
    "sections": [
@@ -3462,7 +3544,7 @@
    ],
    "url": "https://erzurum.tsf.org.tr/satranc-haberleri",
    "kaynak": "site",
-   "kaynak_metin": "♟️ TÜRKİYE KUPASI SATRANÇ ERZURUM İL BİRİNCİLİĞİ Satranç Haberleri ♟️ TÜRKİYE KUPASI SATRANÇ ERZURUM İL BİRİNCİLİĞİ Erzurum’da satranç heyecanı başlıyor! Türkiye Kupası Satranç Erzurum İl Birinciliği Turnuvası, 12–13 Aralık 2026 tarihlerinde Yakutiye’de gerçekleştirilecektir. Strateji, sabır ve zekânın buluşacağı bu önemli organizasyonda tüm uygun lisanslı sporcularımızı turnuvaya katılmaya davet ediyoruz. TURNUVA BİLGİLERİ * Turnuva Tarihi: 12–13 Aralık 2026 * Turnuva Yeri: Yakutiye Buz Hokeyi "
+   "kaynak_metin": "♟️ TÜRKİYE KUPASI SATRANÇ ERZURUM İL BİRİNCİLİĞİ Satranç Haberleri YILDIZLAR(13-18 YAŞ) ERZURUM SATRANÇ İL BİRİNCİLİĞİ 2027 Yıldızlar (13-18 Yaş) Satranç Erzurum İl Birinciliği Turnuvası, 19–20 Aralık 2026 tarihlerinde Yakutiye’de gerçekleştirilecektir. TURNUVA BİLGİLERİ * Turnuva Tarihi: 19–20 Aralık 2026 * Turnuva Yeri: Yakutiye Buz Hokeyi Antrenman Binası Satranç Salonu * Son Başvuru: 18 Aralık 2026 Cuma, saat 17.00 * Kategori: 12 Kategoride düzenlenecektir. * Sistem: Bireysel İsviçre Sistemi"
   },
   {
    "c": "TR",
@@ -4512,6 +4594,26 @@
    "url": "https://kirikkale.tsf.org.tr/turnuvalar/turnuva-haberleri/432-18-mart-canakkale-zaferi-satranc-turnuvasi",
    "kaynak": "site",
    "kaynak_metin": "18 MART ÇANAKKALE ZAFERİ SATRANÇ TURNUVASI 18 MART ÇANAKKALE ZAFERİ SATRANÇ TURNUVASI Kırıkkale Satranç İl Temsilciliği ve Kırıkkale Gençlik Spor İl Müdürlüğü iş birliğiyle, kahraman ecdadımızın anısını yaşatmak amacıyla düzenlenen \"18 Mart Çanakkale Zaferi Satranç Turnuvası\", 28-29 Mart 2026 tarihlerinde Olimpik Yüzme Havuzu Satranç Salonu'nda gerçekleştirilecektir. 7 yaş, 8 yaş, 10 yaş ve altı, 14 yaş ve altı ile Açık olmak üzere beş farklı kategoride düzenlenecek ve kendi grubunda ilk 3'e gir"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Kırklareli",
+   "name": "Kırklareli Yildızlar (13-18) Satranç İl Birinciliği",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://kirklareli.tsf.org.tr/",
+   "kaynak": "site",
+   "kaynak_metin": "Kırklareli Yildızlar (13-18) Satranç İl Birinciliği Turnuva Kırklareli Yıldızlar (13-18) Satranç İl Birinciliği Organizasyon Kırklareli GSİM - Kırklareli Satranç İl Temsilciliği Turnuva Tarihi 12-13.12.2026 Turnuva Yeri/Konum Kırklareli Dr. Sadık Ahmet Gençlik Merkezi Kategoriler 13 Yaş Kategorisi 2014 Doğumlu Sporcular 13 Yaş Kız Kategorisi 2014 Doğumlu Kız Sporcular 14 Yaş Kategorisi 2013 Doğumlu Sporcular 14 Yaş Kız Kategorisi 2013 Doğumlu Kız Sporcular 15 Yaş Kategorisi 2012 Doğumlu Sporcula"
   },
   {
    "c": "TR",
@@ -5946,26 +6048,6 @@
    "url": "https://siirt.tsf.org.tr/turnuvalar/turnuva-haberleri",
    "kaynak": "site",
    "kaynak_metin": "23 NİSAN ULUSAL EGEMENLİK SATRANÇ TURNUVASI İPTALİ Turnuva Haberleri DÜNYA HIZLI VE YILDIRIM SATRANÇ ŞAMPİYONASI TÜRKİYE’DE! İlk defa ülkemizde düzenlenecek olan Uluslararası Satranç Federasyonu (FIDE) Dünya 9-17 Yaş Altı Hızlı ve Yıldırım Satranç Şampiyonası, 15-21 Aralık 2025 tarihleri arasında Antalya’da gerçekleştirilecek. Şampiyonayla ilgili detaylı bilgilere youthrapidblitz2025.fide.com adresinden ulaşabilirsiniz. Turkiye will host FIDE World U9-U17 Rapid & Blitz Chess Championships! The I"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Sinop",
-   "name": "SİNOP TBMM 23 NİSAN ULUSAL EGEMENLİK VE ÇOCUK BAYRAMI SATRANÇ TURNUVASI",
-   "start": "2027-04-23",
-   "end": "2027-04-23",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://sinop.tsf.org.tr/satranc-haberleri/405-sinop-tbmm-23-nisan-ulusal-egemenlik-ve-cocuk-bayrami-satranc-turnuvasi",
-   "kaynak": "site",
-   "kaynak_metin": "SİNOP TBMM 23 NİSAN ULUSAL EGEMENLİK VE ÇOCUK BAYRAMI SATRANÇ TURNUVASI SİNOP TBMM 23 NİSAN ULUSAL EGEMENLİK VE ÇOCUK BAYRAMI SATRANÇ TURNUVASI Turnuva Adı: Sinop TBMM 23 Nisan Ulusal Egemenlik ve Çocuk Bayramı Satranç Turnuvası Turnuva Tarihi: 11-12 Nisan 2026 Son Kayıt Tarihi: 9 Nisan 2026 Turnuva Yeri: Sinop Sporcu Eğitim Merkezi (Sinop Şehir Stadı karşısı, Sinopspor Kulüp Binası Yanı) Tempo: 35'+30\" Kategoriler: *14 YAŞ VE ALTI GENEL (2012-2015 YILLARI VE ARASINDA DOĞAN SPORCULAR) *14 YAŞ VE"
   },
   {
    "c": "TR",
