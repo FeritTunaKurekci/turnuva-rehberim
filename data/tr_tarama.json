@@ -1,5 +1,5 @@
 {
- "taranma": "2026-12-15T23:38",
+ "taranma": "2026-12-16T14:52",
  "surum": "0.4",
  "iller": [
   {
@@ -53,7 +53,7 @@
   {
    "il": "Ardahan",
    "durum": "ok",
-   "host": "ardahan.tsf.org.tr",
+   "host": "www.ardahan.tsf.org.tr",
    "adet": 2
   },
   {
@@ -288,7 +288,7 @@
    "il": "Kilis",
    "durum": "ok",
    "host": "kilis.tsf.org.tr",
-   "adet": 2
+   "adet": 3
   },
   {
    "il": "Kırıkkale",
@@ -486,7 +486,7 @@
    "il": "Zonguldak",
    "durum": "ok",
    "host": "zonguldak.tsf.org.tr",
-   "adet": 9
+   "adet": 10
   }
  ],
  "turnuvalar": [
@@ -793,7 +793,7 @@
      "age": true
     }
    ],
-   "url": "https://ardahan.tsf.org.tr/80-egitimler/133-ardahan-23-nisan-ulusal-egemenlik-online-satranc-turnuvasi",
+   "url": "https://www.ardahan.tsf.org.tr/80-egitimler/133-ardahan-23-nisan-ulusal-egemenlik-online-satranc-turnuvasi",
    "kaynak": "site",
    "kaynak_metin": "ARDAHAN 23 NİSAN ULUSAL EGEMENLİK ve ÇOCUK BAYRAMI ONLİNE SATRANÇ TURNUVASI ARDAHAN 23 NİSAN ULUSAL EGEMENLİK ve ÇOCUK BAYRAMI ONLİNE SATRANÇ TURNUVASI 23 Nisan Ulusal Egemenlik Online Satranç Turnuvası 22 Nisan 2021 tarihinde saat 17.00’da yapılacaktır. Turnuvamız 10 Yaş ve Altı Kategorisi ve 14 Yaş ve Altı Kategorisi olarak toplam 2 kategoride yapılacaktır. Her Kategoride dereceye giren sporculara madalya ve satranç takımı verilecektir. Turnuvamız, 3’+2’’ tempoda ve İsviçre Sistemi ile 5 tur ü"
   },
@@ -814,7 +814,7 @@
      "max": null
     }
    ],
-   "url": "https://ardahan.tsf.org.tr/80-egitimler/132-ardahan-okullar-arasi-online-satranc-turnuvasi",
+   "url": "https://www.ardahan.tsf.org.tr/80-egitimler/132-ardahan-okullar-arasi-online-satranc-turnuvasi",
    "kaynak": "site",
    "kaynak_metin": "ARDAHAN OKULLAR ARASI ONLİNE SATRANÇ TURNUVASI !! ARDAHAN OKULLAR ARASI ONLİNE SATRANÇ TURNUVASI !! 11 Nisan'da Yapılan Okullar Arası Online Satranç Turnuvamız Tamamlandı. Yarışan ve Dereceye Giren Tüm Sporcularımızı Tebrik Eder, Çok Emek Harcayan Velilerimize de Teşekkür Ederiz. Dereceye giren sporcular; 1 FURKAN EFE IŞIKLI furkanefe75 23 ŞUBAT İLKOKULU 3 3 6 4 SALİH ALTAY salihaltay25 23 ŞUBAT İLKOKULU 2 1 ÜMİT KAĞAN AKSOY KAGANAK 23 ŞUBAT İLKOKULU 1 0 Ardahan Satranç İl Temsilciliği."
   },
@@ -2354,14 +2354,13 @@
    "reyting_turu": null,
    "sections": [
     {
-     "n": "Genel",
-     "min": null,
-     "max": null
+     "n": "Yaş kategorileri",
+     "age": true
     }
    ],
    "url": "https://denizli.tsf.org.tr/",
    "kaynak": "site",
-   "kaynak_metin": "DENİZLİ ROTARY KULÜBÜ SATRANÇ TURNUVASI İlimizde 19-20 Aralık 2026 Tarihlerinde Pamukkale Belediyesi Bağbaşı Kültür Merkezi Hierapolis Salonu'nda Denizli Rotary Kulübü Satranç Turnuvası Yapılacaktır. Turnuvamız ödüllüdür. Turnuvamızda 20 Aralık 2026 Tarihinde FM Yasin Emrah YAĞIZ Bizlerle olacaktır. Simultane, Söyleşi vb etkinliklerde bulunacaktır. Turnuva Programı Teknik Toplantıda 20 Aralık 2026 Tarihindeki turlar Etkinlikler çerçevesinde düzenlenecektir. Turnuva Yönergesi Turnuva Kayıt "
+   "kaynak_metin": "DENİZLİ ROTARY KULÜBÜ SATRANÇ TURNUVASI İlimizde 19-20 Aralık 2026 Tarihlerinde Pamukkale Belediyesi Bağbaşı Kültür Merkezi Hierapolis Salonu'nda Denizli Rotary Kulübü Satranç Turnuvası Yapılacaktır. Turnuvamız ödüllüdür. Turnuvamızda 20 Aralık 2026 Tarihinde FM Yasin Emrah YAĞIZ Bizlerle olacaktır. Simultane, Söyleşi vb etkinliklerde bulunacaktır. Turnuva Programı Teknik Toplantıda 20 Aralık 2026 Tarihindeki turlar Etkinlikler çerçevesinde düzenlenecektir. Turnuva Yönergesi Turnuva Kayıt Turnuv"
   },
   {
    "c": "TR",
@@ -2382,7 +2381,7 @@
    ],
    "url": "https://denizli.tsf.org.tr/",
    "kaynak": "site",
-   "kaynak_metin": "DENİZLİ MBA OKULLARI SATRANÇ TURNUVASI İlimizde 26-27 Aralık 2026 Tarihlerinde Denizli MBA okulları Spor Salonunda Denizli MBA Okulları Satranç Turnuvası yapılacaktır. Turnuvamız Ödüllüdür. Turnuva Yönergesi Turnuva Kayıt Lütfen Turnuvamıza Kayıt olmadan önce yönergeyi okuyunuz. Turnuvamıza Yalnızca Denizli'de ikamet eden sporcularımız katılabilecektir. Turnuvamız 5 Tur üzerinden yapılacaktır. "
+   "kaynak_metin": "DENİZLİ MBA OKULLARI SATRANÇ TURNUVASI İlimizde 26-27 Aralık 2026 Tarihlerinde Denizli MBA okulları Spor Salonunda Denizli MBA Okulları Satranç Turnuvası yapılacaktır. Turnuvamız Ödüllüdür. Turnuva Yönergesi Turnuva Kayıt Lütfen Turnuvamıza Kayıt olmadan önce yönergeyi okuyunuz. Turnuvamıza Yalnızca Denizli'de ikamet eden sporcularımız katılabilecektir. Turnuvamız 5 Tur üzerinden yapılacaktır. \"MBA OKULLARI MİNİKLER SATRANÇ ŞENLİĞİ\" 2021-2022 Doğumlular Minikler Şenliği için;Anıl Çiçek Akan (050"
   },
   {
    "c": "TR",
@@ -4181,6 +4180,27 @@
    "url": "https://kayseri.tsf.org.tr/satranc-haberleri/729-18-mart-canakkale-sehitlerini-anma-satranc-turnuvasi",
    "kaynak": "site",
    "kaynak_metin": "18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI İlimizde 15-16 MART 2025 tarihlerinde, Kocasinan Belediyesi Cırgalan Sosyal Tesislerinde, 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI yapılacaktır. Turnuva Adı: 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI Yer: Kocasinan Belediyesi Cırgalan Sosyal Tesisleri Tarih: 15-16 Mart 2025 Kayıt Başlama Tarihi: 10 Mart 2025 Saat:12.00 Son Başvuru: 13 Mart 2025 Saat: 17.00 Kayıt Adresi"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Kilis",
+   "name": "OCAK AYI SATRANÇ TURNUVASI BAŞLIYOR",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://kilis.tsf.org.tr/78-turnuvalar/776-oemer-123456",
+   "kaynak": "site",
+   "kaynak_metin": "OCAK AYI SATRANÇ TURNUVASI BAŞLIYOR OCAK AYI SATRANÇ TURNUVASI BAŞLIYOR Değerli satranç severler 09-10 Ocak 2027 tarihleri arasında Özel Kilis Koleji Kampüsü'nde Ocak Ayı Satranç Turnuvası düzenlenecektir. Son Başvuru Tarihi 07 Ocak 2027 Saat 17.00’dir . Turnuvaya katılacak sporcuların bu tarihe kadar kayıt işlemlerini yapmaları gerekmektedir. Online kayıt esnasında telefonların doğru girilmesi geri bildirimler için önemlidir. Turnuva Kaydını yapan sporcuların 09 Ocak Cumartesi 2027 tarihinde tu"
   },
   {
    "c": "TR",
@@ -6480,7 +6500,7 @@
      "age": true
     }
    ],
-   "url": "https://zonguldak.tsf.org.tr/satranc-haberleri-ve-duyurulari",
+   "url": "http://www.zonguldak.tsf.org.tr/",
    "kaynak": "site",
    "kaynak_metin": "HIZLI SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ Satranç Haberleri KÜÇÜKLER (10-12 YAŞ) SATRANÇ ZONGULDAK İL BİRİNCİLİĞİ 2026 Türkiye Küçükler Satranç Şampiyonası Zonguldak İl Birinciliği 10-12 Yaş Kategorileri 19-20 Aralık 2026 tarihlerinde İbrahim Fikri Anıl Ortaokulunda düzenlenecektir. Ayrıntılar turnuva yönergesinde yer almaktadır. YÖNERGE ÖNEMLİ NOT: Turnuva kayıt işlemi yaparken kategori kriterlerine uymanızı rica ederiz. Kategori kriterlerine uymayan kayıtlar silinecek, uygun kategoriye EKLENMEYEC"
   },
@@ -6500,7 +6520,7 @@
      "age": true
     }
    ],
-   "url": "https://zonguldak.tsf.org.tr/satranc-haberleri-ve-duyurulari",
+   "url": "http://www.zonguldak.tsf.org.tr/",
    "kaynak": "site",
    "kaynak_metin": "YILDIRIM SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ Satranç Haberleri KÜÇÜKLER (10-12 YAŞ) SATRANÇ ZONGULDAK İL BİRİNCİLİĞİ 2026 Türkiye Küçükler Satranç Şampiyonası Zonguldak İl Birinciliği 10-12 Yaş Kategorileri 19-20 Aralık 2026 tarihlerinde İbrahim Fikri Anıl Ortaokulunda düzenlenecektir. Ayrıntılar turnuva yönergesinde yer almaktadır. YÖNERGE ÖNEMLİ NOT: Turnuva kayıt işlemi yaparken kategori kriterlerine uymanızı rica ederiz. Kategori kriterlerine uymayan kayıtlar silinecek, uygun kategoriye EKLENME"
   },
@@ -6520,7 +6540,7 @@
      "age": true
     }
    ],
-   "url": "https://zonguldak.tsf.org.tr/satranc-haberleri-ve-duyurulari",
+   "url": "http://www.zonguldak.tsf.org.tr/",
    "kaynak": "site",
    "kaynak_metin": "YILDIZLAR (13-18) SATRANÇ ZONGULDAK İL BİRİNCİLİĞİ TURNUVASI Satranç Haberleri KÜÇÜKLER (10-12 YAŞ) SATRANÇ ZONGULDAK İL BİRİNCİLİĞİ 2026 Türkiye Küçükler Satranç Şampiyonası Zonguldak İl Birinciliği 10-12 Yaş Kategorileri 19-20 Aralık 2026 tarihlerinde İbrahim Fikri Anıl Ortaokulunda düzenlenecektir. Ayrıntılar turnuva yönergesinde yer almaktadır. YÖNERGE ÖNEMLİ NOT: Turnuva kayıt işlemi yaparken kategori kriterlerine uymanızı rica ederiz. Kategori kriterlerine uymayan kayıtlar silinecek, uygun"
   }
