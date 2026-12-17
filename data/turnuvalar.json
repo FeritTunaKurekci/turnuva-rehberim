@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-17T00:14",
+ "guncelleme": "2026-12-17T09:41",
  "ilk_kurulum": "2026-09-22",
  "kaynaklar": {
   "tsf": {
-   "tarama": "2026-12-17T00:14",
-   "il_sayisi": 81
+   "tarama": "2026-12-17T09:41",
+   "il_sayisi": 64
   },
   "yurtdisi": {
-   "tarama": "2026-12-17T00:14",
+   "tarama": "2026-12-17T09:41",
    "kaynak": "https://mychess.events"
   }
  },
@@ -18,7 +18,7 @@
   },
   {
    "il": "Adıyaman",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Afyonkarahisar",
@@ -26,7 +26,7 @@
   },
   {
    "il": "Ağrı",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Aksaray",
@@ -86,7 +86,7 @@
   },
   {
    "il": "Bolu",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Burdur",
@@ -130,7 +130,7 @@
   },
   {
    "il": "Erzincan",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Erzurum",
@@ -162,7 +162,7 @@
   },
   {
    "il": "Iğdır",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Isparta",
@@ -178,7 +178,7 @@
   },
   {
    "il": "Kahramanmaraş",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Karabük",
@@ -190,7 +190,7 @@
   },
   {
    "il": "Kars",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Kastamonu",
@@ -210,11 +210,11 @@
   },
   {
    "il": "Kırklareli",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Kırşehir",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Kocaeli",
@@ -222,7 +222,7 @@
   },
   {
    "il": "Konya",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Kütahya",
@@ -250,11 +250,11 @@
   },
   {
    "il": "Muş",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Nevşehir",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Niğde",
@@ -262,15 +262,15 @@
   },
   {
    "il": "Ordu",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Osmaniye",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Rize",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Sakarya",
@@ -322,7 +322,7 @@
   },
   {
    "il": "Van",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Yalova",
@@ -334,7 +334,7 @@
   },
   {
    "il": "Zonguldak",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   }
  ],
  "turnuvalar": [
@@ -41639,7 +41639,7 @@
    "kaynak_metin": "2026 - 2027 Türkiye Küçükler Satranç Şampiyonası 23–30 Ocak 2027 · Antalya",
    "id": "f40b0753ca9f",
    "ilk_gorulme": "2026-11-10",
-   "son_gorulme": "2026-12-12",
+   "son_gorulme": "2026-12-17",
    "durum": "yaklasan"
   },
   {
@@ -45900,31 +45900,6 @@
    "c": "TR",
    "ulke": "Türkiye",
    "bayrak": "tr",
-   "il": "Kayseri",
-   "name": "18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI",
-   "start": "2027-03-18",
-   "end": "2027-03-18",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://kayseri.tsf.org.tr/satranc-haberleri/729-18-mart-canakkale-sehitlerini-anma-satranc-turnuvasi",
-   "kaynak": "site",
-   "kaynak_metin": "18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI İlimizde 15-16 MART 2025 tarihlerinde, Kocasinan Belediyesi Cırgalan Sosyal Tesislerinde, 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI yapılacaktır. Turnuva Adı: 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI Yer: Kocasinan Belediyesi Cırgalan Sosyal Tesisleri Tarih: 15-16 Mart 2025 Kayıt Başlama Tarihi: 10 Mart 2025 Saat:12.00 Son Başvuru: 13 Mart 2025 Saat: 17.00 Kayıt Adresi",
-   "id": "25713aeed47a",
-   "ilk_gorulme": "2026-10-19",
-   "son_gorulme": "2026-12-17",
-   "durum": "yaklasan"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
    "il": "Mersin",
    "name": "18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI",
    "start": "2027-03-18",
@@ -45942,6 +45917,31 @@
    "kaynak": "site",
    "kaynak_metin": "18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI Mersin Palm City AVM organizasyonunda \" 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI\" 18 Mart 2018 Pazar Günü Palm City AVM oynanacaktır. Kategoriler 40 kişi ile sınırlı olup, kayıt tarihi önceliği olacaktır. Turnuva Kayıt Menüsünde kontenjan dolması durumunda otomatik olarak kapanacaktır. Kayıt yaparken Yaş Guplarını Kategorilerini dikkate alarak ve seçerek kayıt yapılması gerekmekt",
    "id": "e03ba720368b",
+   "ilk_gorulme": "2026-10-19",
+   "son_gorulme": "2026-12-17",
+   "durum": "yaklasan"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Kayseri",
+   "name": "18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI",
+   "start": "2027-03-18",
+   "end": "2027-03-18",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://kayseri.tsf.org.tr/satranc-haberleri/729-18-mart-canakkale-sehitlerini-anma-satranc-turnuvasi",
+   "kaynak": "site",
+   "kaynak_metin": "18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI İlimizde 15-16 MART 2025 tarihlerinde, Kocasinan Belediyesi Cırgalan Sosyal Tesislerinde, 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI yapılacaktır. Turnuva Adı: 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI Yer: Kocasinan Belediyesi Cırgalan Sosyal Tesisleri Tarih: 15-16 Mart 2025 Kayıt Başlama Tarihi: 10 Mart 2025 Saat:12.00 Son Başvuru: 13 Mart 2025 Saat: 17.00 Kayıt Adresi",
+   "id": "25713aeed47a",
    "ilk_gorulme": "2026-10-19",
    "son_gorulme": "2026-12-17",
    "durum": "yaklasan"
