@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-17T09:41",
+ "guncelleme": "2026-12-17T17:59",
  "ilk_kurulum": "2026-09-22",
  "kaynaklar": {
   "tsf": {
-   "tarama": "2026-12-17T09:41",
-   "il_sayisi": 64
+   "tarama": "2026-12-17T17:59",
+   "il_sayisi": 81
   },
   "yurtdisi": {
-   "tarama": "2026-12-17T09:41",
+   "tarama": "2026-12-17T17:59",
    "kaynak": "https://mychess.events"
   }
  },
@@ -18,7 +18,7 @@
   },
   {
    "il": "Adıyaman",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   },
   {
    "il": "Afyonkarahisar",
@@ -26,7 +26,7 @@
   },
   {
    "il": "Ağrı",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   },
   {
    "il": "Aksaray",
@@ -86,7 +86,7 @@
   },
   {
    "il": "Bolu",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   },
   {
    "il": "Burdur",
@@ -130,7 +130,7 @@
   },
   {
    "il": "Erzincan",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   },
   {
    "il": "Erzurum",
@@ -162,7 +162,7 @@
   },
   {
    "il": "Iğdır",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   },
   {
    "il": "Isparta",
@@ -178,7 +178,7 @@
   },
   {
    "il": "Kahramanmaraş",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   },
   {
    "il": "Karabük",
@@ -190,7 +190,7 @@
   },
   {
    "il": "Kars",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   },
   {
    "il": "Kastamonu",
@@ -210,11 +210,11 @@
   },
   {
    "il": "Kırklareli",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   },
   {
    "il": "Kırşehir",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   },
   {
    "il": "Kocaeli",
@@ -222,7 +222,7 @@
   },
   {
    "il": "Konya",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   },
   {
    "il": "Kütahya",
@@ -250,11 +250,11 @@
   },
   {
    "il": "Muş",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   },
   {
    "il": "Nevşehir",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   },
   {
    "il": "Niğde",
@@ -262,15 +262,15 @@
   },
   {
    "il": "Ordu",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   },
   {
    "il": "Osmaniye",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   },
   {
    "il": "Rize",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   },
   {
    "il": "Sakarya",
@@ -322,7 +322,7 @@
   },
   {
    "il": "Van",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   },
   {
    "il": "Yalova",
@@ -334,7 +334,7 @@
   },
   {
    "il": "Zonguldak",
-   "durum": "ulasilamadi"
+   "durum": "ok"
   }
  ],
  "turnuvalar": [
@@ -34167,7 +34167,7 @@
    ],
    "url": "https://denizli.tsf.org.tr/",
    "kaynak": "site",
-   "kaynak_metin": "DENİZLİ ROTARY KULÜBÜ SATRANÇ TURNUVASI İlimizde 19-20 Aralık 2026 Tarihlerinde Pamukkale Belediyesi Bağbaşı Kültür Merkezi Hierapolis Salonu'nda Denizli Rotary Kulübü Satranç Turnuvası Yapılacaktır. Turnuvamız ödüllüdür. Turnuvamızda 20 Aralık 2026 Tarihinde FM Yasin Emrah YAĞIZ Bizlerle olacaktır. Simultane, Söyleşi vb etkinliklerde bulunacaktır. Turnuva Programı Teknik Toplantıda 20 Aralık 2026 Tarihindeki turlar Etkinlikler çerçevesinde düzenlenecektir. Turnuva Yönergesi Turnuva Kayıt Turnuv",
+   "kaynak_metin": "DENİZLİ ROTARY KULÜBÜ SATRANÇ TURNUVASI Organizasyon Etkinlik Programı İlimizde 19-20 Aralık 2026 Tarihlerinde Pamukkale Belediyesi Bağbaşı Kültür Merkezi Hierapolis Salonu'nda Denizli Rotary Kulübü Satranç Turnuvası Yapılacaktır. Turnuvamız ödüllüdür. Turnuvamızda 20 Aralık 2026 Tarihinde FM Yasin Emrah YAĞIZ Bizlerle olacaktır. Simultane, Söyleşi vb etkinliklerde bulunacaktır. Turnuva Programı Teknik Toplantıda 20 Aralık 2026 Tarihindeki turlar Etkinlikler çerçevesinde düzenlenecektir. Turnuva",
    "id": "40134ab6273c",
    "ilk_gorulme": "2026-11-26",
    "son_gorulme": "2026-12-17",
@@ -36310,6 +36310,30 @@
    "durum": "yaklasan"
   },
   {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "İstanbul",
+   "name": "Bayramlar Koleji Hızlı Satranç Turnuvası 26 Aralık 2026 Cumartesi..",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://istanbul.tsf.org.tr/turnuva-haberleri/minikler-satranc/5403-bayramlar-koleji-hzl-satranc-turnuvas-26-aralk-2026-cumartesi",
+   "kaynak": "site",
+   "kaynak_metin": "Bayramlar Koleji Hızlı Satranç Turnuvası 26 Aralık 2026 Cumartesi.. Bayramlar Koleji Hızlı Satranç Turnuvası 26 Aralık 2026 Cumartesi.. Bayramlar Koleji (Pendik) tarafından 26 Aralık 2026 Cumartesi günü Bayramlar Koleji Hızlı Satranç Turnuvası düzenlenecektir. Turnuva 7-14 yaş ve arası sporcuların katılımına açık olup 4 kategoride yapılacaktır.6 tur İsviçre Sistemiyle 15 dakika+10 saniye düşünme süresinde Hızlı Satranç Turnuvası olarak düzenlenmesi planlanmıştır. Turnuva sonunda dereceye girecek",
+   "id": "34ef6984bab8",
+   "ilk_gorulme": "2026-12-17",
+   "son_gorulme": "2026-12-17",
+   "durum": "yaklasan"
+  },
+  {
    "c": "DE",
    "name": "Böblinger Open",
    "city": "Böblingen (Stuttgart)",
@@ -37891,11 +37915,11 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Muğla",
-   "name": "TURNUVA KAYIT ›",
+   "name": "TURNUVA KAYIT →",
    "start": "2026-12-30",
    "end": "2026-12-30",
    "status": "a",
-   "reyting_turu": null,
+   "reyting_turu": "ELO",
    "sections": [
     {
      "n": "Genel",
@@ -37903,9 +37927,9 @@
      "max": null
     }
    ],
-   "url": "http://www.mugla.tsf.org.tr/turnuva-kayit-form",
+   "url": "https://mugla.tsf.org.tr/turnuva-kayit-form?layout=girisform&tid=1124",
    "kaynak": "site",
-   "kaynak_metin": "TURNUVA KAYIT › Ana Sayfa Federasyon TSF Organizasyon TSF İletişim İl Temsilciliği Organizasyon Kulüplerimiz Turnuvalar Turnuva Haberleri Bağlantılar TSF Web Sitesi FIDE Spor Genel Müdürlüğü Resmi Gazete İletişim Kayıt yaptırmak istediğiniz turnuvayı tıklayınız TÜRKİYE KUPASI SATRANÇ MUĞLA İL BİRİNCİLİĞİ SON KAYIT TARİHİ 30.12.2026 SAAT 17.00 EMEKTARLAR SATRANÇ BODRUM İLÇE BİRİNCİLİĞİ SON KAYIT TARİHİ 14.01.2027 TÜRKİYE KADINLAR BODRUM İLÇE BİRİNCİLİĞİ SON KAYIT TARİHİ 14.01.2027 SAAT 17.00 YILD",
+   "kaynak_metin": "TURNUVA KAYIT → Ana Sayfa Federasyon TSF Organizasyon TSF İletişim İl Temsilciliği Organizasyon Kulüplerimiz Turnuvalar Turnuva Haberleri Bağlantılar TSF Web Sitesi FIDE Spor Genel Müdürlüğü Resmi Gazete İletişim TÜRKİYE KUPASI SATRANÇ MUĞLA İL BİRİNCİLİĞİ SON KAYIT TARİHİ 30.12.2026 SAAT 17.00 KAYIT FORMU Turnuva kaydının gerçekleşmesi için vizeli olmak gerekmektedir. Bilgiler lisans bilgi sisteminden kontrol edilecektir. TC Kimlik No Giriniz Baba Adı Giriniz İşleme devam etmek için lütfen KVKK",
    "id": "d8596bee28dc",
    "ilk_gorulme": "2026-09-29",
    "son_gorulme": "2026-12-17",
@@ -45900,31 +45924,6 @@
    "c": "TR",
    "ulke": "Türkiye",
    "bayrak": "tr",
-   "il": "Mersin",
-   "name": "18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI",
-   "start": "2027-03-18",
-   "end": "2027-03-18",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://mersin.tsf.org.tr/arsiv/2017-2018-turnuvalari/18-mart-canakkale-sehitlerini-anma-satranc-turnuvasi",
-   "kaynak": "site",
-   "kaynak_metin": "18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI Mersin Palm City AVM organizasyonunda \" 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI\" 18 Mart 2018 Pazar Günü Palm City AVM oynanacaktır. Kategoriler 40 kişi ile sınırlı olup, kayıt tarihi önceliği olacaktır. Turnuva Kayıt Menüsünde kontenjan dolması durumunda otomatik olarak kapanacaktır. Kayıt yaparken Yaş Guplarını Kategorilerini dikkate alarak ve seçerek kayıt yapılması gerekmekt",
-   "id": "e03ba720368b",
-   "ilk_gorulme": "2026-10-19",
-   "son_gorulme": "2026-12-17",
-   "durum": "yaklasan"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
    "il": "Kayseri",
    "name": "18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI",
    "start": "2027-03-18",
@@ -45942,6 +45941,31 @@
    "kaynak": "site",
    "kaynak_metin": "18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI İlimizde 15-16 MART 2025 tarihlerinde, Kocasinan Belediyesi Cırgalan Sosyal Tesislerinde, 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI yapılacaktır. Turnuva Adı: 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI Yer: Kocasinan Belediyesi Cırgalan Sosyal Tesisleri Tarih: 15-16 Mart 2025 Kayıt Başlama Tarihi: 10 Mart 2025 Saat:12.00 Son Başvuru: 13 Mart 2025 Saat: 17.00 Kayıt Adresi",
    "id": "25713aeed47a",
+   "ilk_gorulme": "2026-10-19",
+   "son_gorulme": "2026-12-17",
+   "durum": "yaklasan"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Mersin",
+   "name": "18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI",
+   "start": "2027-03-18",
+   "end": "2027-03-18",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://mersin.tsf.org.tr/arsiv/2017-2018-turnuvalari/18-mart-canakkale-sehitlerini-anma-satranc-turnuvasi",
+   "kaynak": "site",
+   "kaynak_metin": "18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI Mersin Palm City AVM organizasyonunda \" 18 MART ÇANAKKALE ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI\" 18 Mart 2018 Pazar Günü Palm City AVM oynanacaktır. Kategoriler 40 kişi ile sınırlı olup, kayıt tarihi önceliği olacaktır. Turnuva Kayıt Menüsünde kontenjan dolması durumunda otomatik olarak kapanacaktır. Kayıt yaparken Yaş Guplarını Kategorilerini dikkate alarak ve seçerek kayıt yapılması gerekmekt",
+   "id": "e03ba720368b",
    "ilk_gorulme": "2026-10-19",
    "son_gorulme": "2026-12-17",
    "durum": "yaklasan"
