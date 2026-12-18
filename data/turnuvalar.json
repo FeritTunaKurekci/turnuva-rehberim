@@ -1,212 +1,212 @@
 {
- "guncelleme": "2026-12-18T17:50",
+ "guncelleme": "2026-12-18T21:03",
  "ilk_kurulum": "2026-09-22",
  "kaynaklar": {
   "tsf": {
-   "tarama": "2026-12-18T17:50",
-   "il_sayisi": 78
+   "tarama": "2026-12-18T21:03",
+   "il_sayisi": 0
   },
   "yurtdisi": {
-   "tarama": "2026-12-18T17:50",
+   "tarama": "2026-12-18T21:03",
    "kaynak": "https://mychess.events"
   }
  },
  "iller": [
   {
    "il": "Adana",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Adıyaman",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Afyonkarahisar",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Ağrı",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Aksaray",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Amasya",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Ankara",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Antalya",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Ardahan",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Artvin",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Aydın",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Balıkesir",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Bartın",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Batman",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Bayburt",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Bilecik",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Bingöl",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Bitlis",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Bolu",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Burdur",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Bursa",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Çanakkale",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Çankırı",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Çorum",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Denizli",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Diyarbakır",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Düzce",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Edirne",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Elazığ",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Erzincan",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Erzurum",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Eskişehir",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Gaziantep",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Giresun",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Gümüşhane",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Hakkari",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Hatay",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Iğdır",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Isparta",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "İstanbul",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "İzmir",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Kahramanmaraş",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Karabük",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Karaman",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Kars",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Kastamonu",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Kayseri",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Kilis",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Kırıkkale",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Kırklareli",
@@ -222,119 +222,119 @@
   },
   {
    "il": "Konya",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Kütahya",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Malatya",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Manisa",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Mardin",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Mersin",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Muğla",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Muş",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Nevşehir",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Niğde",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Ordu",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Osmaniye",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Rize",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Sakarya",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Samsun",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Siirt",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Sinop",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Sivas",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Şanlıurfa",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Şırnak",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Tekirdağ",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Tokat",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Trabzon",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Tunceli",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Uşak",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Van",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Yalova",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Yozgat",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   },
   {
    "il": "Zonguldak",
-   "durum": "ok"
+   "durum": "ulasilamadi"
   }
  ],
  "turnuvalar": [
