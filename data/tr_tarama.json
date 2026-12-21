@@ -1,5 +1,5 @@
 {
- "taranma": "2026-12-21T11:01",
+ "taranma": "2026-12-21T20:56",
  "surum": "0.4",
  "iller": [
   {
@@ -486,7 +486,7 @@
    "il": "Zonguldak",
    "durum": "ok",
    "host": "zonguldak.tsf.org.tr",
-   "adet": 8
+   "adet": 7
   }
  ],
  "turnuvalar": [
@@ -1873,7 +1873,7 @@
    ],
    "url": "https://batman.tsf.org.tr/84-satranc-haberleri/616-batman-solo-sanat-akademi-satranc-turnuvasi",
    "kaynak": "site",
-   "kaynak_metin": "BATMAN SOLO SANAT AKADEMİ HIZLI SATRANÇ TURNUVASI BATMAN SOLO SANAT AKADEMİ HIZLI SATRANÇ TURNUVASI Satranç tutkunlarını ödüllü turnuvamızda buluşmaya davet ediyoruz! ???? ???? Tarih: 26 Aralık 2026 ???? Yer: Petrol City AVM – Batman Kategoriler ♟️ 10 Yaş ve Altı ♟️ 14 Yaş ve Altı (Kız ve erkek sporcular) ???? ÖDÜLLER ???? 1. Ödül: 3.000 TL ???? 2. Ödül: 2.000 TL ???? 3. Ödül: 1.000 TL ???? Her İki Katagoride En İyi Kız Sporcu Ödülü: 1.500 TL ♟️ Turnuva Formatı: İsviçre Sistemi ⏱️ Oyun Süresi: 1"
+   "kaynak_metin": "BATMAN SOLO SANAT AKADEMİ HIZLI SATRANÇ TURNUVASI İl Temsilciliği BATMAN SOLO SANAT AKADEMİ HIZLI SATRANÇ TURNUVASI Satranç tutkunlarını ödüllü turnuvamızda buluşmaya davet ediyoruz! ???? ???? Tarih: 26 Aralık 2026 ???? Yer: Petrol City AVM – Batman Kategoriler ♟️ 10 Yaş ve Altı ♟️ 14 Yaş ve Altı (Kız ve erkek sporcular) ???? ÖDÜLLER ???? 1. Ödül: 3.000 TL ???? 2. Ödül: 2.000 TL ???? 3. Ödül: 1.000 TL ???? Her İki Katagoride En İyi Kız Sporcu Ödülü: 1.500 TL ♟️ Turnuva Formatı: İsviçre Sistemi ⏱"
   },
   {
    "c": "TR",
@@ -1962,27 +1962,6 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Burdur",
-   "name": "TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://burdur.tsf.org.tr/satranc-haberleri/856-turkkadnhepondedir",
-   "kaynak": "site",
-   "kaynak_metin": "TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TURNUVA TA RİHİ: 02-03 (CUMARTESİ-PAZAR) OCAK 2027 SON BAŞVURU TARİHİ: 31 ARALIK 2026 - 17.00 TURNUVA BAŞHAKEMİ TURNUVA YERİ: Burdur Merkez Kapalı Spor Salonu TURNUVA KAYIT TURNUVA YÖNERGESİ Turnuva Sayfası Sonraki >"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Burdur",
    "name": "TÜRKİYE KUPASI SATRANÇ BURDUR İL BİRİNCİLİĞİ",
    "start": "2026-12-24",
    "end": "2026-12-24",
@@ -1998,6 +1977,27 @@
    "url": "https://burdur.tsf.org.tr/satranc-haberleri/854-burdurdanturkiyeye",
    "kaynak": "site",
    "kaynak_metin": "TÜRKİYE KUPASI SATRANÇ BURDUR İL BİRİNCİLİĞİ TÜRKİYE KUPASI SATRANÇ BURDUR İL BİRİNCİLİĞİ TURNUVA TA RİHİ: 26-27 (CUMARTESİ-PAZAR) ARALIK 2026 SON BAŞVURU TARİHİ: 24 ARALIK 2026 - 17.00 TURNUVA BAŞHAKEMİ TURNUVA YERİ: Burdur Merkez Kapalı Spor Salonu TURNUVA KAYIT TURNUVA YÖNERGESİ Turnuva Sayfası < Önceki Sonraki >"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Burdur",
+   "name": "TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://burdur.tsf.org.tr/satranc-haberleri/856-turkkadnhepondedir",
+   "kaynak": "site",
+   "kaynak_metin": "TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TURNUVA TA RİHİ: 02-03 (CUMARTESİ-PAZAR) OCAK 2027 SON BAŞVURU TARİHİ: 31 ARALIK 2026 - 17.00 TURNUVA BAŞHAKEMİ TURNUVA YERİ: Burdur Merkez Kapalı Spor Salonu TURNUVA KAYIT TURNUVA YÖNERGESİ Turnuva Sayfası Sonraki >"
   },
   {
    "c": "TR",
@@ -2369,9 +2369,9 @@
      "max": null
     }
    ],
-   "url": "https://denizli.tsf.org.tr/84-satranc-haberleri/1180-2026-2027-oegretim-yili-okullararasi-mahalli-minikler-a-satranc-turnuvasi",
+   "url": "https://denizli.tsf.org.tr/",
    "kaynak": "site",
-   "kaynak_metin": "2026-2027 ÖĞRETİM YILI OKULLARARASI MAHALLİ MİNİKLER A SATRANÇ TURNUVASI 2026-2027 ÖĞRETİM YILI OKULLARARASI MAHALLİ MİNİKLER A SATRANÇ TURNUVASI İlimizde 24-25 Mart 2027 Tarihlerinde Pamukkale Satranç Salonu'nda 2026-2027 Öğretim Yılı Okulsporları Mahalli Minikler A Satranç Turnuvası yapılacaktır. Turnuva Yönergesi Turnuva Kayıt Uygulama Esasları"
+   "kaynak_metin": "2026-2027 ÖĞRETİM YILI OKULLARARASI MAHALLİ MİNİKLER A SATRANÇ TURNUVASI İlimizde 24-25 Mart 2027 Tarihlerinde Pamukkale Satranç Salonu'nda 2026-2027 Öğretim Yılı Okulsporları Mahalli Minikler A Satranç Turnuvası yapılacaktır. Turnuva Yönergesi Turnuva Kayıt Uygulama Esasları "
   },
   {
    "c": "TR",
@@ -3213,6 +3213,46 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "İstanbul",
+   "name": "Kültür 2000 Koleji Fahamettin Akıngüç Satranç Turnuvası Başlıyor..",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "status": "a",
+   "reyting_turu": "UKD",
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://istanbul.tsf.org.tr/turnuva-haberleri/kucukler-satranc/5398-kueltuer-koleji-fahamettin-aknguec-satranc-turnuvalar-baslyor-2",
+   "kaynak": "site",
+   "kaynak_metin": "Kültür 2000 Koleji Fahamettin Akıngüç Satranç Turnuvası Başlıyor.. Kültür 2000 Koleji Fahamettin Akıngüç Satranç Turnuvası Başlıyor.. Kültür 2000 Koleji (Büyükçekmece) tarafından, bu yıl hayatını kaybeden inşaat yüksek mühendisi, eğitimci ve Kültür Kolejleri Kurucusu Fahamettin Akıngüç’ün anısına Satranç Turnuvası düzenlenecektir. Turnuva 26-27 Aralık 2026 tarihlerinde Kültür 2000 Büyükçekmece kampüsünde Anaokulları, 8 yaşaltı, 10 yaşaltı ve 14 yaşaltı kategorilerinde; yaş kategorileri 35 dakika"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "İstanbul",
+   "name": "Kültür Koleji Fahamettin Akıngüç Satranç Turnuvaları Başlıyor..",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "status": "a",
+   "reyting_turu": "UKD",
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://istanbul.tsf.org.tr/turnuva-haberleri/kucukler-satranc/5397-kueltuer-koleji-fahamettin-aknguec-satranc-turnuvalar-baslyor",
+   "kaynak": "site",
+   "kaynak_metin": "Kültür Koleji Fahamettin Akıngüç Satranç Turnuvaları Başlıyor.. Kültür Koleji Fahamettin Akıngüç Satranç Turnuvaları Başlıyor.. Kültür Koleji (Bakırköy) tarafından, bu yıl hayatını kaybeden inşaat yüksek mühendisi, eğitimci ve Kültür Kolejleri Kurucusu Fahamettin Akıngüç’ün anısına Satranç Turnuvası düzenlenecektir. Turnuva 26-27 Aralık 2026 tarihlerinde Kültür Koleji Bakırköy kampüsünde Anaokulları, 8 yaşaltı, 10 yaşaltı ve 14 yaşaltı kategorilerinde; yaş kategorileri 35 dakika +30 saniye süşün"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "İstanbul",
    "name": "Watergarden AVM 4. Satranç Turnuvası 26-27 Aralık 2026`da..",
    "start": "2026-12-26",
    "end": "2026-12-27",
@@ -3269,46 +3309,6 @@
    "url": "https://istanbul.tsf.org.tr/turnuva-haberleri/gencler-satranc/5389-koray-varol-okullar-satranc-turnuvas-27aralik-2026-pazar",
    "kaynak": "site",
    "kaynak_metin": "Koray Varol Okulları 4. Satranç Turnuvası 27 Aralık 2026 Pazar.. Koray Varol Okulları 4. Satranç Turnuvası 27 Aralık 2026 Pazar.. Koray Varol Okulları (Kağıthane) tarafından 27 Aralık 2026 Pazar günü ortaokul öğrencilerinin katılımına yönelik yönelik 4. Satranç Turnuvası düzenlenecektir. Turnuva 10 dakika+5 saniye düşünme süresinde 7 tur İsviçre Sistemiyle hızlı satranç turnuvası olarak tek kategoride yapılacaktır. Turnuvada genel sıralamada ilk 3 sporcu Kupa ve Madalya ödülü ile dereceye girece"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "İstanbul",
-   "name": "Kültür 2000 Koleji Fahamettin Akıngüç Satranç Turnuvası Başlıyor..",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "status": "a",
-   "reyting_turu": "UKD",
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://istanbul.tsf.org.tr/turnuva-haberleri/kucukler-satranc/5398-kueltuer-koleji-fahamettin-aknguec-satranc-turnuvalar-baslyor-2",
-   "kaynak": "site",
-   "kaynak_metin": "Kültür 2000 Koleji Fahamettin Akıngüç Satranç Turnuvası Başlıyor.. Kültür 2000 Koleji Fahamettin Akıngüç Satranç Turnuvası Başlıyor.. Kültür 2000 Koleji (Büyükçekmece) tarafından, bu yıl hayatını kaybeden inşaat yüksek mühendisi, eğitimci ve Kültür Kolejleri Kurucusu Fahamettin Akıngüç’ün anısına Satranç Turnuvası düzenlenecektir. Turnuva 26-27 Aralık 2026 tarihlerinde Kültür 2000 Büyükçekmece kampüsünde Anaokulları, 8 yaşaltı, 10 yaşaltı ve 14 yaşaltı kategorilerinde; yaş kategorileri 35 dakika"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "İstanbul",
-   "name": "Kültür Koleji Fahamettin Akıngüç Satranç Turnuvaları Başlıyor..",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "status": "a",
-   "reyting_turu": "UKD",
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://istanbul.tsf.org.tr/turnuva-haberleri/kucukler-satranc/5397-kueltuer-koleji-fahamettin-aknguec-satranc-turnuvalar-baslyor",
-   "kaynak": "site",
-   "kaynak_metin": "Kültür Koleji Fahamettin Akıngüç Satranç Turnuvaları Başlıyor.. Kültür Koleji Fahamettin Akıngüç Satranç Turnuvaları Başlıyor.. Kültür Koleji (Bakırköy) tarafından, bu yıl hayatını kaybeden inşaat yüksek mühendisi, eğitimci ve Kültür Kolejleri Kurucusu Fahamettin Akıngüç’ün anısına Satranç Turnuvası düzenlenecektir. Turnuva 26-27 Aralık 2026 tarihlerinde Kültür Koleji Bakırköy kampüsünde Anaokulları, 8 yaşaltı, 10 yaşaltı ve 14 yaşaltı kategorilerinde; yaş kategorileri 35 dakika +30 saniye süşün"
   },
   {
    "c": "TR",
@@ -3594,7 +3594,7 @@
    ],
    "url": "https://kastamonu.tsf.org.tr/satranc-haberleri",
    "kaynak": "site",
-   "kaynak_metin": "TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ Satranç Haberleri TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ 2026-2027 OKUL SPORLARI İL BİRİNCİLİĞİ KÜÇÜKLER-YILDIZLAR 08-09 ŞUBAT 2027 GENÇLER 10-11 ŞUBAT 2027 İL BİRİNCİLİĞİ YÖNERGESİ İÇİN TIKLAYINIZ YARIŞMA TALİMATI İÇİN TIKLAYINIZ ONLİNE BAŞVURU KAYDI İÇİN LÜTFEN TIKLAYINIZ KASTAMONU YILDIZLAR (13-18 YAŞ) İL BİRİNCİLİĞİ TURNUVA KAYDI YAPMADAN ÖNCE ; e-devlet giriş Spor Bilgi Sistemi-uygulamay"
+   "kaynak_metin": "TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ Satranç Haberleri TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ TURNUVA KAYDI YAPAN SPORCULARIN E -DEVLET SPOR BİLGİ SİSTEMİ ÜZERİNDEN DE KAYIT YAPMALARI GEREKMEKTEDİR. E-devlet giriş Spor Bilgi Sistemi - Uygulamaya git Sağ üst köşede kendisi kısmına tıkla velayet kullanıcısına geç Solda başvurular - Ulusal Spor Projeleri Yeni başvuru İl Kastamonu- Spor Dalı satranç - ilçe merkez - Proje Yerel Spor "
   },
   {
    "c": "TR",
@@ -3614,7 +3614,7 @@
    ],
    "url": "https://kastamonu.tsf.org.tr/satranc-haberleri",
    "kaynak": "site",
-   "kaynak_metin": "KASTAMONU YILDIZLAR (13-18 YAŞ) İL BİRİNCİLİĞİ Satranç Haberleri TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ 2026-2027 OKUL SPORLARI İL BİRİNCİLİĞİ KÜÇÜKLER-YILDIZLAR 08-09 ŞUBAT 2027 GENÇLER 10-11 ŞUBAT 2027 İL BİRİNCİLİĞİ YÖNERGESİ İÇİN TIKLAYINIZ YARIŞMA TALİMATI İÇİN TIKLAYINIZ ONLİNE BAŞVURU KAYDI İÇİN LÜTFEN TIKLAYINIZ KASTAMONU YILDIZLAR (13-18 YAŞ) İL BİRİNCİLİĞİ TURNUVA KAYDI YAPMADAN ÖNCE ; e-devlet giriş Spor Bilgi Sistemi-uy"
+   "kaynak_metin": "KASTAMONU YILDIZLAR (13-18 YAŞ) İL BİRİNCİLİĞİ Satranç Haberleri TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ TURNUVA KAYDI YAPAN SPORCULARIN E -DEVLET SPOR BİLGİ SİSTEMİ ÜZERİNDEN DE KAYIT YAPMALARI GEREKMEKTEDİR. E-devlet giriş Spor Bilgi Sistemi - Uygulamaya git Sağ üst köşede kendisi kısmına tıkla velayet kullanıcısına geç Solda başvurular - Ulusal Spor Projeleri Yeni başvuru İl Kastamonu- Spor Dalı satranç - ilçe merkez - Proje Yere"
   },
   {
    "c": "TR",
@@ -3634,7 +3634,7 @@
    ],
    "url": "https://kastamonu.tsf.org.tr/satranc-haberleri",
    "kaynak": "site",
-   "kaynak_metin": "KASTAMONU KÜÇÜKLER (7-12 YAŞ) İL BİRİNCİLİĞİ Satranç Haberleri TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ 2026-2027 OKUL SPORLARI İL BİRİNCİLİĞİ KÜÇÜKLER-YILDIZLAR 08-09 ŞUBAT 2027 GENÇLER 10-11 ŞUBAT 2027 İL BİRİNCİLİĞİ YÖNERGESİ İÇİN TIKLAYINIZ YARIŞMA TALİMATI İÇİN TIKLAYINIZ ONLİNE BAŞVURU KAYDI İÇİN LÜTFEN TIKLAYINIZ KASTAMONU YILDIZLAR (13-18 YAŞ) İL BİRİNCİLİĞİ TURNUVA KAYDI YAPMADAN ÖNCE ; e-devlet giriş Spor Bilgi Sistemi-uygu"
+   "kaynak_metin": "KASTAMONU KÜÇÜKLER (7-12 YAŞ) İL BİRİNCİLİĞİ Satranç Haberleri TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ TURNUVA KAYDI YAPAN SPORCULARIN E -DEVLET SPOR BİLGİ SİSTEMİ ÜZERİNDEN DE KAYIT YAPMALARI GEREKMEKTEDİR. E-devlet giriş Spor Bilgi Sistemi - Uygulamaya git Sağ üst köşede kendisi kısmına tıkla velayet kullanıcısına geç Solda başvurular - Ulusal Spor Projeleri Yeni başvuru İl Kastamonu- Spor Dalı satranç - ilçe merkez - Proje Yerel "
   },
   {
    "c": "TR",
@@ -3654,7 +3654,7 @@
    ],
    "url": "https://kastamonu.tsf.org.tr/satranc-haberleri",
    "kaynak": "site",
-   "kaynak_metin": "KASTAMONU 24 KASIM BAŞÖĞRETMEN SATRANÇ TURNUVASI Satranç Haberleri TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ 2026-2027 OKUL SPORLARI İL BİRİNCİLİĞİ KÜÇÜKLER-YILDIZLAR 08-09 ŞUBAT 2027 GENÇLER 10-11 ŞUBAT 2027 İL BİRİNCİLİĞİ YÖNERGESİ İÇİN TIKLAYINIZ YARIŞMA TALİMATI İÇİN TIKLAYINIZ ONLİNE BAŞVURU KAYDI İÇİN LÜTFEN TIKLAYINIZ KASTAMONU YILDIZLAR (13-18 YAŞ) İL BİRİNCİLİĞİ TURNUVA KAYDI YAPMADAN ÖNCE ; e-devlet giriş Spor Bilgi Sistemi-"
+   "kaynak_metin": "KASTAMONU 24 KASIM BAŞÖĞRETMEN SATRANÇ TURNUVASI Satranç Haberleri TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ TURNUVA KAYDI YAPAN SPORCULARIN E -DEVLET SPOR BİLGİ SİSTEMİ ÜZERİNDEN DE KAYIT YAPMALARI GEREKMEKTEDİR. E-devlet giriş Spor Bilgi Sistemi - Uygulamaya git Sağ üst köşede kendisi kısmına tıkla velayet kullanıcısına geç Solda başvurular - Ulusal Spor Projeleri Yeni başvuru İl Kastamonu- Spor Dalı satranç - ilçe merkez - Proje Ye"
   },
   {
    "c": "TR",
@@ -6522,26 +6522,6 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Zonguldak",
-   "name": "Turnuva Haberleri",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "http://www.zonguldak.tsf.org.tr/",
-   "kaynak": "site",
-   "kaynak_metin": "Turnuva Haberleri Satranç Haberleri YILDIZLAR (13-18) SATRANÇ ZONGULDAK İL BİRİNCİLİĞİ TURNUVASI 2026 Türkiye Yıldızlar (13-18) Satranç Zonguldak İl Birinciliği Turnuvası 26-27 Aralık 2026 tarihlerinde İbrahim Fikri Anıl Ortaokulunda yapılacaktır. Ayrıntılar turnuva yönergesinde yer almaktadır. YÖNERGE TURNUVA KAYIT 13 YAŞ KIZLAR 13 YAŞ GENEL (2014) 14 YAŞ KIZLAR 14 YAŞ GENEL (2013) 15 YAŞ KIZLAR 15 YAŞ GENEL (2012) 16 YAŞ KIZLAR 16 YAŞ GENEL (2011) 17 YAŞ KIZLAR 17 YAŞ GENEL (2010) 18 YAŞ KIZLA"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Zonguldak",
    "name": "HIZLI SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ",
    "start": "2026-12-26",
    "end": "2026-12-27",
@@ -6553,7 +6533,7 @@
      "age": true
     }
    ],
-   "url": "http://www.zonguldak.tsf.org.tr/",
+   "url": "https://zonguldak.tsf.org.tr/satranc-haberleri-ve-duyurulari",
    "kaynak": "site",
    "kaynak_metin": "HIZLI SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ Satranç Haberleri YILDIZLAR (13-18) SATRANÇ ZONGULDAK İL BİRİNCİLİĞİ TURNUVASI 2026 Türkiye Yıldızlar (13-18) Satranç Zonguldak İl Birinciliği Turnuvası 26-27 Aralık 2026 tarihlerinde İbrahim Fikri Anıl Ortaokulunda yapılacaktır. Ayrıntılar turnuva yönergesinde yer almaktadır. YÖNERGE TURNUVA KAYIT 13 YAŞ KIZLAR 13 YAŞ GENEL (2014) 14 YAŞ KIZLAR 14 YAŞ GENEL (2013) 15 YAŞ KIZLAR 15 YAŞ GENEL (2012) 16 YAŞ KIZLAR 16 YAŞ GENEL (2011) 17 YAŞ KIZLAR 17 YAŞ GENE"
   },
@@ -6573,7 +6553,7 @@
      "age": true
     }
    ],
-   "url": "http://www.zonguldak.tsf.org.tr/",
+   "url": "https://zonguldak.tsf.org.tr/satranc-haberleri-ve-duyurulari",
    "kaynak": "site",
    "kaynak_metin": "YILDIRIM SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ Satranç Haberleri YILDIZLAR (13-18) SATRANÇ ZONGULDAK İL BİRİNCİLİĞİ TURNUVASI 2026 Türkiye Yıldızlar (13-18) Satranç Zonguldak İl Birinciliği Turnuvası 26-27 Aralık 2026 tarihlerinde İbrahim Fikri Anıl Ortaokulunda yapılacaktır. Ayrıntılar turnuva yönergesinde yer almaktadır. YÖNERGE TURNUVA KAYIT 13 YAŞ KIZLAR 13 YAŞ GENEL (2014) 14 YAŞ KIZLAR 14 YAŞ GENEL (2013) 15 YAŞ KIZLAR 15 YAŞ GENEL (2012) 16 YAŞ KIZLAR 16 YAŞ GENEL (2011) 17 YAŞ KIZLAR 17 YAŞ G"
   }
