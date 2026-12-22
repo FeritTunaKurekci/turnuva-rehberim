@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-22T10:46",
+ "guncelleme": "2026-12-22T18:45",
  "ilk_kurulum": "2026-09-22",
  "kaynaklar": {
   "tsf": {
-   "tarama": "2026-12-22T10:46",
+   "tarama": "2026-12-22T18:45",
    "il_sayisi": 81
   },
   "yurtdisi": {
-   "tarama": "2026-12-22T10:46",
+   "tarama": "2026-12-22T18:45",
    "kaynak": "https://mychess.events"
   }
  },
@@ -36355,6 +36355,30 @@
    "c": "TR",
    "ulke": "Türkiye",
    "bayrak": "tr",
+   "il": "Iğdır",
+   "name": "2026-2027 Küçükler (7-12 Yaş) Satranç Iğdır İl Birinciliği",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "status": "a",
+   "reyting_turu": "UKD",
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://igdir.tsf.org.tr/",
+   "kaynak": "site",
+   "kaynak_metin": "2026-2027 Küçükler (7-12 Yaş) Satranç Iğdır İl Birinciliği 26-27 ARALIK 2026 • IĞDIR GENÇLİK MERKEZİ • Turnuva İçin! KAYIT OL → Iğdır Gençlik ve Spor İl Müdürlüğü ile Iğdır Satranç İl Temsilciliği iş birliğinde düzenlenen Küçükler (7-12 Yaş) Satranç Iğdır İl Birinciliği , 2015-2020 doğumlu ve 2026-2027 vizeli TSF lisanslı T.C. vatandaşı (FIDE-TUR) sporcuların katılımıyla oynanacaktır. 12 kategoride, 7 tur İsviçre Sistemi ve 45 dk + 30 sn tempoyla yapılacak UKD'li turnuvada ilk üç dereceye madaly",
+   "id": "3632a8332e03",
+   "ilk_gorulme": "2026-12-22",
+   "son_gorulme": "2026-12-22",
+   "durum": "yaklasan"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
    "il": "Bursa",
    "name": "2026-2027 TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİĞİ SEÇME TURNUVASI DUYURUSU",
    "start": "2026-12-26",
@@ -37883,7 +37907,7 @@
      "age": true
     }
    ],
-   "url": "https://www.bartin.tsf.org.tr/",
+   "url": "https://bartin.tsf.org.tr/",
    "kaynak": "site",
    "kaynak_metin": "YILDIZLAR(13-18 YAŞ)SATRANÇ BARTIN İL BİRİNCİLİĞİ İlimiz 2026 - 2027 Etkinlik Takviminde yer alan YILDIZLAR (13-18 YAŞ) İL BİRİNCİLİĞİ SATRANÇ TURNUVASI 26-27 Aralık 2026 tarihlerinde Bartın Gençlik Merkezinde Kız ve Genel yaş kategorileri olmak üzere toplam 12 kategoride gerçekleşecektir. Turnuvaya vizesi yapılmış sporcular katılabilirler. * Turnuva Tarihi : 26-27 Aralık 2026 * Turnuva Ye : Bartın Gençlik Merkezi * Düşünme Süresi 45'+30\" Eklemeli Tempo * Son Kayıt Tarihi : 25 Aralık 2026 Saat: ",
    "id": "9fd885363476",
@@ -39050,6 +39074,31 @@
    "id": "5384a196cd00",
    "ilk_gorulme": "2026-11-26",
    "son_gorulme": "2026-12-12",
+   "durum": "yaklasan"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Yalova",
+   "name": "2026-2027 TÜRKİYE KUPASI YALOVA İL BİRİNCİLİĞİ",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://yalova.tsf.org.tr/satranc-haberleri/1185-2026-2027-tuerkiye-kupasi-yalova-il-birinciligi",
+   "kaynak": "site",
+   "kaynak_metin": "2026-2027 TÜRKİYE KUPASI YALOVA İL BİRİNCİLİĞİ 2026-2027 TÜRKİYE KUPASI YALOVA İL BİRİNCİLİĞİ TÜRKİYE KUPASI YALOVA İL BİRİNCİLİĞİ 02-03 OCAK 2027 tarihlerinde 90.YIL SPOR SALONUNDA 45 dakika 30 saniye eklemeli tempoda yapılacaktır.Turnuvaya sadece TC vatandaşı ve Fide de Tur görünen sporcular oynayabilir.İlk 3 dereceye girecek sporculara Kupa 4.5 . olacak sporculara ise Madalya verilecektir. TURNUVA YÖNERGESİ KAYIT YAPMAK İÇİN TIKLAYINIZ Sonraki >",
+   "id": "fc8dc6897720",
+   "ilk_gorulme": "2026-12-22",
+   "son_gorulme": "2026-12-22",
    "durum": "yaklasan"
   },
   {
@@ -41400,6 +41449,30 @@
    "c": "TR",
    "ulke": "Türkiye",
    "bayrak": "tr",
+   "il": "İstanbul",
+   "name": "36. Eyüboğlu Beyaz Fil Uluslararası Satranç Turnuvası 13-17 Ocak 2027`de..",
+   "start": "2027-01-13",
+   "end": "2027-01-17",
+   "status": "a",
+   "reyting_turu": "ELO",
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://istanbul.tsf.org.tr/turnuva-haberleri/acik-satranc-turnuvasi/5412-36-eyuboglu-beyaz-fil-uluslararasi-satranc-turnuvasi2027",
+   "kaynak": "site",
+   "kaynak_metin": "36. Eyüboğlu Beyaz Fil Uluslararası Satranç Turnuvası 13-17 Ocak 2027`de.. 36. Eyüboğlu Beyaz Fil Uluslararası Satranç Turnuvası 13-17 Ocak 2027`de.. Farklı okullardan çok sayıda öğrenciyi paylaşım, dostluk ve kardeşlik ortamında bir araya getirmeyi hedefleyen Eyüboğlu Eğitim Kurumları Satranç Turnuvası, Türkiye’de bir eğitim kurumu tarafından düzenlenen en büyük ve en eski turnuvalardan biri olma özelliğini yıllardır sürdürmektedir. 36. sı düzenlenecek \" Eyüboğlu Eğitim Kurumları Beyaz Fil Ulus",
+   "id": "acb6115c3532",
+   "ilk_gorulme": "2026-12-22",
+   "son_gorulme": "2026-12-22",
+   "durum": "yaklasan"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
    "il": "Tokat",
    "name": "Turnuva Haberleri",
    "start": "2027-01-14",
@@ -41736,6 +41809,31 @@
    "kaynak_metin": "Turnuva Kayıt Etkinlik Takvimi İl Faaliyet Programları 2017-2018 1.DÖNEM İL ETKİNLİK PROGRAMI 2016-2017 İL ETKİNLİK PROGRAMI 2.DÖNEM 2016-2017 İL ETKİNLİK PROGRAMI 1. DÖNEM 2015-2016 İKİNCİ DÖNEM ETKİNLİK PROGRAMI 2015 2016 etknlk prog. 1.pdf 2014_Ağustos Aralık Faaliyet_Progra mı 2 015 Ocak Temmuz Faaliyet Program ı",
    "id": "c6619731fc69",
    "ilk_gorulme": "2026-09-22",
+   "son_gorulme": "2026-12-22",
+   "durum": "yaklasan"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Adıyaman",
+   "name": "2027 TÜRKİYE KUPASI KADINLAR ADIYAMAN İL BİRİNCİLİĞİ SATRANÇ TURNUVASI BAŞLIYOR",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://adiyaman.tsf.org.tr/satranc-haberleri/471-2027-tuerkiye-kupasi-kadinlar-adiyaman-il-birinciligi-satranc-turnuvasi-basliyor",
+   "kaynak": "site",
+   "kaynak_metin": "2027 TÜRKİYE KUPASI KADINLAR ADIYAMAN İL BİRİNCİLİĞİ SATRANÇ TURNUVASI BAŞLIYOR 2027 TÜRKİYE KUPASI KADINLAR ADIYAMAN İL BİRİNCİLİĞİ SATRANÇ TURNUVASI BAŞLIYOR Türkiye Kupası Kadınlar Adıyaman İl Birinciliği Satranç Turnuvası 16-17 Ocak 2027 tarihleri arasında Y eni Mahalle Kapalı Spor Salalonunda düzenlenecektir. Turnuvada yaş sınırlaması yoktur. 2020 ve Öncesi doğan bütün KADIN sporcular başvurabilir. Turnuvaya kayıt yapan sporcular turnuva öncesi turnuvanın yapılacağı salonda 14.01.2027 tarih",
+   "id": "1a2dbba934a1",
+   "ilk_gorulme": "2026-12-22",
    "son_gorulme": "2026-12-22",
    "durum": "yaklasan"
   },
@@ -49469,7 +49567,7 @@
      "age": true
     }
    ],
-   "url": "https://www.bartin.tsf.org.tr/satranc-haberleri/428-tbmm-23-nisan-ulusal-egemenlik-ve-cocuk-bayrami-bartin-kozcagiz-satranc-turnuvasi-2026",
+   "url": "https://bartin.tsf.org.tr/satranc-haberleri/428-tbmm-23-nisan-ulusal-egemenlik-ve-cocuk-bayrami-bartin-kozcagiz-satranc-turnuvasi-2026",
    "kaynak": "site",
    "kaynak_metin": "TBMM 23 NİSAN ULUSAL EGEMENLİK VE ÇOCUK BAYRAMI BARTIN-KOZCAĞIZ SATRANÇ TURNUVASI TBMM 23 NİSAN ULUSAL EGEMENLİK VE ÇOCUK BAYRAMI BARTIN-KOZCAĞIZ SATRANÇ TURNUVASI İlimiz 2025 - 2026 Etkinlik Takviminde yer alan TBMM 23 NİSAN ULUSAL EGEMENLİK VE ÇOCUK BAYRAMI BARTIN- KOZCAĞIZ SATRANÇ TURNUVASI 18-19 Nisan 2026 tarihlerinde KOZCAĞIZ BELEDİYESİ TERMİNAL DÜĞÜN SALONUNDA 8 Yaş ve Altı,10 Yaş ve Altı ve 14 Yaş ve Altı olmak üzere toplam 3 kategoride gerçekleşecektir. Turnuvaya vizesi yapılmış 2019 ve",
    "id": "b38cc6a28437",
@@ -50928,7 +51026,7 @@
      "max": null
     }
    ],
-   "url": "https://www.bartin.tsf.org.tr/satranc-haberleri/431-19-mayis-atatuerkue-anma-ve-genclik-spor-bayrami-satranc-turnuvasi-2026",
+   "url": "https://bartin.tsf.org.tr/satranc-haberleri/431-19-mayis-atatuerkue-anma-ve-genclik-spor-bayrami-satranc-turnuvasi-2026",
    "kaynak": "site",
    "kaynak_metin": "19 MAYIS ATATÜRK'Ü ANMA VE GENÇLİK SPOR BAYRAMI SATRANÇ TURNUVASI 19 MAYIS ATATÜRK'Ü ANMA VE GENÇLİK SPOR BAYRAMI SATRANÇ TURNUVASI İlimiz 2025 - 2026 Etkinlik Takviminde yer alan 19 MAYIS ATATÜRK'Ü ANMA VE GENÇLİK SPOR BAYRAMI SATRANÇ TURNUVASI 16-17 Mayıs 2026 tarihlerinde BARTIN GENÇLİK MERKEZİ Çok amaçlı salonunda Açık olmak üzere toplam 1 kategoride gerçekleşecektir. Turnuvaya vizesi yapılmış 2019 ve öncesi doğumlu sporcular katılabilirler. * Turnuva Tarihi : 16-17 Mayıs 2026 * Turnuva Yeri",
    "id": "71a9137fe99e",
