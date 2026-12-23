@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-23T10:28",
+ "guncelleme": "2026-12-23T18:39",
  "ilk_kurulum": "2026-09-22",
  "kaynaklar": {
   "tsf": {
-   "tarama": "2026-12-23T10:28",
+   "tarama": "2026-12-23T18:39",
    "il_sayisi": 81
   },
   "yurtdisi": {
-   "tarama": "2026-12-23T10:28",
+   "tarama": "2026-12-23T18:39",
    "kaynak": "https://mychess.events"
   }
  },
@@ -37012,30 +37012,6 @@
    "durum": "yaklasan"
   },
   {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Isparta",
-   "name": "Isparta Şampiyona Hazırlık-2 Satranç Turnuvası 2026",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://isparta.tsf.org.tr/78-turnuvalar/730-isparta-sampiyona-hazrlk-2-satranc-turnuvas-2026",
-   "kaynak": "site",
-   "kaynak_metin": "Isparta Şampiyona Hazırlık-2 Satranç Turnuvası 2026 Isparta Şampiyona Hazırlık-2 Satranç Turnuvası 2026 Eşlendirme ve Sonuç Canlı Yayın Turnuva tarihi 26-27 Aralık 2026 Son başvuru 25 Aralık 2026, 18.00 Turnuva yeri Isparta Gençlik Merkezi Satranç Salonu ↗ Tempo 35 dk + 30 sn/hamle Kategoriler 7 Yaş, 8 Yaş, 10 Yaş ve Altı, 12 Yaş ve Altı, Açık Yönerge (PDF) Turnuva Kayıt Fotoğraf Galerisi ORGANİZASYON Ramazan DURMUŞ 0 506 155 06 17 Instagram WhatsApp",
-   "id": "8f10c243cfc9",
-   "ilk_gorulme": "2026-12-04",
-   "son_gorulme": "2026-12-20",
-   "durum": "yaklasan"
-  },
-  {
    "c": "JP",
    "ulke": "Japonya",
    "bayrak": "jp",
@@ -37617,7 +37593,7 @@
    "start": "2026-12-26",
    "end": "2026-12-27",
    "status": "a",
-   "reyting_turu": "UKD",
+   "reyting_turu": null,
    "sections": [
     {
      "n": "Yaş kategorileri",
@@ -37628,9 +37604,9 @@
    "kaynak": "site",
    "kaynak_metin": "Turnuva Haberleri Turnuva Haberleri MANİSA YILDIZLAR (13-18 YAŞ) İL BİRİNCİLİĞİ Manisa Yıldızlar (13-18 Yaş) il birinciliği satranç turnuvası 26-27 Aralık 2026 tarihlerinde 45''+30' temposunda GSB 75. Yıl Gençlik Merkezinde Yunusemre ilçesinde yapılacaktır. KAYITLAR AÇILDI YÖNERGE KATEGORİ KATEGORİ KRİTERİ KAYIT Kızlar Kategorisi 2009 ve 2014 Yılları ve Arasında Sporcular KIZLAR Genel Kategorisi 2009 ve 2014 Yılları ve Arasında Sporcular GENEL TÜRKİYE KUPASI SATRANÇ MANİSA İL BİRİNCİLİĞİ Kayıtla",
    "id": "fff88ca2c0db",
-   "tarih_degisti": "2026-12-19 → 2026-12-26",
    "ilk_gorulme": "2026-12-18",
    "son_gorulme": "2026-12-23",
+   "tarih_degisti": "2026-12-19 → 2026-12-26",
    "durum": "yaklasan"
   },
   {
@@ -38765,6 +38741,31 @@
    "c": "TR",
    "ulke": "Türkiye",
    "bayrak": "tr",
+   "il": "Burdur",
+   "name": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://burdur.tsf.org.tr/satranc-haberleri/857-2027-tuerkiye-kuecuekler-ve-yldzlar-satranc-sampiyonas",
+   "kaynak": "site",
+   "kaynak_metin": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonasına katılacak Lisans İli Burdur olan sporcularımızın 30.12.2026 tarihine kadar Burdur Satranç İl temsilcisi Ahmet ÇÖĞÜR ile iletişime geçmeleri gerekmektedir Ahmet ÇÖĞÜR - Burdur Satranç İl Temsilcisi- 0505 586 01 02 Sonraki >",
+   "id": "db94f62906ea",
+   "ilk_gorulme": "2026-12-23",
+   "son_gorulme": "2026-12-23",
+   "durum": "yaklasan"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
    "il": "Muğla",
    "name": "TURNUVA KAYIT →",
    "start": "2026-12-30",
@@ -38806,7 +38807,7 @@
    ],
    "url": "https://burdur.tsf.org.tr/satranc-haberleri/856-turkkadnhepondedir",
    "kaynak": "site",
-   "kaynak_metin": "TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TURNUVA TA RİHİ: 02-03 (CUMARTESİ-PAZAR) OCAK 2027 SON BAŞVURU TARİHİ: 31 ARALIK 2026 - 17.00 TURNUVA BAŞHAKEMİ TURNUVA YERİ: Burdur Merkez Kapalı Spor Salonu TURNUVA KAYIT TURNUVA YÖNERGESİ Turnuva Sayfası Sonraki >",
+   "kaynak_metin": "TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TĂśRKÄ°YE KADINLAR SATRANĂ‡ BURDUR Ä°L BÄ°RÄ°NCÄ°LÄ°ÄžÄ° TURNUVA TA RÄ°HÄ°: 02-03 (CUMARTESÄ°-PAZAR) OCAK 2027 SON BAĹžVURU TARÄ°HÄ°: 31 ARALIK 2026 - 17.00 TURNUVA BAĹžHAKEMÄ° TURNUVA YERÄ°: Burdur Merkez KapalÄ± Spor Salonu TURNUVA KAYIT TURNUVA YĂ–NERGESÄ° Turnuva SayfasÄ± < Ă–nceki Sonraki >",
    "id": "55cbd00d204c",
    "ilk_gorulme": "2026-12-12",
    "son_gorulme": "2026-12-23",
@@ -38885,7 +38886,7 @@
    ],
    "url": "https://konya.tsf.org.tr/",
    "kaynak": "site",
-   "kaynak_metin": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI (1-3 OCAK 2027) KONYA İLİ , KARATAY İLÇESİNDE 01OCAK- 03 OCAK 2027 tarihinlerinde KARATAY GENÇLİK MERKEZİNDE İsviçre sistem il e, 60 dakika 30 saniye eklemeli zaman temposu kullanılarak RIFAT MERT ANI Satranç Turnuvası düzenlenecektir. Turnuvaya başvurular 31.12.2026 Saat 17:00’den önce tamamlanmalıdır. YÖNERGE A KATEGORİSİ TURNUVA KAYIT B KATEGORİSİ TURNUVA KAYIT 14 YAŞ TURNUVA KAYIT 10 YAŞ TURNUVA KAYIT 8 YAŞ TURNUVA KAYIT ÖNEMLİ NOT: Turnuva kayıt ",
+   "kaynak_metin": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI (1-3 OCAK 2027) Rıfat Mert Akpınar’ın hatırasını yaşatmak amacıyla düzenlenen 5. Geleneksel Rıfat Mert Akpınar Anı Turnuvası, 1-3 Ocak 2027 tarihleri arasında Konya’da gerçekleştirilecek. Filiz-Hurşit Akpınar ile Yıldız Satranç ve Zekâ Kulübünün katkılarıyla hayata geçirilen organizasyon, Karatay Gençlik Merkezinin ev sahipliğinde satranç ailesini bir araya getirecek. Turnuvada sporculara toplam 230 bin TL ödül dağıtılacak. Turnuvada yer almak isteyen",
    "id": "edc61d5a1cf8",
    "ilk_gorulme": "2026-12-20",
    "son_gorulme": "2026-12-23",
@@ -39494,6 +39495,56 @@
    "lastmod": "2026-10-16T08:27:10+00:00",
    "id": "d9bc06d7ae52",
    "ilk_gorulme": "2026-10-16",
+   "son_gorulme": "2026-12-23",
+   "durum": "yaklasan"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Isparta",
+   "name": "Isparta Şampiyona Hazırlık-2 Satranç Turnuvası 2026",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://isparta.tsf.org.tr/78-turnuvalar/730-isparta-sampiyona-hazrlk-2-satranc-turnuvas-2026",
+   "kaynak": "site",
+   "kaynak_metin": "Isparta Şampiyona Hazırlık-2 Satranç Turnuvası 2026 Isparta Şampiyona Hazırlık-2 Satranç Turnuvası 2026 Eşlendirme ve Sonuç Canlı Yayın Turnuva tarihi 2-3 Ocak 2027 Son başvuru 1 Ocak 2027, 18.00 Turnuva yeri Isparta Gençlik Merkezi Satranç Salonu ↗ Tempo 35 dk + 30 sn/hamle Kategoriler 7 Yaş, 8 Yaş, 10 Yaş ve Altı, 12 Yaş ve Altı, Açık Yönerge (PDF) Turnuva Kayıt Fotoğraf Galerisi ORGANİZASYON Ramazan DURMUŞ 0 506 155 06 17 Instagram WhatsApp",
+   "id": "26d398183489",
+   "tarih_degisti": "2026-12-26 → 2027-01-02",
+   "ilk_gorulme": "2026-12-04",
+   "son_gorulme": "2026-12-23",
+   "durum": "yaklasan"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Karabük",
+   "name": "KARABÜK TÜRKİYE KUPASI İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://karabuk.tsf.org.tr/",
+   "kaynak": "site",
+   "kaynak_metin": "KARABÜK TÜRKİYE KUPASI İL BİRİNCİLİĞİ SATRANÇ TURNUVASI KARABÜK TÜRKİYE KUPASI İL BİRİNCİLİĞİ SATRANÇ TURNUVASI TURNUVA TARİHİ : 02-03/01/2027 (CUMARTESİ - PAZAR) TURNUVA SON KAYIT : 01 /01/2027 SAAT : 18.00 TEMPO : 45'+30'' EKLEMELİ TEMPO TURNUVA YERİ : DR. NECMETTİN ŞEYHOĞLU STADYUMU SATRANÇ SALONU ***TURNUVA FOTOĞRAFLARI*** KAYIT KONTROL BAŞLANGIÇ SAATİ : 09:00 BİTİŞ SAATİ : 09:30 dan sonra sporcular turnuvaya alınmayacaktır. Karabük Türkiye Kupası İl Birinciliği Satranç Turnuvasında ilk dört",
+   "id": "0ea20939af74",
+   "ilk_gorulme": "2026-12-23",
    "son_gorulme": "2026-12-23",
    "durum": "yaklasan"
   },
