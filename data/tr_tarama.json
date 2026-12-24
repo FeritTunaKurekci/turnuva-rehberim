@@ -1,12 +1,12 @@
 {
- "taranma": "2026-12-23T18:39",
+ "taranma": "2026-12-24T10:44",
  "surum": "0.4",
  "iller": [
   {
    "il": "Adana",
    "durum": "ok",
    "host": "adana.tsf.org.tr",
-   "adet": 2
+   "adet": 4
   },
   {
    "il": "Adıyaman",
@@ -18,7 +18,7 @@
    "il": "Afyonkarahisar",
    "durum": "ok",
    "host": "afyon.tsf.org.tr",
-   "adet": 1
+   "adet": 3
   },
   {
    "il": "Ağrı",
@@ -126,7 +126,7 @@
    "il": "Bursa",
    "durum": "ok",
    "host": "bursa.tsf.org.tr",
-   "adet": 1
+   "adet": 3
   },
   {
    "il": "Çanakkale",
@@ -246,7 +246,7 @@
    "il": "İzmir",
    "durum": "ok",
    "host": "izmir.tsf.org.tr",
-   "adet": 8
+   "adet": 9
   },
   {
    "il": "Kahramanmaraş",
@@ -456,7 +456,7 @@
    "il": "Tunceli",
    "durum": "ok",
    "host": "tunceli.tsf.org.tr",
-   "adet": 6
+   "adet": 5
   },
   {
    "il": "Uşak",
@@ -490,6 +490,26 @@
   }
  ],
  "turnuvalar": [
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Adana",
+   "name": "Eğitim Atölyesi Yıldırım Satranç Turnuvası",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://adana.tsf.org.tr/satranc-haberleri/1645-egitim-atoelyesi-yldrm-satranc-turnuvas",
+   "kaynak": "site",
+   "kaynak_metin": "Eğitim Atölyesi Yıldırım Satranç Turnuvası Eğitim Atölyesi Yıldırım Satranç Turnuvası Eğitim Atölyesi Yıldırım Satranç Turnuvası Kategori 18 Yaş ve Altı Kategorisi 2009–2014 yılları arasında doğan sporcular Tarih 3 Ocak 2027 Yer Çukurova Belediyesi Kahraman Olgaç Satranç Merkezi Son Başvuru 2 Ocak 2027 – 12.00 Yönerge Yarışma Yönergesi Yarışma Başvuruları 18 Yaş ve Altı Kategorisi 2009–2014 yılları arasında doğan sporcular Başvuru Yap Eğitim Atölyesi Bursluluk Sınavı Eğitim Atölyesi Yıldırım Sat"
+  },
   {
    "c": "TR",
    "ulke": "Türkiye",
@@ -530,6 +550,26 @@
    "url": "https://adana.tsf.org.tr/satranc-haberleri/1634-2027-tuerkiye-kuecuekler-ve-yldzlar-satranc-sampiyonas-antalyada-duezenlenecek",
    "kaynak": "site",
    "kaynak_metin": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası, 23-30 Ocak 2027 tarihleri arasında Antalya EXPO Alanı'nda gerçekleşecek. Türkiye'nin en büyük satranç buluşması olan şampiyona, 24 kategoride mücadele edecek 3.000'i aşkın sporcuyu, ailelerini ve antrenörlerini tek çatı altında bir araya getirecek. Birleşmiş Milletler İklim Zirvesi COP"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Adana",
+   "name": "TURNUVA SAYFALARI",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://adana.tsf.org.tr/turnuva-sayfalari",
+   "kaynak": "site",
+   "kaynak_metin": "TURNUVA SAYFALARI TURNUVA SAYFALARI EĞİTİM ATÖLYESİ YILDIRIM SATRANÇ TURNUVASI Eğitim Atölyesi Yıldırım Satranç Turnuvası Kategori 18 Yaş ve Altı Kategorisi 2009–2014 yılları arasında doğan sporcular Tarih 3 Ocak 2027 Yer Çukurova Belediyesi Kahraman Olgaç Satranç Merkezi Son Başvuru 2 Ocak 2027 – 12.00 Yönerge Yarışma Yönergesi Yarışma Başvuruları 18 Yaş ve Altı Kategorisi 2009–2014 yılları arasında doğan sporcular Başvuru Yap Eğitim Atölyesi Bursluluk Sınavı Eğitim Atölyesi Yıldırım Satranç Tu"
   },
   {
    "c": "TR",
@@ -614,6 +654,48 @@
    "url": "https://adiyaman.tsf.org.tr/satranc-haberleri/460-tbmm-23-nisan-ulusal-egemenlik-ve-cocuk-bayrami-satranc-turnuvasi",
    "kaynak": "site",
    "kaynak_metin": "TBMM 23 NİSAN ULUSAL EGEMENLİK VE ÇOCUK BAYRAMI SATRANÇ TURNUVASI TBMM 23 NİSAN ULUSAL EGEMENLİK VE ÇOCUK BAYRAMI SATRANÇ TURNUVASI TBMM 23 Nisan Ulusal Egemenlik ve Çocuk Bayramı Satranç Turnuvası 11-12 Nisan 2026 tarihleri arasında Yeni Mahalle Kapalı Spor Salonunda düzenlenecektir. Turnuva Adıyaman Gençlik ve Spor İl Müdürlüğü ile TSF Adıyaman İlTemsilciliği işbirliği ile düzenlenecektir. Turnuva kaydını yapan sporcuların 11Nisan 2026 tarihinde turnuvanın yapılacağı salonda Saat 09.00 ile 09:"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Afyonkarahisar",
+   "name": "AKTİF TURNUVALARIMIZ",
+   "start": "2027-05-19",
+   "end": "2027-05-19",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://afyon.tsf.org.tr/turnuva-arsivi/2026-2027-sezonu/904-aktif-turnuvalarimiz",
+   "kaynak": "site",
+   "kaynak_metin": "AKTİF TURNUVALARIMIZ Ana Sayfa Federasyon TSF Organizasyon TSF İletişim İl Temsilciliği Kulüplerimiz Hakemlerimiz Antrenörlerimiz Turnuvalar Turnuva Haberleri DUYURULAR Bağlantılar TSF Web Sitesi FIDE Spor Genel Müdürlüğü Resmi Gazete Milli Eğitim Bakanlığı İletişim AKTİF TURNUVALARIMIZ Sonraki > LİSANS İŞLEMLERİ Kaynaklar Satranç Haberleri Turnuva Haberleri Etkinlik Takvimi Turnuva Kayıt Turnuva Kayıt İPTAL Lisans Nasıl Çıkarılır? Antrenörlerimiz Hakemlerimiz TURNUVA ARŞİVİ 2026-2027 SEZONU 202"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Afyonkarahisar",
+   "name": "2026-2027 SEZONU TAMAMLANAN TURNUVALAR",
+   "start": "2027-05-19",
+   "end": "2027-05-19",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://afyon.tsf.org.tr/turnuva-arsivi/2026-2027-sezonu/903-2026-2027-sezonu-tamamlanan-turnuvalar",
+   "kaynak": "site",
+   "kaynak_metin": "2026-2027 SEZONU TAMAMLANAN TURNUVALAR Ana Sayfa Federasyon TSF Organizasyon TSF İletişim İl Temsilciliği Kulüplerimiz Hakemlerimiz Antrenörlerimiz Turnuvalar Turnuva Haberleri DUYURULAR Bağlantılar TSF Web Sitesi FIDE Spor Genel Müdürlüğü Resmi Gazete Milli Eğitim Bakanlığı İletişim 2026-2027 SEZONU TAMAMLANAN TURNUVALAR < Önceki Sonraki > LİSANS İŞLEMLERİ Kaynaklar Satranç Haberleri Turnuva Haberleri Etkinlik Takvimi Turnuva Kayıt Turnuva Kayıt İPTAL Lisans Nasıl Çıkarılır? Antrenörlerimiz Hak"
   },
   {
    "c": "TR",
@@ -825,8 +907,8 @@
    "bayrak": "tr",
    "il": "Antalya",
    "name": "2026 KUMLUCA BEYAZ ŞAH SPOR KULÜBÜ YENİ YIL SATRANÇ TURNUVASI",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
    "status": "a",
    "reyting_turu": null,
    "sections": [
@@ -837,7 +919,7 @@
    ],
    "url": "https://antalya.tsf.org.tr/turnuvalar/turnuva-haberleri/1328-2026kumlucayeniyil",
    "kaynak": "site",
-   "kaynak_metin": "2026 KUMLUCA BEYAZ ŞAH SPOR KULÜBÜ YENİ YIL SATRANÇ TURNUVASI 2026 KUMLUCA BEYAZ ŞAH SPOR KULÜBÜ YENİ YIL SATRANÇ TURNUVASI Antalya Gençlik ve Spor İl Müdürlüğü ve Antalya Satranç İl Temsilciliği tarafından düzenlenen Kumluca Beyaz Şah Spor Kulübü Yeni Yıl Satranç Turnuvası , 26-27 Aralık 2026 tarihinde Kumluca Gençlik Merkezi'nde gerçekleştirilecektir. Ödüller ve turnuva hakkındaki diğer bilgiler için turnuva yönergesine bakınız. TURNUVA YÖNERGESİ FIDE SATRANÇ KURALLARI GÖREVLİ HAKEMLER ULAŞIM "
+   "kaynak_metin": "2026 KUMLUCA BEYAZ ŞAH SPOR KULÜBÜ YENİ YIL SATRANÇ TURNUVASI 2026 KUMLUCA BEYAZ ŞAH SPOR KULÜBÜ YENİ YIL SATRANÇ TURNUVASI Antalya Gençlik ve Spor İl Müdürlüğü ve Antalya Satranç İl Temsilciliği tarafından düzenlenen Kumluca Beyaz Şah Spor Kulübü Yeni Yıl Satranç Turnuvası KUMLUCA GENÇLİK MERKEZİ'nin turnuva için geçici olarak elverişli olmadığı tespit edildiğinden ileri bir tarihe ertelenmiştir. Ödüller ve turnuva hakkındaki diğer bilgiler için turnuva yönergesine bakınız. TURNUVA YÖNERGESİ FI"
   },
   {
    "c": "TR",
@@ -906,8 +988,8 @@
    "bayrak": "tr",
    "il": "Aydın",
    "name": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası",
-   "start": "2026-12-25",
-   "end": "2026-12-27",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
    "status": "a",
    "reyting_turu": "ELO",
    "sections": [
@@ -918,7 +1000,7 @@
    ],
    "url": "https://aydin.tsf.org.tr/satranc-haberleri",
    "kaynak": "site",
-   "kaynak_metin": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Satranç Haberleri Aydın Aday ve Gelişim Hakem Kursları TSF Aydın / Hakem Kursları 2026 BAŞVURULAR AÇIK Aydın Aday ve Gelişim Hakem Kursları Aday Gelişim Afişleri büyütmek için tıklayınız Kurs Detayları Tarih 25–27 Aralık 2026 Kurs Yeri Güzelhisar Öğrenci Yurdu ↗ İl / İlçe Aydın / Efeler Gün Cuma – Pazar Katılım Bedeli 1.660 ₺ Kontenjan Her kurs için 40 kişi Eğitim Görevlisi Aday: Salih GÜZEL · Gelişim: Suat YILDIZ Kurs Yöneticisi Erhan ÇINKI"
+   "kaynak_metin": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Satranç Haberleri 2027 Yılı Antrenörlük Kursları Ön Talep Başvuruları Türkiye Satranç Federasyonu ÖN TALEP AÇIK 2027 Yılı Antrenörlük Kursları Ön Talep Başvuruları Afişi büyütmek için tıklayınız Kurs Detayları Kurs yılı 2027 Başvuru türü Çevrimiçi ön talep Son Başvuru 31 Aralık 2026 Perşembe TSF, 2027'de açacağı antrenörlük kurslarının takvimini adaylardan gelen taleplere göre planlayacak. Talepler il ve kademe bazında ele alınacak. Kursa ka"
   },
   {
    "c": "TR",
@@ -926,8 +1008,8 @@
    "bayrak": "tr",
    "il": "Aydın",
    "name": "Türkiye Kupası Satranç Aydın İl Birinciliği",
-   "start": "2026-12-25",
-   "end": "2026-12-27",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
    "status": "a",
    "reyting_turu": "ELO",
    "sections": [
@@ -938,7 +1020,7 @@
    ],
    "url": "https://aydin.tsf.org.tr/satranc-haberleri",
    "kaynak": "site",
-   "kaynak_metin": "Türkiye Kupası Satranç Aydın İl Birinciliği Satranç Haberleri Aydın Aday ve Gelişim Hakem Kursları TSF Aydın / Hakem Kursları 2026 BAŞVURULAR AÇIK Aydın Aday ve Gelişim Hakem Kursları Aday Gelişim Afişleri büyütmek için tıklayınız Kurs Detayları Tarih 25–27 Aralık 2026 Kurs Yeri Güzelhisar Öğrenci Yurdu ↗ İl / İlçe Aydın / Efeler Gün Cuma – Pazar Katılım Bedeli 1.660 ₺ Kontenjan Her kurs için 40 kişi Eğitim Görevlisi Aday: Salih GÜZEL · Gelişim: Suat YILDIZ Kurs Yöneticisi Erhan ÇINKIR · 0506 25"
+   "kaynak_metin": "Türkiye Kupası Satranç Aydın İl Birinciliği Satranç Haberleri 2027 Yılı Antrenörlük Kursları Ön Talep Başvuruları Türkiye Satranç Federasyonu ÖN TALEP AÇIK 2027 Yılı Antrenörlük Kursları Ön Talep Başvuruları Afişi büyütmek için tıklayınız Kurs Detayları Kurs yılı 2027 Başvuru türü Çevrimiçi ön talep Son Başvuru 31 Aralık 2026 Perşembe TSF, 2027'de açacağı antrenörlük kurslarının takvimini adaylardan gelen taleplere göre planlayacak. Talepler il ve kademe bazında ele alınacak. Kursa katılmak iste"
   },
   {
    "c": "TR",
@@ -2018,7 +2100,7 @@
    ],
    "url": "https://burdur.tsf.org.tr/satranc-haberleri/856-turkkadnhepondedir",
    "kaynak": "site",
-   "kaynak_metin": "TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TĂśRKÄ°YE KADINLAR SATRANĂ‡ BURDUR Ä°L BÄ°RÄ°NCÄ°LÄ°ÄžÄ° TURNUVA TA RÄ°HÄ°: 02-03 (CUMARTESÄ°-PAZAR) OCAK 2027 SON BAĹžVURU TARÄ°HÄ°: 31 ARALIK 2026 - 17.00 TURNUVA BAĹžHAKEMÄ° TURNUVA YERÄ°: Burdur Merkez KapalÄ± Spor Salonu TURNUVA KAYIT TURNUVA YĂ–NERGESÄ° Turnuva SayfasÄ± < Ă–nceki Sonraki >"
+   "kaynak_metin": "TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TURNUVA TA RİHİ: 02-03 (CUMARTESİ-PAZAR) OCAK 2027 SON BAŞVURU TARİHİ: 31 ARALIK 2026 - 17.00 TURNUVA BAŞHAKEMİ TURNUVA YERİ: Burdur Merkez Kapalı Spor Salonu TURNUVA KAYIT TURNUVA YÖNERGESİ Turnuva Sayfası < Önceki Sonraki >"
   },
   {
    "c": "TR",
@@ -2105,21 +2187,61 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Bursa",
-   "name": "2026-2027 TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİĞİ SEÇME TURNUVASI DUYURUSU",
+   "name": "2026-2027 TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİĞİ SEÇME TURNUVASI YARIŞMA SAYFASI",
    "start": "2026-12-26",
-   "end": "2026-12-26",
+   "end": "2026-12-27",
    "status": "a",
    "reyting_turu": null,
    "sections": [
     {
-     "n": "A Kategorisi",
-     "min": 1800,
+     "n": "Genel",
+     "min": null,
      "max": null
     }
    ],
-   "url": "https://bursa.tsf.org.tr/turnuvaduyurulari/1987-2026-2027-tuerkiye-kupasi-satranc-bursa-il-birinciligi-secme-turnuvasi-duyurusu",
+   "url": "https://bursa.tsf.org.tr/turnuvalar/turnuva-haberleri/1989-2026-2027-tuerkiye-kupasi-satranc-bursa-il-birinciligi-secme-turnuvasi-yarisma-sayfasi",
    "kaynak": "site",
-   "kaynak_metin": "2026-2027 TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİĞİ SEÇME TURNUVASI DUYURUSU 2026-2027 TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİĞİ SEÇME TURNUVASI DUYURUSU Turnuva 2026-2027 TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİĞİ SEÇME TURNUVASI Organizasyon BURSA GSİM & BURSA SATRANÇ İL TEMSİLCİLİĞİ Turnuva Tarihi 26 Aralık 2026 Cumartesi - 27 Aralık 2026 Pazar Turnuva Yeri GSB NİLÜFER GENÇLİK MERKEZİ Kategoriler Açık Kategori Tempo 45 Dakika+30 Saniye Eklemeli Tempo Tur Sayısı 7 Tur Başvuru Şartları Tur"
+   "kaynak_metin": "2026-2027 TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİĞİ SEÇME TURNUVASI YARIŞMA SAYFASI 2026-2027 TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİĞİ SEÇME TURNUVASI YARIŞMA SAYFASI 2026-2027 TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİĞİ SEÇME TURNUVASI; 26-27 Aralık 2026 tarihlerinde ; GSB Nilüfer Gençlik Merkezi 'nde gerçekleştirilecek turnuvaya, 218 sporcu başvuruda bulunmuştur. Kayıt kontrol işlemleri Cumartesi günü 09.00–09.30 saatleri arasında yapılacak olup, birinci tur saat 10.00’da başlayacaktır. 2"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Bursa",
+   "name": "İNEGÖL HIZLI SATRANÇ TURNUVASI DUYURUSU",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://bursa.tsf.org.tr/turnuvaduyurulari/1988-inegoel-hizli-satranc-turnuvasi-duyurusu",
+   "kaynak": "site",
+   "kaynak_metin": "İNEGÖL HIZLI SATRANÇ TURNUVASI DUYURUSU İNEGÖL HIZLI SATRANÇ TURNUVASI DUYURUSU Turnuva İNEGÖL HIZLI SATRANÇ TURNUVASI Organizasyon İNEGÖL SATRANÇ KULÜBÜ Turnuva Tarihi 02 Ocak 2027 Cumartesi Turnuva Yeri ÖZEL ALTINNESİL OKULLARI Kategoriler 8 Yaş ve Altı Kategorisi 10 Yaş ve Altı Kategorisi 14 Yaş ve Altı Kategorisi A Kategorisi Kontenjan Her kategorinin kontenjanı 64 sporcu ile sınırlı olup kesin kayıt listesine göre sadece ilk 64 sporcu yarışabilecektir. Tempo 10 Dakika + 5 Saniye Eklemeli Te"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Türkiye geneli",
+   "name": "Turnuva Haberleri",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "status": "a",
+   "reyting_turu": "ELO",
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://bursa.tsf.org.tr/turnuvalar/turnuva-haberleri",
+   "kaynak": "site",
+   "kaynak_metin": "Turnuva Haberleri Yarışma Sayfaları 2026-2027 TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİĞİ SEÇME TURNUVASI YARIŞMA SAYFASI 2026-2027 TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİĞİ SEÇME TURNUVASI; 26-27 Aralık 2026 tarihlerinde ; GSB Nilüfer Gençlik Merkezi 'nde gerçekleştirilecek turnuvaya, 218 sporcu başvuruda bulunmuştur. Kayıt kontrol işlemleri Cumartesi günü 09.00–09.30 saatleri arasında yapılacak olup, birinci tur saat 10.00’da başlayacaktır. 2026-2027 TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİ"
   },
   {
    "c": "TR",
@@ -3068,26 +3190,6 @@
    "c": "TR",
    "ulke": "Türkiye",
    "bayrak": "tr",
-   "il": "Gaziantep",
-   "name": "Turnuva Haberleri",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://gaziantep.tsf.org.tr/turnuvalar/turnuva-haberleri",
-   "kaynak": "site",
-   "kaynak_metin": "Turnuva Haberleri 25 Aralık Gaziantep'in Kurtuluşu Satranç Turnuvası 25 Aralık Gaziantep'in Kurtuluşu Satranç Turnuvası 26-27 Aralık 2026 tarihlerinde Şahinbey Belediyesi Kongre ve Sanat Merkezi'bde (Akkent) yapılacaktır. Turnuva 4 kategoride gerçekleştirilecek olup her kategoride ilk üç dereceyi elde eden sporculara Kupa ve Madalya verilecektir. Ayrıca Şahinbey Belediyesi tarafından aşağıdaki tabloda belirtildiği şekilde toplam 200.000 TL nakdi ödül verilecektir. Nakdi Ödüller: Şahinbey Kongre "
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
    "il": "Gümüşhane",
    "name": "TBMM 23 Nisan Ulusal Egemenlik ve Çocuk Bayramı Satranç Turnuvası - GÜMÜŞHANE / Merkez",
    "start": "2027-04-23",
@@ -3208,26 +3310,6 @@
    "url": "https://hatay.tsf.org.tr/satranc-haberleri/1669-25-aralk-gaziantepin-kurtulusu-satranc-turnuvas",
    "kaynak": "site",
    "kaynak_metin": "25 Aralık Gaziantep'in Kurtuluşu Satranç Turnuvası 25 Aralık Gaziantep'in Kurtuluşu Satranç Turnuvası 25 Aralık Gaziantep'in Kurtuluşu Satranç Turnuvası 26-27 Aralık 2026 tarihlerinde Şahinbey Belediyesi Kongre ve Sanat Merkezi'bde (Akkent) yapılacaktır. Turnuva 4 kategoride gerçekleştirilecek olup her kategoride ilk üç dereceyi elde eden sporculara Kupa ve Madalya verilecektir. Ayrıca Şahinbey Belediyesi tarafından aşağıdaki tabloda belirtildiği şekilde toplam 200.000 TL nakdi ödül verilecektir"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Hatay",
-   "name": "Turnuva Haberleri",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "status": "a",
-   "reyting_turu": "ELO",
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://hatay.tsf.org.tr/turnuvalar/turnuva-haberleri",
-   "kaynak": "site",
-   "kaynak_metin": "Turnuva Haberleri Ana Sayfa İl Temsilciliği Organizasyon İl Tertip Kurulu İl Hakem Kurulu İl Basın ve Yayın Kurulu İl Eğitim Kurulu İl Veli Koordinasyon Kur. İl Organizsyon Kurulu İl Düzenleme Kurulu İl Teknik Kurulu Federasyon TSF Organizasyon Temsilcilikler TSF İletişim Turnuvalar Turnuva Haberleri Etkinlik Takvimi Eğitimler Eğitim Programları Satranç Dersleri Bağlantılar Resmi Gazete Milli Eğitim Bakanlığı Satranç Merkezleri TSF Web Sitesi FIDE Spor Genel Müdürlüğü İletişim SAMANDAĞ YENİ YILA"
   },
   {
    "c": "TR",
@@ -3614,6 +3696,27 @@
    "url": "https://izmir.tsf.org.tr/turnuvalar/2647-tekfen-koleji-4-geleneksel-anaokullari-satranc-senligi",
    "kaynak": "site",
    "kaynak_metin": "TEKFEN KOLEJİ 4. GELENEKSEL ANAOKULLARI SATRANÇ ŞENLİĞİ TEKFEN KOLEJİ 4. GELENEKSEL ANAOKULLARI SATRANÇ ŞENLİĞİ Tekfen Koleji & İzmir Satranç İl Temsilciliği katkılarıyla satranç şenliği düzenlenecektir. \"Tekfen Koleji 4. Geleneksel Anaokulları Satranç Şenliği\" 27 Aralık 2026 tarihinde Tekfen Koleji Gaziemir Kampüsü'nde yapılacaktır. Turnuvaya, 2022-2021 yıllarında doğan ve Balçova, Buca, Gaziemir, Güzelbahçe, Konak, Karabağlar, Menderes, Narlıdere, Sarnıç, Torbalı ilçelerinde ikamet eden veya b"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "İzmir",
+   "name": "2026-2027 EĞİTİM ÖĞRETİM YILI ÖDEMİŞ GENÇLİK SPOR İLÇE MÜDÜRLÜĞÜ OKULLAR ARASI SATRANÇ TURNUVASI",
+   "start": "2027-01-18",
+   "end": "2027-01-22",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://izmir.tsf.org.tr/turnuvalar/2659-2026-2027-egitim-oegretim-yili-oedemis-genclik-spor-ilce-mueduerluegue-okullar-arasi-satranc-turnuvasi",
+   "kaynak": "site",
+   "kaynak_metin": "2026-2027 EĞİTİM ÖĞRETİM YILI ÖDEMİŞ GENÇLİK SPOR İLÇE MÜDÜRLÜĞÜ OKULLAR ARASI SATRANÇ TURNUVASI 2026-2027 EĞİTİM ÖĞRETİM YILI ÖDEMİŞ GENÇLİK SPOR İLÇE MÜDÜRLÜĞÜ OKULLAR ARASI SATRANÇ TURNUVASI İzmir GSİM ve İzmir Satranç İl Temsilciliği tarafından satranç turnuvası düzenlenecektir. \"2026-2027 Eğitim Öğretim Yılı Ödemiş Gençlik Spor İlçe Müdürlüğü Okullar Arası Satranç Turnuvası \" 18-22 Ocak 2027 tarihlerinde Ödemiş Gençlik Merkezinde oynanacaktır. Turnuvaya Gençlik ve Spor İl/İlçe Müdürlükleri "
   },
   {
    "c": "TR",
@@ -4413,26 +4516,6 @@
    "url": "https://malatya.tsf.org.tr/satranc-haberleri",
    "kaynak": "site",
    "kaynak_metin": "Turnuvalar Satranç Haberleri FEDERASYON HABERLERİ SAYFASININ TAMAMINI GÖRMEK İÇİN YUKARIDA SAĞDA BULUNAN ÇUBUĞU ALTA DOĞRU KAYDIRINIZ... 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek. 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası, 23-30 Ocak 2027 tarihleri arasında Antalya EXPO Alanı'nda gerçekleşecek. Türkiye'nin en büyük satranç buluşması olan şampiyona, 24 kategoride mücadele edecek 3.000'i aşkın sporcuyu, ailelerini ve antrenörlerini tek çatı altında"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Manisa",
-   "name": "Turnuva Haberleri",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://manisa.tsf.org.tr/turnuvalar/turnuva-haberleri",
-   "kaynak": "site",
-   "kaynak_metin": "Turnuva Haberleri Turnuva Haberleri MANİSA YILDIZLAR (13-18 YAŞ) İL BİRİNCİLİĞİ Manisa Yıldızlar (13-18 Yaş) il birinciliği satranç turnuvası 26-27 Aralık 2026 tarihlerinde 45''+30' temposunda GSB 75. Yıl Gençlik Merkezinde Yunusemre ilçesinde yapılacaktır. KAYITLAR AÇILDI YÖNERGE KATEGORİ KATEGORİ KRİTERİ KAYIT Kızlar Kategorisi 2009 ve 2014 Yılları ve Arasında Sporcular KIZLAR Genel Kategorisi 2009 ve 2014 Yılları ve Arasında Sporcular GENEL TÜRKİYE KUPASI SATRANÇ MANİSA İL BİRİNCİLİĞİ Kayıtla"
   },
   {
    "c": "TR",
@@ -6534,26 +6617,6 @@
    "url": "https://tunceli.tsf.org.tr/78-turnuvalar/267-2026-19-mays-mueze",
    "kaynak": "site",
    "kaynak_metin": "19 MAYIS ATATÜRK'Ü ANMA, GENÇLİK VE SPOR BAYRAMI TUNCELİ YILDIRIM SATRANÇ TURNUVASI 19 MAYIS ATATÜRK'Ü ANMA, GENÇLİK VE SPOR BAYRAMI TUNCELİ YILDIRIM SATRANÇ TURNUVASI 19 Mayıs Atatürk'ü Anma, Gençlik ve Spor Bayramı Tunceli Yıldırım Satranç Turnuvası 20 - 21 Mayıs 2026 tarihlerinde yapılacaktır. TURNUVA YERİ : TUNCELİ MÜZESİ (KONUM) KAYIT KONTROL : 20 Mayıs 2026 Cumartesi en geç 17. 30'a dek hakem masasında adınız olan listeye + işareti koydurunuz. KATEGORİLER: 19 Mayıs Turnuvas ı'nda maçlar 12"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Tunceli",
-   "name": "TBMM 23 NİSAN ULUSAL EGEMENLİK VE ÇOCUK BAYRAMI TUNCELİ SATRANÇ TURNUVASI",
-   "start": "2027-04-23",
-   "end": "2027-04-23",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://tunceli.tsf.org.tr/78-turnuvalar/266-23-nisan-2026-tbmm",
-   "kaynak": "site",
-   "kaynak_metin": "TBMM 23 NİSAN ULUSAL EGEMENLİK VE ÇOCUK BAYRAMI TUNCELİ SATRANÇ TURNUVASI TBMM 23 NİSAN ULUSAL EGEMENLİK VE ÇOCUK BAYRAMI TUNCELİ SATRANÇ TURNUVASI TBMM 23 Nisan Ulusal Egemenlik ve Çocuk Bayramı Tunceli Satranç Turnuvası 11 - 12 Nisan 2026 tarihlerinde yapılacaktır. TURNUVA YERİ : TUNCELİ HÜSEYİN GÜNTAŞ İL HALK KÜTÜPHANESİ (KONUM) KAYIT KONTROL : 11 Nisan 2026 Cumartesi en geç 09.30'a dek hakem masasında adınız olan listeye + işareti koydurunuz. KATEGORİLER: 8 Yaş ve Altı Kategorisi-Genel 10 Ya"
   },
   {
    "c": "TR",
