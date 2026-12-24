@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-24T10:45",
+ "guncelleme": "2026-12-24T18:30",
  "ilk_kurulum": "2026-09-22",
  "kaynaklar": {
   "tsf": {
-   "tarama": "2026-12-24T10:44",
+   "tarama": "2026-12-24T18:30",
    "il_sayisi": 81
   },
   "yurtdisi": {
-   "tarama": "2026-12-24T10:45",
+   "tarama": "2026-12-24T18:30",
    "kaynak": "https://mychess.events"
   }
  },
@@ -36377,9 +36377,9 @@
    "kaynak": "site",
    "kaynak_metin": "2026-2027 TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİĞİ SEÇME TURNUVASI YARIŞMA SAYFASI 2026-2027 TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİĞİ SEÇME TURNUVASI YARIŞMA SAYFASI 2026-2027 TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİĞİ SEÇME TURNUVASI; 26-27 Aralık 2026 tarihlerinde ; GSB Nilüfer Gençlik Merkezi 'nde gerçekleştirilecek turnuvaya, 218 sporcu başvuruda bulunmuştur. Kayıt kontrol işlemleri Cumartesi günü 09.00–09.30 saatleri arasında yapılacak olup, birinci tur saat 10.00’da başlayacaktır. 2",
    "id": "2ff64fefe185",
-   "tarih_degisti": "2026-12-26 → 2026-12-26",
    "ilk_gorulme": "2026-12-20",
    "son_gorulme": "2026-12-24",
+   "tarih_degisti": "2026-12-26 → 2026-12-26",
    "durum": "yaklasan"
   },
   {
@@ -37520,6 +37520,30 @@
    "c": "TR",
    "ulke": "Türkiye",
    "bayrak": "tr",
+   "il": "Sakarya",
+   "name": "SAKARYA İL BİRİNCİLİKLERİ SATRANÇ TURNUVALARI",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://sakarya.tsf.org.tr/",
+   "kaynak": "site",
+   "kaynak_metin": "SAKARYA İL BİRİNCİLİKLERİ SATRANÇ TURNUVALARI Turnuva detayları her turnuvanın yönergesinde belirtilmiştir. Kayıt yapmadan önce mutlaka yönergeleri okuyunuz. KADINLAR İL BİRİNCİLİĞİ 26-27 ARALIK 2026 YÖNERGE EŞLENDİRME VE SONUÇLAR FOTOĞRAFLAR TÜRKİYE KUPASI SAKARYA İL BİRİNCİLİĞİ 8-9-10 OCAK 2027 YÖNERGE TURNUVA KAYIT FOTOĞRAFLAR EMEKTARLAR İL BİRİNCİLİĞİ 16-17 OCAK 2027 YÖNERGE TURNUVA KAYIT FOTOĞRAFLAR GENÇLER İL BİRİNCİLİĞİ 16-17 OCAK 2027 YÖNERGE TURNUVA KAYIT FOTOĞRAFLAR YILDIZLAR ( 13-18 Y",
+   "id": "e742ec7ca6d8",
+   "ilk_gorulme": "2026-12-24",
+   "son_gorulme": "2026-12-24",
+   "durum": "yaklasan"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
    "il": "İzmir",
    "name": "TED İZMİR KOLEJİ SATRANÇ TURNUVASI",
    "start": "2026-12-26",
@@ -37685,6 +37709,30 @@
    "kaynak_metin": "TÜRKİYE KUPASI KARAMAN SATRANÇ İL BİRİNCİLİĞİ TÜRKİYE KUPASI KARAMAN SATRANÇ İL BİRİNCİLİĞİ Karaman “Türkiye Kupası Satranç Karaman İl Birinciliği \" 26-27.12. 2026 Tarihlerinde Yeni Karaman Stadyumu Satranç Salonunda yapılacaktır. Yarışmaya Gençlik Spor İl/İlçe Spor Müdürlüklerinden çıkartılan TSF Lisansına sahip, 2026 – 2027 yılı vizesi yapılmış, 2020 ve önceki Yıllarda doğan sporcular katılabilir. Turnuva Detayları: TURNUVA Türkiye Kupası Satranç Karaman İl Birinciliği ORGANİZASYON Karaman GSM",
    "id": "b510b98e1687",
    "ilk_gorulme": "2026-12-20",
+   "son_gorulme": "2026-12-24",
+   "durum": "yaklasan"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Kastamonu",
+   "name": "TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://kastamonu.tsf.org.tr/satranc-haberleri",
+   "kaynak": "site",
+   "kaynak_metin": "TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ Satranç Haberleri ERTELEME 26-27 ARALIK 2026 TARİHLERİNDE YAPILMASI PLANLANAN TÜRKİYE KUPASI KASTAMONU SATRANÇ İL BİRİNCİLİĞİ 02-03 OCAK 2027 TARİHLERİNE ERTELENMİŞTİR. SPORCULARIMIZIN KAYITLARINI İLGİLİ TARİHLERE GÖRE GÜNCELLEMELERİ GEREKMEKTEDİR. TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ TURNUVA KAYDI YAPAN SPORCULARIN E -DEVLET SPOR BİLGİ SİSTEMİ ÜZERİNDEN DE KAYIT YAPMALARI GEREKMEKTEDİR. E-",
+   "id": "9d56c5693eae",
+   "ilk_gorulme": "2026-12-24",
    "son_gorulme": "2026-12-24",
    "durum": "yaklasan"
   },
@@ -38812,9 +38860,9 @@
    "kaynak": "site",
    "kaynak_metin": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Satranç Haberleri 2027 Yılı Antrenörlük Kursları Ön Talep Başvuruları Türkiye Satranç Federasyonu ÖN TALEP AÇIK 2027 Yılı Antrenörlük Kursları Ön Talep Başvuruları Afişi büyütmek için tıklayınız Kurs Detayları Kurs yılı 2027 Başvuru türü Çevrimiçi ön talep Son Başvuru 31 Aralık 2026 Perşembe TSF, 2027'de açacağı antrenörlük kurslarının takvimini adaylardan gelen taleplere göre planlayacak. Talepler il ve kademe bazında ele alınacak. Kursa ka",
    "id": "5829c8397639",
-   "tarih_degisti": "2026-12-25 → 2026-12-31",
    "ilk_gorulme": "2026-12-13",
    "son_gorulme": "2026-12-24",
+   "tarih_degisti": "2026-12-25 → 2026-12-31",
    "durum": "yaklasan"
   },
   {
@@ -38836,7 +38884,7 @@
    ],
    "url": "https://burdur.tsf.org.tr/satranc-haberleri/856-turkkadnhepondedir",
    "kaynak": "site",
-   "kaynak_metin": "TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TURNUVA TA RİHİ: 02-03 (CUMARTESİ-PAZAR) OCAK 2027 SON BAŞVURU TARİHİ: 31 ARALIK 2026 - 17.00 TURNUVA BAŞHAKEMİ TURNUVA YERİ: Burdur Merkez Kapalı Spor Salonu TURNUVA KAYIT TURNUVA YÖNERGESİ Turnuva Sayfası < Önceki Sonraki >",
+   "kaynak_metin": "TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TĂśRKÄ°YE KADINLAR SATRANĂ‡ BURDUR Ä°L BÄ°RÄ°NCÄ°LÄ°ÄžÄ° TURNUVA TA RÄ°HÄ°: 02-03 (CUMARTESÄ°-PAZAR) OCAK 2027 SON BAĹžVURU TARÄ°HÄ°: 31 ARALIK 2026 - 17.00 TURNUVA BAĹžHAKEMÄ° TURNUVA YERÄ°: Burdur Merkez KapalÄ± Spor Salonu TURNUVA KAYIT TURNUVA YĂ–NERGESÄ° Turnuva SayfasÄ± < Ă–nceki Sonraki >",
    "id": "55cbd00d204c",
    "ilk_gorulme": "2026-12-12",
    "son_gorulme": "2026-12-24",
@@ -51877,7 +51925,7 @@
    "kaynak_metin": "İSCEHİSAR 19 MAYIS ATATÜRK'Ü ANMA GENÇLİK VE SPOR BAYRAMI SATRANÇ TURNUVASI İSCEHİSAR 19 MAYIS ATATÜRK'Ü ANMA GENÇLİK VE SPOR BAYRAMI SATRANÇ TURNUVASI < Önceki Sonraki >",
    "id": "d5de5c0092cd",
    "ilk_gorulme": "2026-12-20",
-   "son_gorulme": "2026-12-23",
+   "son_gorulme": "2026-12-24",
    "durum": "yaklasan"
   },
   {
