@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-25T10:51",
+ "guncelleme": "2026-12-25T18:24",
  "ilk_kurulum": "2026-09-22",
  "kaynaklar": {
   "tsf": {
-   "tarama": "2026-12-25T10:51",
+   "tarama": "2026-12-25T18:24",
    "il_sayisi": 81
   },
   "yurtdisi": {
-   "tarama": "2026-12-25T10:51",
+   "tarama": "2026-12-25T18:24",
    "kaynak": "https://mychess.events"
   }
  },
@@ -33846,31 +33846,6 @@
    "oynandi_tarihi": "2026-12-21"
   },
   {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Çorum",
-   "name": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://corum.tsf.org.tr/haberler",
-   "kaynak": "site",
-   "kaynak_metin": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek Haberler 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek Türkiye'nin en büyük satranç buluşması olan şampiyona, 24 kategoride mücadele edecek 3.000'i aşkın sporcuyu, ailelerini ve antrenörlerini tek çatı altında bir araya getirecek. Birleşmiş Milletler İklim Zirvesi COP31'e de ev sahipliği yapan Antalya EXPO Alanı, geniş yarışma salonları, velilere ayrılan özel bölümleri ve etkinlik alan",
-   "id": "943b03fd1ba2",
-   "ilk_gorulme": "2026-12-14",
-   "son_gorulme": "2026-12-20",
-   "durum": "oynandi",
-   "oynandi_tarihi": "2026-12-21"
-  },
-  {
    "c": "FR",
    "ulke": "Fransa",
    "bayrak": "fr",
@@ -35865,16 +35840,17 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "status": "a",
-   "reyting_turu": "ELO",
+   "reyting_turu": null,
    "sections": [
     {
-     "n": "Yaş kategorileri",
-     "age": true
+     "n": "Genel",
+     "min": null,
+     "max": null
     }
    ],
-   "url": "https://hatay.tsf.org.tr/satranc-haberleri",
+   "url": "https://hatay.tsf.org.tr/satranc-haberleri/1669-25-aralk-gaziantepin-kurtulusu-satranc-turnuvas",
    "kaynak": "site",
-   "kaynak_metin": "25 Aralık Gaziantep'in Kurtuluşu Satranç Turnuvası Satranç Haberleri 25 Aralık Gaziantep'in Kurtuluşu Satranç Turnuvası 25 Aralık Gaziantep'in Kurtuluşu Satranç Turnuvası 26-27 Aralık 2026 tarihlerinde Şahinbey Belediyesi Kongre ve Sanat Merkezi'bde (Akkent) yapılacaktır. Turnuva 4 kategoride gerçekleştirilecek olup her kategoride ilk üç dereceyi elde eden sporculara Kupa ve Madalya verilecektir. Ayrıca Şahinbey Belediyesi tarafından aşağıdaki tabloda belirtildiği şekilde toplam 200.000 TL nakdi",
+   "kaynak_metin": "25 Aralık Gaziantep'in Kurtuluşu Satranç Turnuvası 25 Aralık Gaziantep'in Kurtuluşu Satranç Turnuvası 25 Aralık Gaziantep'in Kurtuluşu Satranç Turnuvası 26-27 Aralık 2026 tarihlerinde Şahinbey Belediyesi Kongre ve Sanat Merkezi'bde (Akkent) yapılacaktır. Turnuva 4 kategoride gerçekleştirilecek olup her kategoride ilk üç dereceyi elde eden sporculara Kupa ve Madalya verilecektir. Ayrıca Şahinbey Belediyesi tarafından aşağıdaki tabloda belirtildiği şekilde toplam 200.000 TL nakdi ödül verilecektir",
    "id": "ed97d7d2ffac",
    "ilk_gorulme": "2026-12-22",
    "son_gorulme": "2026-12-25",
@@ -36098,9 +36074,9 @@
      "age": true
     }
    ],
-   "url": "https://hatay.tsf.org.tr/satranc-haberleri",
+   "url": "https://hatay.tsf.org.tr/turnuvalar/turnuva-haberleri",
    "kaynak": "site",
-   "kaynak_metin": "2025 Türkiye Yaş Kategorisi Şampiyonası Satranç Haberleri 25 Aralık Gaziantep'in Kurtuluşu Satranç Turnuvası 25 Aralık Gaziantep'in Kurtuluşu Satranç Turnuvası 26-27 Aralık 2026 tarihlerinde Şahinbey Belediyesi Kongre ve Sanat Merkezi'bde (Akkent) yapılacaktır. Turnuva 4 kategoride gerçekleştirilecek olup her kategoride ilk üç dereceyi elde eden sporculara Kupa ve Madalya verilecektir. Ayrıca Şahinbey Belediyesi tarafından aşağıdaki tabloda belirtildiği şekilde toplam 200.000 TL nakdi ödül veril",
+   "kaynak_metin": "2025 Türkiye Yaş Kategorisi Şampiyonası Ana Sayfa İl Temsilciliği Organizasyon İl Tertip Kurulu İl Hakem Kurulu İl Basın ve Yayın Kurulu İl Eğitim Kurulu İl Veli Koordinasyon Kur. İl Organizsyon Kurulu İl Düzenleme Kurulu İl Teknik Kurulu Federasyon TSF Organizasyon Temsilcilikler TSF İletişim Turnuvalar Turnuva Haberleri Etkinlik Takvimi Eğitimler Eğitim Programları Satranç Dersleri Bağlantılar Resmi Gazete Milli Eğitim Bakanlığı Satranç Merkezleri TSF Web Sitesi FIDE Spor Genel Müdürlüğü İleti",
    "id": "ede67874ea4f",
    "ilk_gorulme": "2026-12-22",
    "son_gorulme": "2026-12-25",
@@ -36920,7 +36896,7 @@
    ],
    "url": "https://denizli.tsf.org.tr/",
    "kaynak": "site",
-   "kaynak_metin": "DENİZLİ MBA OKULLARI SATRANÇ TURNUVASI BİLGİLENDİRME : YÖNERGEMİZE GÖRE İ L DIŞINDAN SPORCULAR OYNAYAMAYACAKLARDIR. İlimizde 26-27 Aralık 2026 Tarihlerinde Denizli MBA okulları Spor Salonunda Denizli MBA Okulları Satranç Turnuvası yapılacaktır. Turnuvamız Ödüllüdür. Turnuva Yönergesi Turnuva Kayıt Lütfen Turnuvamıza Kayıt olmadan önce yönergeyi okuyunuz. Turnuvamıza Yalnızca Denizli'de ikamet eden sporcularımız katılabilecektir. Turnuvamız 5 Tur üzerinden yapılacaktır. \"MBA OKULLARI MİNİKLER SAT",
+   "kaynak_metin": "DENİZLİ MBA OKULLARI SATRANÇ TURNUVASI MBA Okulları Denizli Kampüsü BİLGİLENDİRME : YÖNERGEMİZE GÖRE İ L DIŞINDAN SPORCULAR OYNAYAMAYACAKLARDIR. İlimizde 26-27 Aralık 2026 Tarihlerinde Denizli MBA okulları Spor Salonunda Denizli MBA Okulları Satranç Turnuvası yapılacaktır. Turnuvamız Ödüllüdür. Turnuva Yönergesi Turnuva Kayıt Lütfen Turnuvamıza Kayıt olmadan önce yönergeyi okuyunuz. Turnuvamıza Yalnızca Denizli'de ikamet eden sporcularımız katılabilecektir. Turnuvamız 5 Tur üzerinden yapılacaktı",
    "id": "56622dec53a4",
    "ilk_gorulme": "2026-11-19",
    "son_gorulme": "2026-12-25",
@@ -38866,6 +38842,31 @@
    "ilk_gorulme": "2026-12-13",
    "son_gorulme": "2026-12-25",
    "tarih_degisti": "2026-12-25 → 2026-12-31",
+   "durum": "yaklasan"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Çorum",
+   "name": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://corum.tsf.org.tr/haberler",
+   "kaynak": "site",
+   "kaynak_metin": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek Haberler 2027 Yılı Antrenörlük Kursları Ön Talep Başvuruları Başladı Federasyonumuzun 2027 yılı antrenörlük kurs takvimini, il ve kademe bazında iletilecek talepler doğrultusunda planlamak amacıyla ön talepler alınmaya başlanmıştır. Kurslara katılmayı planlayan adayların en geç 31 Aralık 2026 tarihine kadar ön talep formunu çevrim içi olarak doldurmaları önemle rica olunur. Önemli Not: Ön talep başvuruları yalnızca pl",
+   "id": "943b03fd1ba2",
+   "tarih_degisti": "2026-12-19 → 2026-12-31",
+   "ilk_gorulme": "2026-12-14",
+   "son_gorulme": "2026-12-25",
    "durum": "yaklasan"
   },
   {
@@ -40897,9 +40898,9 @@
    "kaynak": "site",
    "kaynak_metin": "TÜRKİYE KUPASI BALIKESİR SATRANÇ İL BİRİNCİLİĞİ TURNUVASI TÜRKİYE KUPASI BALIKESİR SATRANÇ İL BİRİNCİLİĞİ TURNUVASI Turnuva TÜRKİYE KUPASI BALIKESİR SATRANÇ İL BİRİNCİLİĞİ Organizasyon BALIKESİR GSHİM & BALIKESİR TSF İL TEMSİLCİLİĞİ Turnuva Tarihi 08-10 OCAK 2027 CUMA-CUMARTESİ-PAZAR Turnuva Yeri YASEMİN ADAR SPOR KOMPLEKSİ SATRANÇ SALONU Kategoriler AÇIK KATEGORİ Kontenjan Sınır yok Tempo 45' + 30\" Eklemeli Tempo Tur Sayısı Katılımcı Sayısına Göre YARIŞMA YÖNERGESİ Başvuru Şartları 2020 ve önce",
    "id": "b6846f245971",
-   "tarih_degisti": "2027-01-01 → 2027-01-08",
    "ilk_gorulme": "2026-12-10",
    "son_gorulme": "2026-12-25",
+   "tarih_degisti": "2027-01-01 → 2027-01-08",
    "durum": "yaklasan"
   },
   {
@@ -41414,6 +41415,32 @@
    "kaynak_metin": "YILDIZLAR (13 - 18 YAŞ) DİYARBAKIR SATRANÇ İL BİRİNCİLİĞİ YILDIZLAR (13 - 18 YAŞ) DİYARBAKIR SATRANÇ İL BİRİNCİLİĞİ 09-10 Ocak 2027 tarihlerinde Yıldızlar Diyarbakır Satranç İl Birinciliği Diyarbakır Yeni Stadyum Satranç Salonunda düzenlenecektir. Turnuvaya, Gençlik ve Spor İl/İlçe Müdürlükleri tarafından düzenlenen TSF lisansına sahip, 2026-2027 yılı vizesi yapılmış 2009-2014 yılları ve arasında doğan, T.C. vatandaşı olan ve FIDE'de (TUR) görünen sporcular katılabilir. Son kayıt tarihi 08 Ocak ",
    "id": "ee5595900266",
    "ilk_gorulme": "2026-12-12",
+   "son_gorulme": "2026-12-25",
+   "durum": "yaklasan"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Çorum",
+   "name": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://corum.tsf.org.tr/haberler/765-2027-tuerkiye-kuecuekler-ve-yldzlar-satranc-sampiyonas-antalyada-duezenlenecek",
+   "kaynak": "site",
+   "kaynak_metin": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek Türkiye'nin en büyük satranç buluşması olan şampiyona, 24 kategoride mücadele edecek 3.000'i aşkın sporcuyu, ailelerini ve antrenörlerini tek çatı altında bir araya getirecek. Birleşmiş Milletler İklim Zirvesi COP31'e de ev sahipliği yapan Antalya EXPO Alanı, geniş yarışma salonları, velilere ayrılan özel bölümleri ve etkinlik alanlarıyla o",
+   "id": "04409312cb28",
+   "tarih_degisti": "2027-01-18 → 2027-01-10",
+   "ilk_gorulme": "2026-12-14",
    "son_gorulme": "2026-12-25",
    "durum": "yaklasan"
   },
@@ -42640,31 +42667,6 @@
    "kaynak_metin": "2026-2027 İstanbul Okul Sporları Bölge Turnuvaları Hakkında Duyuru.. 2026-2027 İstanbul Okul Sporları Bölge Turnuvaları Hakkında Duyuru.. İstanbul Okul Sporları Bölge Turnuvaları Küçükler-Yıldızlar ve Gençler kategorilerinde Ocak-Şubat 2027 tarihlerinde düzenlenecektir. İstanbul Bölge ve Final Turnuvalarına Okul sporları Mahalli lisansına sahip sporcular katılım gösterebilir, 2. küme sporcu lisansına sahip sporcular turnuvaya katılım gösteremezler. Turnuva formatına göre; okullar her kategoride ",
    "id": "808b5315ebb5",
    "ilk_gorulme": "2026-10-20",
-   "son_gorulme": "2026-12-25",
-   "durum": "yaklasan"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Çorum",
-   "name": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek",
-   "start": "2027-01-18",
-   "end": "2027-01-18",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://corum.tsf.org.tr/haberler/765-2027-tuerkiye-kuecuekler-ve-yldzlar-satranc-sampiyonas-antalyada-duezenlenecek",
-   "kaynak": "site",
-   "kaynak_metin": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek Türkiye'nin en büyük satranç buluşması olan şampiyona, 24 kategoride mücadele edecek 3.000'i aşkın sporcuyu, ailelerini ve antrenörlerini tek çatı altında bir araya getirecek. Birleşmiş Milletler İklim Zirvesi COP31'e de ev sahipliği yapan Antalya EXPO Alanı, geniş yarışma salonları, velilere ayrılan özel bölümleri ve etkinlik alanlarıyla o",
-   "id": "04409312cb28",
-   "ilk_gorulme": "2026-12-14",
    "son_gorulme": "2026-12-25",
    "durum": "yaklasan"
   },
