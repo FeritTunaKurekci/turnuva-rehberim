@@ -1,5 +1,5 @@
 {
- "taranma": "2026-12-26T17:43",
+ "taranma": "2026-12-26T21:34",
  "surum": "0.4",
  "iller": [
   {
@@ -174,7 +174,7 @@
    "il": "Elazığ",
    "durum": "ok",
    "host": "elazig.tsf.org.tr",
-   "adet": 7
+   "adet": 8
   },
   {
    "il": "Erzincan",
@@ -438,7 +438,7 @@
    "il": "Tekirdağ",
    "durum": "ok",
    "host": "tekirdag.tsf.org.tr",
-   "adet": 2
+   "adet": 5
   },
   {
    "il": "Tokat",
@@ -2745,27 +2745,6 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Elazığ",
-   "name": "ENGELLİLER HAFTASI HIZLI SATRANÇ TURNUVASI",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://elazig.tsf.org.tr/satranc-haberleri/680-sporokullarihizlisatrancturnuvasi-6",
-   "kaynak": "site",
-   "kaynak_metin": "ENGELLİLER HAFTASI HIZLI SATRANÇ TURNUVASI ENGELLİLER HAFTASI HIZLI SATRANÇ TURNUVASI Engelliler Haftası Hızlı Satranç Turnuvası 27 Aralık 2026 Pazar günü Elazığ Atatürk Stadyumu Satranç Salonunda yapılacaktır. 10 dakika + 5 saniye eklemeli tempo ile tek kategoride oynanacak olan turnuda i lk beş dereceyi elde eden sporculara madalya verilecektir. Turnuvaya katılan tüm sporculara başarılar dileriz. YÖNERGE TURNUVA KAYIT Bizi İnstagramdan , X hesabımızdan veya whatsapp kanalımızdan takip edebilir"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Elazığ",
    "name": "2027 TÜRKİYE KUPASI ELAZIĞ İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
    "start": "2027-01-09",
    "end": "2027-01-10",
@@ -2778,9 +2757,30 @@
      "max": null
     }
    ],
-   "url": "https://elazig.tsf.org.tr/satranc-haberleri/679-2026-tuerkiye-kupasi-elazig-il-birinciligi-satranc-turnuvasi-4",
+   "url": "https://elazig.tsf.org.tr/satranc-haberleri/684-2026-tuerkiye-kupasi-elazig-il-birinciligi-satranc-turnuvasi-5",
    "kaynak": "site",
    "kaynak_metin": "2027 TÜRKİYE KUPASI ELAZIĞ İL BİRİNCİLİĞİ SATRANÇ TURNUVASI 2027 TÜRKİYE KUPASI ELAZIĞ İL BİRİNCİLİĞİ SATRANÇ TURNUVASI 2027 Türkiye Kupası Elazığ İl Birinciliği Satranç Turnuvası 08-09-10 Ocak 2027 tarihlerinde Elazığ Atatürk Stadyumu Satranç Salonunda yapılacaktır. Turnuvaya Gençlik ve Spor İl / İlçe Müdürlükleri tarafından düzenlenen TSF lisansına sahip, 2026-2027 yılı vizesi yapılmış 2020 ve önceki yıllarda doğan T.C. vatandaşı sporcular katılabilirler. Turnuva tek kategoride düzenlenecektir"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Elazığ",
+   "name": "ENGELLİLER HAFTASI HIZLI SATRANÇ TURNUVASI",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://elazig.tsf.org.tr/satranc-haberleri/683-sporokullarihizlisatrancturnuvasi-7",
+   "kaynak": "site",
+   "kaynak_metin": "ENGELLİLER HAFTASI HIZLI SATRANÇ TURNUVASI ENGELLİLER HAFTASI HIZLI SATRANÇ TURNUVASI Engelliler Haftası Hızlı Satranç Turnuvası 27 Aralık 2026 Pazar günü Elazığ Atatürk Stadyumu Satranç Salonunda yapılacaktır. 10 dakika + 5 saniye eklemeli tempo ile tek kategoride oynanacak olan turnuda i lk beş dereceyi elde eden sporculara madalya verilecektir. Turnuvaya katılan tüm sporculara başarılar dileriz. YÖNERGE EŞLENDİRME / SONUÇ Bizi İnstagramdan , X hesabımızdan veya whatsapp kanalımızdan takip ede"
   },
   {
    "c": "TR",
@@ -2884,6 +2884,26 @@
    "url": "https://elazig.tsf.org.tr/satranc-haberleri/638-okul-sporlar-satranc-elazg-13",
    "kaynak": "site",
    "kaynak_metin": "2025-2026 ÖĞRETİM YILI ELAZIĞ OKUL SPORLARI SATRANÇ TURNUVALARI 2025-2026 ÖĞRETİM YILI ELAZIĞ OKUL SPORLARI SATRANÇ TURNUVALARI Gençlik ve Spor İl Müdürlüğümüzün 2025-2026 Eğitim Öğ retim Yılı Okul Sporları faaliyetleri kapsamında, TSF Elazığ İl Temsilciliği tarafından düzenlenecek olan Okul Sporları S atranç Turnuvaları 17-27 Şubat tarihlerinde Elazığ Atatürk Stadyumu Satranç Salonunda yapılacaktır. Turnuva toplam 10 kategoride gerçekleştirilecektir. Turnuvaya kayıtlarınızı aşağıda bulunan ilgi"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Elazığ",
+   "name": "ENGELLİLER HAFTASI HIZLI SATRANÇ TURNUVASI",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "status": "a",
+   "reyting_turu": "ELO",
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://elazig.tsf.org.tr/satranc-haberleri",
+   "kaynak": "site",
+   "kaynak_metin": "ENGELLİLER HAFTASI HIZLI SATRANÇ TURNUVASI Satranç Haberleri 2027 TÜRKİYE KUPASI ELAZIĞ İL BİRİNCİLİĞİ SATRANÇ TURNUVASI 2027 Türkiye Kupası Elazığ İl Birinciliği Satranç Turnuvası 08-09-10 Ocak 2027 tarihlerinde Elazığ Atatürk Stadyumu Satranç Salonunda yapılacaktır. Turnuvaya Gençlik ve Spor İl / İlçe Müdürlükleri tarafından düzenlenen TSF lisansına sahip, 2026-2027 yılı vizesi yapılmış 2020 ve önceki yıllarda doğan T.C. vatandaşı sporcular katılabilirler. Turnuva tek kategoride düzenlenecekti"
   },
   {
    "c": "TR",
@@ -3749,8 +3769,8 @@
    "bayrak": "tr",
    "il": "Kastamonu",
    "name": "TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
+   "start": "2027-02-08",
+   "end": "2027-02-09",
    "status": "a",
    "reyting_turu": null,
    "sections": [
@@ -3761,27 +3781,7 @@
    ],
    "url": "https://kastamonu.tsf.org.tr/satranc-haberleri",
    "kaynak": "site",
-   "kaynak_metin": "TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ Satranç Haberleri ERTELEME 26-27 ARALIK 2026 TARİHLERİNDE YAPILMASI PLANLANAN TÜRKİYE KUPASI KASTAMONU SATRANÇ İL BİRİNCİLİĞİ 02-03 OCAK 2027 TARİHLERİNE ERTELENMİŞTİR. SPORCULARIMIZIN KAYITLARINI İLGİLİ TARİHLERE GÖRE GÜNCELLEMELERİ GEREKMEKTEDİR. TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ TURNUVA KAYDI YAPAN SPORCULARIN E -DEVLET SPOR BİLGİ SİSTEMİ ÜZERİNDEN DE KAYIT YAPMALARI GEREKMEKTEDİR. E-"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Kastamonu",
-   "name": "2026-2027 OKUL SPORLARI İL BİRİNCİLİĞİ",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://kastamonu.tsf.org.tr/satranc-haberleri",
-   "kaynak": "site",
-   "kaynak_metin": "2026-2027 OKUL SPORLARI İL BİRİNCİLİĞİ Satranç Haberleri ERTELEME 26-27 ARALIK 2026 TARİHLERİNDE YAPILMASI PLANLANAN TÜRKİYE KUPASI KASTAMONU SATRANÇ İL BİRİNCİLİĞİ 02-03 OCAK 2027 TARİHLERİNE ERTELENMİŞTİR. SPORCULARIMIZIN KAYITLARINI İLGİLİ TARİHLERE GÖRE GÜNCELLEMELERİ GEREKMEKTEDİR. TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ TURNUVA KAYDI YAPAN SPORCULARIN E -DEVLET SPOR BİLGİ SİSTEMİ ÜZERİNDEN DE KAYIT YAPMALARI GEREKMEKTEDİR. E-d"
+   "kaynak_metin": "TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ Satranç Haberleri TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ TURNUVA KAYDI YAPAN SPORCULARIN E -DEVLET SPOR BİLGİ SİSTEMİ ÜZERİNDEN DE KAYIT YAPMALARI GEREKMEKTEDİR. E-devlet giriş Spor Bilgi Sistemi - Uygulamaya git Sağ üst köşede kendisi kısmına tıkla velayet kullanıcısına geç Solda başvurular - Ulusal Spor Projeleri Yeni başvuru İl Kastamonu- Spor Dalı satranç - ilçe merkez - Proje Yerel Spor "
   },
   {
    "c": "TR",
@@ -3789,8 +3789,8 @@
    "bayrak": "tr",
    "il": "Kastamonu",
    "name": "KASTAMONU YILDIZLAR (13-18 YAŞ) İL BİRİNCİLİĞİ",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
+   "start": "2027-02-08",
+   "end": "2027-02-09",
    "status": "a",
    "reyting_turu": null,
    "sections": [
@@ -3801,7 +3801,7 @@
    ],
    "url": "https://kastamonu.tsf.org.tr/satranc-haberleri",
    "kaynak": "site",
-   "kaynak_metin": "KASTAMONU YILDIZLAR (13-18 YAŞ) İL BİRİNCİLİĞİ Satranç Haberleri ERTELEME 26-27 ARALIK 2026 TARİHLERİNDE YAPILMASI PLANLANAN TÜRKİYE KUPASI KASTAMONU SATRANÇ İL BİRİNCİLİĞİ 02-03 OCAK 2027 TARİHLERİNE ERTELENMİŞTİR. SPORCULARIMIZIN KAYITLARINI İLGİLİ TARİHLERE GÖRE GÜNCELLEMELERİ GEREKMEKTEDİR. TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ TURNUVA KAYDI YAPAN SPORCULARIN E -DEVLET SPOR BİLGİ SİSTEMİ ÜZERİNDEN DE KAYIT YAPMALARI GEREKMEKTE"
+   "kaynak_metin": "KASTAMONU YILDIZLAR (13-18 YAŞ) İL BİRİNCİLİĞİ Satranç Haberleri TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ TURNUVA KAYDI YAPAN SPORCULARIN E -DEVLET SPOR BİLGİ SİSTEMİ ÜZERİNDEN DE KAYIT YAPMALARI GEREKMEKTEDİR. E-devlet giriş Spor Bilgi Sistemi - Uygulamaya git Sağ üst köşede kendisi kısmına tıkla velayet kullanıcısına geç Solda başvurular - Ulusal Spor Projeleri Yeni başvuru İl Kastamonu- Spor Dalı satranç - ilçe merkez - Proje Yere"
   },
   {
    "c": "TR",
@@ -3809,8 +3809,8 @@
    "bayrak": "tr",
    "il": "Kastamonu",
    "name": "KASTAMONU KÜÇÜKLER (7-12 YAŞ) İL BİRİNCİLİĞİ",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
+   "start": "2027-02-08",
+   "end": "2027-02-09",
    "status": "a",
    "reyting_turu": null,
    "sections": [
@@ -3821,7 +3821,27 @@
    ],
    "url": "https://kastamonu.tsf.org.tr/satranc-haberleri",
    "kaynak": "site",
-   "kaynak_metin": "KASTAMONU KÜÇÜKLER (7-12 YAŞ) İL BİRİNCİLİĞİ Satranç Haberleri ERTELEME 26-27 ARALIK 2026 TARİHLERİNDE YAPILMASI PLANLANAN TÜRKİYE KUPASI KASTAMONU SATRANÇ İL BİRİNCİLİĞİ 02-03 OCAK 2027 TARİHLERİNE ERTELENMİŞTİR. SPORCULARIMIZIN KAYITLARINI İLGİLİ TARİHLERE GÖRE GÜNCELLEMELERİ GEREKMEKTEDİR. TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ TURNUVA KAYDI YAPAN SPORCULARIN E -DEVLET SPOR BİLGİ SİSTEMİ ÜZERİNDEN DE KAYIT YAPMALARI GEREKMEKTEDİ"
+   "kaynak_metin": "KASTAMONU KÜÇÜKLER (7-12 YAŞ) İL BİRİNCİLİĞİ Satranç Haberleri TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ TURNUVA KAYDI YAPAN SPORCULARIN E -DEVLET SPOR BİLGİ SİSTEMİ ÜZERİNDEN DE KAYIT YAPMALARI GEREKMEKTEDİR. E-devlet giriş Spor Bilgi Sistemi - Uygulamaya git Sağ üst köşede kendisi kısmına tıkla velayet kullanıcısına geç Solda başvurular - Ulusal Spor Projeleri Yeni başvuru İl Kastamonu- Spor Dalı satranç - ilçe merkez - Proje Yerel "
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Kastamonu",
+   "name": "KASTAMONU 24 KASIM BAŞÖĞRETMEN SATRANÇ TURNUVASI",
+   "start": "2027-02-08",
+   "end": "2027-02-09",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://kastamonu.tsf.org.tr/satranc-haberleri",
+   "kaynak": "site",
+   "kaynak_metin": "KASTAMONU 24 KASIM BAŞÖĞRETMEN SATRANÇ TURNUVASI Satranç Haberleri TÜRKİYE KUPASI KASTAMONU İL BİRİNCİLİĞİ TURNUVA YÖNERGESİ İÇİN TIKLAYINIZ TURNUVA KAYDI İÇİN TIKLAYINIZ TURNUVA KAYDI YAPAN SPORCULARIN E -DEVLET SPOR BİLGİ SİSTEMİ ÜZERİNDEN DE KAYIT YAPMALARI GEREKMEKTEDİR. E-devlet giriş Spor Bilgi Sistemi - Uygulamaya git Sağ üst köşede kendisi kısmına tıkla velayet kullanıcısına geç Solda başvurular - Ulusal Spor Projeleri Yeni başvuru İl Kastamonu- Spor Dalı satranç - ilçe merkez - Proje Ye"
   },
   {
    "c": "TR",
@@ -6281,6 +6301,47 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Tekirdağ",
+   "name": "YENİ YIL SATRANÇ TURNUVASI",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://tekirdag.tsf.org.tr/satranc-haberleri/1256-yeni-yil-satranc-turnuvasi",
+   "kaynak": "site",
+   "kaynak_metin": "YENİ YIL SATRANÇ TURNUVASI YENİ YIL SATRANÇ TURNUVASI 09-10 Ocak 2027 Tarihlerinde Tekirdağ GSİM ve TSF Tekirdağ İl Temsilciliği organizatörlüğünde Tekirdağ İli Çorlu İlçesi Çorlu Çok Amaçlı Spor Salonunda 7 Yaş, 8 Yaş ile 10 ve 14 Yaş ve Altı Kategorilerinde gerçekleştirilecek satranç turnuvamızın kontenjanı başvuru tarih sırasına göre 32 sporcu ile sınırlıdır ve 5 Tur bireysel İsviçre Sistemi ile 35'+30\" eklemeli tempo ile uygulanacaktır. Başvurular 07 Ocak .2027 saat 17.00'da tamamlanacatır. "
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Tekirdağ",
+   "name": "HIZLI SATRANÇ TEKİRDAĞ İL BİRİNCİLİĞİ",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://tekirdag.tsf.org.tr/satranc-haberleri/1255-hizli-satranc-tekirdag-il-birinciligi",
+   "kaynak": "site",
+   "kaynak_metin": "HIZLI SATRANÇ TEKİRDAĞ İL BİRİNCİLİĞİ HIZLI SATRANÇ TEKİRDAĞ İL BİRİNCİLİĞİ 17 Ocak 2027 Tarihin de Tekirdağ GSİM ve TSF Tekirdağ İl temsilciliği organizatörlüğünde Tekirdağ İli Süleymanpaşa İlçesi Buz Sporları Salonunda Açık Kategoride gerçekleştirilecek satranç turnuvamız, 7 Tur bireysel İsviçre Sistemi ile 10'+5\" eklemeli tempo ile uygulanacaktır. Başvurular 15.01.2027 saat 17.00'da tamamlanacatır. Tüm sporccularımıza başarılar dileriz. TURNUVA YÖNERGESİ < Prev Next >"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Tekirdağ",
    "name": "TÜRKİYE KUPASI TEKİRDAĞ İL BİRİNCİLİĞİ(2026-2027)",
    "start": "2026-12-26",
    "end": "2026-12-27",
@@ -6296,6 +6357,26 @@
    "url": "https://tekirdag.tsf.org.tr/satranc-haberleri/1253-tuerkiye-kupasi-tekirdag-il-birinciligi2026-2027",
    "kaynak": "site",
    "kaynak_metin": "TÜRKİYE KUPASI TEKİRDAĞ İL BİRİNCİLİĞİ(2026-2027) TÜRKİYE KUPASI TEKİRDAĞ İL BİRİNCİLİĞİ(2026-2027) TÜRKİYE KUPASI TEKİRDAĞ İL BİRİNCİLİĞİ(2026-2027) 26–27 Aralık 2026 tarihlerinde Süleymanpaşa ilçemizde bulunan Buz Sporları Salonu'nda, Tekirdağ Gençlik ve Spor İl Müdürlüğü (GSİM) ve TSF Tekirdağ İl Temsilciliği koordinatörlüğünde Türkiye Kupası Satranç Tekirdağ İl Birinciliği gerçekleştirilecektir. * Yarışma Direktörü: Side Dayan — Tel: +90 543 660 28 32 — E-posta: This e-mail address is being "
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Tekirdağ",
+   "name": "Cumhuriyet Kupası",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "status": "a",
+   "reyting_turu": "UKD",
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://tekirdag.tsf.org.tr/kupalar/cumhuriyet-kupasi",
+   "kaynak": "site",
+   "kaynak_metin": "Cumhuriyet Kupası Satranç Haberleri YENİ YIL SATRANÇ TURNUVASI 09-10 Ocak 2027 Tarihlerinde Tekirdağ GSİM ve TSF Tekirdağ İl Temsilciliği organizatörlüğünde Tekirdağ İli Çorlu İlçesi Çorlu Çok Amaçlı Spor Salonunda 7 Yaş, 8 Yaş ile 10 ve 14 Yaş ve Altı Kategorilerinde gerçekleştirilecek satranç turnuvamızın kontenjanı başvuru tarih sırasına göre 32 sporcu ile sınırlıdır ve 5 Tur bireysel İsviçre Sistemi ile 35'+30\" eklemeli tempo ile uygulanacaktır. Başvurular 07 Ocak .2027 saat 17.00'da tamamla"
   },
   {
    "c": "TR",
