@@ -1,5 +1,5 @@
 {
- "taranma": "2026-12-28T11:46",
+ "taranma": "2026-12-28T22:17",
  "surum": "0.4",
  "iller": [
   {
@@ -132,7 +132,7 @@
    "il": "Çanakkale",
    "durum": "ok",
    "host": "canakkale.tsf.org.tr",
-   "adet": 0
+   "adet": 1
   },
   {
    "il": "Çankırı",
@@ -150,7 +150,7 @@
    "il": "Denizli",
    "durum": "ok",
    "host": "denizli.tsf.org.tr",
-   "adet": 12
+   "adet": 1
   },
   {
    "il": "Diyarbakır",
@@ -234,13 +234,13 @@
    "il": "Isparta",
    "durum": "ok",
    "host": "isparta.tsf.org.tr",
-   "adet": 1
+   "adet": 2
   },
   {
    "il": "İstanbul",
    "durum": "ok",
    "host": "istanbul.tsf.org.tr",
-   "adet": 5
+   "adet": 6
   },
   {
    "il": "İzmir",
@@ -366,7 +366,7 @@
    "il": "Nevşehir",
    "durum": "ok",
    "host": "nevsehir.tsf.org.tr",
-   "adet": 1
+   "adet": 6
   },
   {
    "il": "Niğde",
@@ -773,7 +773,7 @@
    ],
    "url": "https://ankara.tsf.org.tr/images/2026/Il_Turnuvalar/eylul_ukd/Ankara_Eyll_Ay_UKD_Satran_Turnuvas.pdf",
    "kaynak": "site",
-   "kaynak_metin": "2026 Türkiye Küçükler Satranç Şampiyonası Ankara İl Birinciliği 7-10 yaş kategorileri 2/3 Ocak 2027 tarihlerinde Sincan Spor Kompleksi'nde düzenlenecektir. 2026 Türkiye Küçükler Satranç Şampiyonası Ankara İl Birinciliği 7-10 yaş kategorileri 2/3 Ocak 2027 tarihlerinde Sincan Spor Kompleksi'nde düzenlenecektir."
+   "kaynak_metin": "2026 Türkiye Küçükler Satranç Şampiyonası Ankara İl Birinciliği 7-10 yaş kategorileri 2/3 Ocak 2027 tarihlerinde Sincan Spor Kompleksi'nde düzenlenecektir. "
   },
   {
    "c": "TR",
@@ -929,7 +929,7 @@
    "start": "2026-12-31",
    "end": "2026-12-31",
    "status": "a",
-   "reyting_turu": "ELO",
+   "reyting_turu": "UKD",
    "sections": [
     {
      "n": "Yaş kategorileri",
@@ -949,7 +949,7 @@
    "start": "2026-12-31",
    "end": "2026-12-31",
    "status": "a",
-   "reyting_turu": "ELO",
+   "reyting_turu": "UKD",
    "sections": [
     {
      "n": "Yaş kategorileri",
@@ -1958,7 +1958,7 @@
    ],
    "url": "https://burdur.tsf.org.tr/84-satranc-haberleri/856-turkkadnhepondedir",
    "kaynak": "site",
-   "kaynak_metin": "TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TURNUVA TA RİHİ: 02-03 (CUMARTESİ-PAZAR) OCAK 2027 SON BAŞVURU TARİHİ: 31 ARALIK 2026 - 17.00 TURNUVA BAŞHAKEMİ TURNUVA YERİ: Burdur Merkez Kapalı Spor Salonu TURNUVA KAYIT TURNUVA YÖNERGESİ Turnuva Sayfası"
+   "kaynak_metin": "TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TURNUVA TA RİHİ: 02-03 (CUMARTESİ-PAZAR) OCAK 2027 SON BAŞVURU TARİHİ: 31 ARALIK 2026 - 17.00 TURNUVA BAŞHAKEMİ NA Recep GÜLEK 536 696 53 19 TURNUVA YERİ: Burdur Merkez Kapalı Spor Salonu TURNUVA KAYIT TURNUVA YÖNERGESİ Turnuva Sayfası"
   },
   {
    "c": "TR",
@@ -1979,6 +1979,27 @@
    "url": "https://bursa.tsf.org.tr/turnuvaduyurulari/1988-inegoel-hizli-satranc-turnuvasi-duyurusu",
    "kaynak": "site",
    "kaynak_metin": "İNEGÖL HIZLI SATRANÇ TURNUVASI DUYURUSU İNEGÖL HIZLI SATRANÇ TURNUVASI DUYURUSU Turnuva İNEGÖL HIZLI SATRANÇ TURNUVASI Organizasyon İNEGÖL SATRANÇ KULÜBÜ Turnuva Tarihi 02 Ocak 2027 Cumartesi Turnuva Yeri ÖZEL ALTINNESİL OKULLARI Kategoriler 8 Yaş ve Altı Kategorisi 10 Yaş ve Altı Kategorisi 14 Yaş ve Altı Kategorisi A Kategorisi Kontenjan Her kategorinin kontenjanı 64 sporcu ile sınırlı olup kesin kayıt listesine göre sadece ilk 64 sporcu yarışabilecektir. Tempo 10 Dakika + 5 Saniye Eklemeli Te"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Çanakkale",
+   "name": "ÇANAKKALE KADINLAR İL BİRİNCİLİĞİ",
+   "start": "2027-01-08",
+   "end": "2027-01-10",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://canakkale.tsf.org.tr/",
+   "kaynak": "site",
+   "kaynak_metin": "ÇANAKKALE KADINLAR İL BİRİNCİLİĞİ Turnuva TÜRKİYE KADINLAR ÇANAKKALE SATRANÇ İL BİRİNCİLİĞİ Organizasyon ÇANAKKALE GSİM & ÇANAKKALE SATRANÇ İL TEMSİLCİLİĞİ Turnuva Tarihi 8-10 OCAK 2027 Turnuva Yeri ÇANAKKALE SPORCU GELİŞİM MERKEZİ (ADLİYE ARKASINDA) Kategoriler Tek kategori Kontenjan - Tempo 45’+30” Eklemeli Tempo Tur Sayısı MADDE 2.4 UYGULANIR Ödüller İlk beş dereceyi elde eden sporculara Madalya verilecektir. Son Başvuru 07 OCAK 2027 17:00 Başvuru Formu TURNUVA KAYIT LİNKİ | Kayıt İptal TURNU"
   },
   {
    "c": "TR",
@@ -2089,9 +2110,9 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Denizli",
-   "name": "TÜRKİYE ŞAMPİYONASINA HAZIRLIK DENİZLİ YAŞ GRUPLARI SATRANÇ TURNUVASI",
-   "start": "2027-01-16",
-   "end": "2027-01-17",
+   "name": "ÇAL 19 Mayıs Atatürk'ü Anma Ve Gençlik ve Spor Bayramı Satranç Turnuvası",
+   "start": "2027-05-19",
+   "end": "2027-05-19",
    "status": "a",
    "reyting_turu": null,
    "sections": [
@@ -2103,235 +2124,7 @@
    ],
    "url": "https://denizli.tsf.org.tr/",
    "kaynak": "site",
-   "kaynak_metin": "TÜRKİYE ŞAMPİYONASINA HAZIRLIK DENİZLİ YAŞ GRUPLARI SATRANÇ TURNUVASI İlimizde 16-17 Ocak 2027 Tarihlerinde Pamukkale Satranç Salonu'nda Türkiye Şampiyonasına Hazırlık Denizli Yaş Grupları Satranç Turnuvası yapılacaktır. Turnuvamız 45+30 Tempoludur. Turnuva Yönergesi Turnuva Kayıt "
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Denizli",
-   "name": "DENİZLİ KADINLAR İL BİRİNCİLİĞİ 2027",
-   "start": "2027-01-02",
-   "end": "2027-01-03",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://denizli.tsf.org.tr/",
-   "kaynak": "site",
-   "kaynak_metin": "DENİZLİ KADINLAR İL BİRİNCİLİĞİ 2027 İlimizde 2-3 Ocak 2027 tarihlerinde Denizli Kadınlar İl Birinciliği Satranç Turnuvası Pamukkale Satranç Salonunda yapılacaktır. Turnuva Yönergesi Turnuva Kayıt "
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Denizli",
-   "name": "DENİZLİ EMEKTARLAR İL BİRİNCİLİĞİ",
-   "start": "2027-01-02",
-   "end": "2027-01-03",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://denizli.tsf.org.tr/",
-   "kaynak": "site",
-   "kaynak_metin": "DENİZLİ EMEKTARLAR İL BİRİNCİLİĞİ İlimizde 2-3 Ocak 2027 Tarihlerinde Denizli Emektarlar İl Birinciliği Satranç Turnuvası Pamukkale Satranç Salonunda yapılacaktır. Turnuva Yönergesi Turnuva Kayıt "
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Denizli",
-   "name": "DENİZLİ GENÇLER İL BİRİNCİLİĞİ 2027",
-   "start": "2027-01-09",
-   "end": "2027-01-10",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://denizli.tsf.org.tr/",
-   "kaynak": "site",
-   "kaynak_metin": "DENİZLİ GENÇLER İL BİRİNCİLİĞİ 2027 İlimizde 9-10 Ocak 2027 Tarihlerinde Pamukkale Satranç Salonunda Denizli Gençler İl Birinciliği Satranç Turnuvası yapılacaktır. Turnuva Yönergesi Turnuva Kayıt "
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Denizli",
-   "name": "2026-2027 ÖĞRETİM YILI OKULLARARASI MAHALLİ KÜÇÜKLER SATRANÇ TURNUVASI",
-   "start": "2027-02-15",
-   "end": "2027-02-16",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://denizli.tsf.org.tr/",
-   "kaynak": "site",
-   "kaynak_metin": "2026-2027 ÖĞRETİM YILI OKULLARARASI MAHALLİ KÜÇÜKLER SATRANÇ TURNUVASI İlimizde 15-16 Şubat 2027 Tarihlerinde 2026-2027 Öğretim Yılı Okullararası Mahalli Küçükler Satranç Turnuvası Pamukkale Satranç Salonunda yapılacaktır. Turnuva Yönergesi Turnuva Kayıt Uygulama Esasları "
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Denizli",
-   "name": "2026-2027 ÖĞRETİM YILI OKULLARARASI MAHALLİ YILDIZLAR SATRANÇ TURNUVASI",
-   "start": "2027-02-17",
-   "end": "2027-02-18",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://denizli.tsf.org.tr/",
-   "kaynak": "site",
-   "kaynak_metin": "2026-2027 ÖĞRETİM YILI OKULLARARASI MAHALLİ YILDIZLAR SATRANÇ TURNUVASI İlimizde 17-18 Şubat 2027 Tarihlerinde Pamukkale Satranç Salonu'nda 2026-2027 Öğretim Yılı Mahalli Yıldızlar Satranç Turnuvası yapılacaktır. Turnuva Yönergesi Turnuva Kayıt Uygulama Esasları "
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Denizli",
-   "name": "2026-2027 ÖĞRETİM YILI OKULLARARASI MAHALLİ GENÇLER SATRANÇ TURNUVASI",
-   "start": "2027-02-22",
-   "end": "2027-02-23",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://denizli.tsf.org.tr/",
-   "kaynak": "site",
-   "kaynak_metin": "2026-2027 ÖĞRETİM YILI OKULLARARASI MAHALLİ GENÇLER SATRANÇ TURNUVASI İlimizde 22-23 Şubat 2027 Tarihlerinde Pamukkale Satranç Salonu'nda 2026-2027 Öğretim Yılı Okulsporları Mahalli Gençler Satranç Turnuvası yapılacaktır. Turnuva Yönergesi Turnuva Kayıt Uygulama Esasları "
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Denizli",
-   "name": "2026-2027 ÖĞRETİM YILI OKULLARARASI MAHALLİ MİNİKLER B SATRANÇ TURNUVASI",
-   "start": "2027-03-22",
-   "end": "2027-03-23",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://denizli.tsf.org.tr/",
-   "kaynak": "site",
-   "kaynak_metin": "2026-2027 ÖĞRETİM YILI OKULLARARASI MAHALLİ MİNİKLER B SATRANÇ TURNUVASI İlimizde 22-23 Mart 2027 Tarihlerinde Pamukkale Satranç Salonu'nda 2026-2027 Öğretim Yılı Okullararası Mahalli Minikler B Satranç Turnuvası Yapılacaktır. Turnuva Yönergesi Turnuva Kayıt Uygulama Esasları "
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Denizli",
-   "name": "2026-2027 ÖĞRETİM YILI OKULLARARASI MAHALLİ MİNİKLER A SATRANÇ TURNUVASI",
-   "start": "2027-03-24",
-   "end": "2027-03-25",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://denizli.tsf.org.tr/",
-   "kaynak": "site",
-   "kaynak_metin": "2026-2027 ÖĞRETİM YILI OKULLARARASI MAHALLİ MİNİKLER A SATRANÇ TURNUVASI İlimizde 24-25 Mart 2027 Tarihlerinde Pamukkale Satranç Salonu'nda 2026-2027 Öğretim Yılı Okulsporları Mahalli Minikler A Satranç Turnuvası yapılacaktır. Turnuva Yönergesi Turnuva Kayıt Uygulama Esasları "
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Denizli",
-   "name": "DENİZLİ KADINLAR İL BİRİNCİLİĞİ 2027",
-   "start": "2027-01-16",
-   "end": "2027-01-17",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://denizli.tsf.org.tr/satranc-haberleri",
-   "kaynak": "site",
-   "kaynak_metin": "DENİZLİ KADINLAR İL BİRİNCİLİĞİ 2027 Ana Sayfa Federasyon TSF Organizasyon TSF İletişim İl Temsilciliği İlçe Temsilciliklerimiz Komisyonlar Kulüplerimiz Eğitimler Eğitim Programları Turnuvalar Turnuva Haberleri Etkinlik Takvimi Bağlantılar TSF Web Sitesi FIDE Spor Genel Müdürlüğü Resmi Gazete Milli Eğitim Bakanlığı İletişim Arşiv TÜRKİYE ŞAMPİYONASINA HAZIRLIK DENİZLİ YAŞ GRUPLARI SATRANÇ TURNUVASI İlimizde 16-17 Ocak 2027 Tarihlerinde Pamukkale Satranç Salonu'nda Türkiye Şampiyonasına Hazırlık "
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Denizli",
-   "name": "DENİZLİ EMEKTARLAR İL BİRİNCİLİĞİ",
-   "start": "2027-01-16",
-   "end": "2027-01-17",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://denizli.tsf.org.tr/satranc-haberleri",
-   "kaynak": "site",
-   "kaynak_metin": "DENİZLİ EMEKTARLAR İL BİRİNCİLİĞİ Ana Sayfa Federasyon TSF Organizasyon TSF İletişim İl Temsilciliği İlçe Temsilciliklerimiz Komisyonlar Kulüplerimiz Eğitimler Eğitim Programları Turnuvalar Turnuva Haberleri Etkinlik Takvimi Bağlantılar TSF Web Sitesi FIDE Spor Genel Müdürlüğü Resmi Gazete Milli Eğitim Bakanlığı İletişim Arşiv TÜRKİYE ŞAMPİYONASINA HAZIRLIK DENİZLİ YAŞ GRUPLARI SATRANÇ TURNUVASI İlimizde 16-17 Ocak 2027 Tarihlerinde Pamukkale Satranç Salonu'nda Türkiye Şampiyonasına Hazırlık Den"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Denizli",
-   "name": "DENİZLİ GENÇLER İL BİRİNCİLİĞİ 2027",
-   "start": "2027-01-16",
-   "end": "2027-01-17",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://denizli.tsf.org.tr/satranc-haberleri",
-   "kaynak": "site",
-   "kaynak_metin": "DENİZLİ GENÇLER İL BİRİNCİLİĞİ 2027 Ana Sayfa Federasyon TSF Organizasyon TSF İletişim İl Temsilciliği İlçe Temsilciliklerimiz Komisyonlar Kulüplerimiz Eğitimler Eğitim Programları Turnuvalar Turnuva Haberleri Etkinlik Takvimi Bağlantılar TSF Web Sitesi FIDE Spor Genel Müdürlüğü Resmi Gazete Milli Eğitim Bakanlığı İletişim Arşiv TÜRKİYE ŞAMPİYONASINA HAZIRLIK DENİZLİ YAŞ GRUPLARI SATRANÇ TURNUVASI İlimizde 16-17 Ocak 2027 Tarihlerinde Pamukkale Satranç Salonu'nda Türkiye Şampiyonasına Hazırlık D"
+   "kaynak_metin": "ÇAL 19 Mayıs Atatürk'ü Anma Ve Gençlik ve Spor Bayramı Satranç Turnuvası İlimiz Çal İlçemizde 9-10 Mayıs 2026 Tarihlerinde Çal GSİM Spor Salonunda Çal 19 Mayıs Atatürk'ü Anma ve Gençlik ve Spor Bayramı yapılacaktır. Turnuva Yönergesi Turnuva Kayıt "
   },
   {
    "c": "TR",
@@ -3034,6 +2827,26 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Isparta",
+   "name": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Duyurusu",
+   "start": "2027-01-23",
+   "end": "2027-01-30",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://isparta.tsf.org.tr/78-turnuvalar/732-2027-tuerkiye-kuecuekler-ve-yldzlar-satranc-sampiyonas-duyurusu",
+   "kaynak": "site",
+   "kaynak_metin": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Duyurusu 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Duyurusu Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası, 23-30 Ocak 2027 tarihleri arasında Antalya'da gerçekleştirilecektir. Şampiyonaya katılacak sporcularımızın kayıt ve belge işlemlerini belirtilen tarihler içerisinde eksiksiz tamamlamaları gerekmektedir. Şampiyona tarihi 23-30 Ocak 2027 Şampiyona yeri Antalya Sporcu kayıt son tarihi 18 Ocak 2027 Pazartesi, 20.00 Seyahat "
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Isparta",
    "name": "Isparta Şampiyona Hazırlık-2 Satranç Turnuvası 2026",
    "start": "2027-01-02",
    "end": "2027-01-03",
@@ -3109,6 +2922,26 @@
    "url": "https://istanbul.tsf.org.tr/turnuva-haberleri/acik-satranc-turnuvasi/5416-ritim-istanbul-avm-nova-time-sk-15-satranc-turnuvasi-2027",
    "kaynak": "site",
    "kaynak_metin": "RİTİM İstanbul AVM-Nova Time SK 15. Satranç Turnuvası 2-3 Ocak 2027`de.. RİTİM İstanbul AVM-Nova Time SK 15. Satranç Turnuvası 2-3 Ocak 2027`de.. NOVA Time Spor Kulübü tarafından 2-3 Ocak 2027 tarihlerinde 15. Satranç Turnuvası düzenlenecektir. Turnuva Ritim İstanbul AVM (Maltepe) ev sahipliğinde yapılacak olup 35 dakika+30 saniye düşünme süresinde 6 tur İsviçre Sistemiyle UKD hesaplamalarına dahil düzenlenecektir. Turnuva 8 Yaşaltı, 12 yaşaltı ve Açık kategoride düzenlenecektir. Turnuvaya katıl"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "İstanbul",
+   "name": "Bilim Yaşam Okulları Yeni Yıla Merhaba Satranç Turnuvası 9 Ocak Cumartesi..",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://istanbul.tsf.org.tr/turnuva-haberleri/kucukler-satranc/5417-bilim-yasam-okullar-yeni-yla-merhaba-satranc-turnuvas",
+   "kaynak": "site",
+   "kaynak_metin": "Bilim Yaşam Okulları Yeni Yıla Merhaba Satranç Turnuvası 9 Ocak Cumartesi.. Bilim Yaşam Okulları Yeni Yıla Merhaba Satranç Turnuvası 9 Ocak Cumartesi.. Bilim Yaşam Okulları (Beylikdüzü) tarafından 9 Ocak 2027 Cumartesi günü Yeni Yıla Merhaba Satranç Turnuvası düzenlenecektir. Turnuva Anaokulu Satranç Şenliği ve 7-10 yaş ve arası sporcuların katılımına açık olup 2 kategoride yapılacaktır. İlkokullar Turnuvası; 6 tur İsviçre Sistemiyle 10 dakika+5 saniye düşünme süresinde Hızlı Satranç Turnuvası o"
   },
   {
    "c": "TR",
@@ -4517,6 +4350,26 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Nevşehir",
+   "name": "KÜÇÜKLER (7-12 YAŞ) - YILDIZLAR (13-18 YAŞ) NEVŞEHİR İL BİRİNCİLİĞİ",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://nevsehir.tsf.org.tr/",
+   "kaynak": "site",
+   "kaynak_metin": "KÜÇÜKLER (7-12 YAŞ) - YILDIZLAR (13-18 YAŞ) NEVŞEHİR İL BİRİNCİLİĞİ KÜÇÜKLER YÖNERGE KÜÇÜKLER KAYIT (Kayıt sırasında doğum tarihinize uygun kategoriyi seçiniz.) YILDIZLAR YÖNERGE YILDIZLAR KAYIT (Kayıt sırasında doğum tarihinize uygun kategoriyi seçiniz.) KAYITLAR 31.12.2026 SAAT: 17.00'DE SONA ERECEKTİR. Turnuva Adı : KÜÇÜKLER - YILDIZLAR NEVŞEHİR BİRİNCİLİĞİ (7-18 YAŞ) Turnuva Tarihi : 2 - 3 OCAK 2027 Turnuva Yeri : Nevşehir Gençlik Merkezi Kategoriler : 7-8-9-10-11-12-13-14-15-16-17-18 YAŞ KI"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Nevşehir",
    "name": "NEVŞEHİR 19 MAYIS ATATÜRK'Ü ANMA GENÇLİK VE SPOR BAYRAMI SATRANÇ TURNUVASI",
    "start": "2027-05-19",
    "end": "2027-05-19",
@@ -4531,6 +4384,86 @@
    "url": "https://nevsehir.tsf.org.tr/satranc-haberleri/794-nevsehir-19-mays-atatuerkue-anma-genclik-ve-spor-bayram-satranc-turnuvas",
    "kaynak": "site",
    "kaynak_metin": "NEVŞEHİR 19 MAYIS ATATÜRK'Ü ANMA GENÇLİK VE SPOR BAYRAMI SATRANÇ TURNUVASI NEVŞEHİR 19 MAYIS ATATÜRK'Ü ANMA GENÇLİK VE SPOR BAYRAMI SATRANÇ TURNUVASI EŞLENDİRME - SONUÇ SAYFASI Turnuva Adı : Nevşehir 19 Mayıs Atatürk'ü Anma Gençlik Ve Spor Bayramı Satranç Turnuvası Turnuva Tarihleri : 16 - 17 Mayıs 2026 Turnuva Yeri : Gülşehir Kapalı Spor Salonu Kategoriler : 8 Yaş ve Altı - 10 Yaş ve Altı - 14 Yaş ve Altı - 18 Yaş ve Altı Kimler Katılabilir : 2025-2026 yılı vizesi yapılmış, 2008-2019 yılları ar"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Nevşehir",
+   "name": "YILDIRIM SATRANÇ NEVŞEHİR İL BİRİNCİLİĞİ",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://nevsehir.tsf.org.tr/satranc-haberleri",
+   "kaynak": "site",
+   "kaynak_metin": "YILDIRIM SATRANÇ NEVŞEHİR İL BİRİNCİLİĞİ Satranç Haberleri KÜÇÜKLER (7-12 YAŞ) - YILDIZLAR (13-18 YAŞ) NEVŞEHİR İL BİRİNCİLİĞİ KÜÇÜKLER YÖNERGE KÜÇÜKLER KAYIT (Kayıt sırasında doğum tarihinize uygun kategoriyi seçiniz.) YILDIZLAR YÖNERGE YILDIZLAR KAYIT (Kayıt sırasında doğum tarihinize uygun kategoriyi seçiniz.) KAYITLAR 31.12.2026 SAAT: 17.00'DE SONA ERECEKTİR. Turnuva Adı : KÜÇÜKLER - YILDIZLAR NEVŞEHİR BİRİNCİLİĞİ (7-18 YAŞ) Turnuva Tarihi : 2 - 3 OCAK 2027 Turnuva Yeri : Nevşehir Gençlik Me"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Nevşehir",
+   "name": "HIZLI SATRANÇ NEVŞEHİR İL BİRİNCİLİĞİ",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://nevsehir.tsf.org.tr/satranc-haberleri",
+   "kaynak": "site",
+   "kaynak_metin": "HIZLI SATRANÇ NEVŞEHİR İL BİRİNCİLİĞİ Satranç Haberleri KÜÇÜKLER (7-12 YAŞ) - YILDIZLAR (13-18 YAŞ) NEVŞEHİR İL BİRİNCİLİĞİ KÜÇÜKLER YÖNERGE KÜÇÜKLER KAYIT (Kayıt sırasında doğum tarihinize uygun kategoriyi seçiniz.) YILDIZLAR YÖNERGE YILDIZLAR KAYIT (Kayıt sırasında doğum tarihinize uygun kategoriyi seçiniz.) KAYITLAR 31.12.2026 SAAT: 17.00'DE SONA ERECEKTİR. Turnuva Adı : KÜÇÜKLER - YILDIZLAR NEVŞEHİR BİRİNCİLİĞİ (7-18 YAŞ) Turnuva Tarihi : 2 - 3 OCAK 2027 Turnuva Yeri : Nevşehir Gençlik Merke"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Nevşehir",
+   "name": "TÜRKİYE KUPASI SATRANÇ NEVŞEHİR İL BİRİNCİLİĞİ",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://nevsehir.tsf.org.tr/satranc-haberleri",
+   "kaynak": "site",
+   "kaynak_metin": "TÜRKİYE KUPASI SATRANÇ NEVŞEHİR İL BİRİNCİLİĞİ Satranç Haberleri KÜÇÜKLER (7-12 YAŞ) - YILDIZLAR (13-18 YAŞ) NEVŞEHİR İL BİRİNCİLİĞİ KÜÇÜKLER YÖNERGE KÜÇÜKLER KAYIT (Kayıt sırasında doğum tarihinize uygun kategoriyi seçiniz.) YILDIZLAR YÖNERGE YILDIZLAR KAYIT (Kayıt sırasında doğum tarihinize uygun kategoriyi seçiniz.) KAYITLAR 31.12.2026 SAAT: 17.00'DE SONA ERECEKTİR. Turnuva Adı : KÜÇÜKLER - YILDIZLAR NEVŞEHİR BİRİNCİLİĞİ (7-18 YAŞ) Turnuva Tarihi : 2 - 3 OCAK 2027 Turnuva Yeri : Nevşehir Genç"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Nevşehir",
+   "name": "Turnuva Haberleri",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://nevsehir.tsf.org.tr/satranc-haberleri",
+   "kaynak": "site",
+   "kaynak_metin": "Turnuva Haberleri Satranç Haberleri KÜÇÜKLER (7-12 YAŞ) - YILDIZLAR (13-18 YAŞ) NEVŞEHİR İL BİRİNCİLİĞİ KÜÇÜKLER YÖNERGE KÜÇÜKLER KAYIT (Kayıt sırasında doğum tarihinize uygun kategoriyi seçiniz.) YILDIZLAR YÖNERGE YILDIZLAR KAYIT (Kayıt sırasında doğum tarihinize uygun kategoriyi seçiniz.) KAYITLAR 31.12.2026 SAAT: 17.00'DE SONA ERECEKTİR. Turnuva Adı : KÜÇÜKLER - YILDIZLAR NEVŞEHİR BİRİNCİLİĞİ (7-18 YAŞ) Turnuva Tarihi : 2 - 3 OCAK 2027 Turnuva Yeri : Nevşehir Gençlik Merkezi Kategoriler : 7-8"
   },
   {
    "c": "TR",
@@ -6013,7 +5946,7 @@
    ],
    "url": "https://zonguldak.tsf.org.tr/",
    "kaynak": "site",
-   "kaynak_metin": "TÜRKİYE EMEKTARLAR SATRANÇ ZONGULDAK İL BİRİNCİLİĞİ 9-10 OCAK 2027 9-10 Ocak 2027 tarihlerinde Kdz. Ereğli EVEDER'de Emektarlar Satranç Zonguldak İl Birinciliği düzenlenecektir. Ayrıntılar turnuvanın yönergesinde yer almaktadır. EŞLENDİRME - SONUÇ "
+   "kaynak_metin": "TÜRKİYE EMEKTARLAR SATRANÇ ZONGULDAK İL BİRİNCİLİĞİ 9-10 OCAK 2027 9-10 Ocak 2027 tarihlerinde Kdz. Ereğli EVEDER'de Emektarlar Satranç Zonguldak İl Birinciliği düzenlenecektir. Ayrıntılar turnuvanın yönergesinde yer almaktadır. TURNUVA KAYIT "
   },
   {
    "c": "TR",
