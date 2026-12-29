@@ -1,5 +1,5 @@
 {
- "taranma": "2026-12-29T11:22",
+ "taranma": "2026-12-29T19:26",
  "surum": "0.4",
  "iller": [
   {
@@ -66,7 +66,7 @@
    "il": "Aydın",
    "durum": "ok",
    "host": "aydin.tsf.org.tr",
-   "adet": 35
+   "adet": 36
   },
   {
    "il": "Balıkesir",
@@ -264,7 +264,7 @@
    "il": "Karaman",
    "durum": "ok",
    "host": "karaman.tsf.org.tr",
-   "adet": 0
+   "adet": 1
   },
   {
    "il": "Kars",
@@ -354,7 +354,7 @@
    "il": "Muğla",
    "durum": "ok",
    "host": "mugla.tsf.org.tr",
-   "adet": 3
+   "adet": 4
   },
   {
    "il": "Muş",
@@ -396,7 +396,7 @@
    "il": "Sakarya",
    "durum": "ok",
    "host": "sakarya.tsf.org.tr",
-   "adet": 4
+   "adet": 5
   },
   {
    "il": "Samsun",
@@ -919,6 +919,27 @@
    "url": "https://aydin.tsf.org.tr/turnuva-kayit-form?layout=girisform&tid=1042",
    "kaynak": "site",
    "kaynak_metin": "Açık Kategori (2020 ve öncesi doğumlular) · Kayıt Ol → Ana Sayfa İl Temsilciliği İl Temsilcisi İl Temsilcisi Yardımcıları İlçe Temsilcileri İl Tertip Kurulu İl Hakem Kurulu İl Eğitim Kurulu İl Organizasyon Kurulu İl Basın Yayın Kurulu İl Veli Koord. Kurulu Kulüplerimiz Federasyon TSF Organizasyon TSF İletişim Bağlantılar FIDE Spor Hizmetleri Genel Müdürlüğü Resmi Gazete Milli Eğitim Bakanlığı Sosyal Medya İletişim Yenilikler ☰ Menü ☰ Hızlı Erişim ↗ Kayıt başka sitede yapılır 2027 Türkiye Küçükle"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Aydın",
+   "name": "Turnuva Kararları",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "status": "a",
+   "reyting_turu": "ELO",
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://aydin.tsf.org.tr/turnuva-kararlar",
+   "kaynak": "site",
+   "kaynak_metin": "Turnuva Kararları TSF AYDIN İL TEMSİLCİLİĞİ 2027 Turnuva Karar Numaraları 2027 yılında yapılacak olan turnuvaların karar numaraları ve isimleri aşağıdaki gibidir. Sosyal Etkinlik Formu için karar numaraları kullanılabilir. KARAR NO TARİH AÇIKLAMA 1 02-03/01/2027 TÜRKİYE KUPASI SATRANÇ AYDIN İL BİRİNCİLİĞİ TURNUVASI Türkiye Satranç Federasyonu Aydın İl Temsilciliği TSF AYDIN İL TEMSİLCİLİĞİ 2026 Turnuva Karar Numaraları 2026 yılında yapılacak olan turnuvaların karar numaraları ve isimleri aşağıda"
   },
   {
    "c": "TR",
@@ -1930,14 +1951,13 @@
    "reyting_turu": "ELO",
    "sections": [
     {
-     "n": "Genel",
-     "min": null,
-     "max": null
+     "n": "Yaş kategorileri",
+     "age": true
     }
    ],
    "url": "https://burdur.tsf.org.tr/84-satranc-haberleri/854-burdurdanturkiyeye",
    "kaynak": "site",
-   "kaynak_metin": "BURDUR TİCARET VE SANAYİ ODASI ELO TURNUVASI BURDUR TİCARET VE SANAYİ ODASI ELO TURNUVASI TURNUVA TA RİHİ: 16-17 (CUMARTESİ-PAZAR) OCAK 2027 SON BAŞVURU TARİHİ: 14 OCAK 2027 - 17.00 TURNUVA BAŞHAKEMİ TURNUVA YERİ: Burdur Merkez Kapalı Spor Salonu TURNUVA KAYIT TURNUVA YÖNERGESİ Turnuva Sayfası"
+   "kaynak_metin": "BURDUR TİCARET VE SANAYİ ODASI ELO TURNUVASI BURDUR TİCARET VE SANAYİ ODASI ELO TURNUVASI TURNUVA TA RİHİ: 16-17 (CUMARTESİ-PAZAR) OCAK 2027 SON BAŞVURU TARİHİ: 14 OCAK 2027 - 17.00 TURNUVA BAŞHAKEMİ TURNUVA YERİ: Burdur Merkez Kapalı Spor Salonu A KATEGORİSİ KAYIT B KATEGORİSİ KAYIT 8 YAŞ VE ALTI KATEGORİSİ KAYIT HER KATEGORİ 64 SPORCU İLE SINIRLIDIR. MAĞDURİYET YAŞAMAMAK AÇISINDAN LÜTFEN DOĞRU KATEGORİYE KAYIT YAPTIRMAYA DİKKAT EDİNİZ! TURNUVA YÖNERGESİ Turnuva Sayfası"
   },
   {
    "c": "TR",
@@ -3424,6 +3444,27 @@
    "c": "TR",
    "ulke": "Türkiye",
    "bayrak": "tr",
+   "il": "Karaman",
+   "name": "HIZLI SATRANÇ KARAMAN İL BİRİNCİLİĞİ",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://karaman.tsf.org.tr/satranc-haberleri/867-hizlisatranckaramanilbirinciligi",
+   "kaynak": "site",
+   "kaynak_metin": "HIZLI SATRANÇ KARAMAN İL BİRİNCİLİĞİ HIZLI SATRANÇ KARAMAN İL BİRİNCİLİĞİ Karaman “ Hızlı Satranç Karaman İl Birinciliği \" 02.01. 2027 Tarihlerinde Yeni Karaman Stadyumu Satranç Salonunda yapılacaktır. Yarışmaya Gençlik Spor İl/İlçe Spor Müdürlüklerinden çıkartılan TSF Lisansına sahip, 2026 – 2027 yılı vizesi yapılmış, 2020 ve Önceki Yıllarında doğan kadın sporcular katılabilir. Turnuva Detayları: TURNUVA Hızlı Satranç Karaman İl Birinciliği ORGANİZASYON Karaman Gsim & Karaman Satranç İl Temsilc"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
    "il": "Kars",
    "name": "SARIKAMIŞ ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI",
    "start": "2027-01-02",
@@ -3437,9 +3478,9 @@
      "max": null
     }
    ],
-   "url": "https://kars.tsf.org.tr/",
+   "url": "https://kars.tsf.org.tr/satranc-haberleri/364-sarikamis-sehitlerini-anma-satranc-turnuvasi",
    "kaynak": "site",
-   "kaynak_metin": "SARIKAMIŞ ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI DİKKAT! Turnuvaya katılacak olan tüm sporcuların Whatsapp grubuna dahil olmaları gerekmektedir. Whatsapp grubu bağlantı adresi; https://chat.whatsapp.com/DjpzeRqblG1JDHjPIU0Ice İlimizde yapılan tüm etkinliklerden haberdar olmak için Kars TSF İl Temsilciliği sosyal medya hesabını takip ediniz. Bağlantı adresi https://instagram.com/tsfkars?igshid=NmQ5Y2ExZGE1MQ== Turnuva Tarihi 02-03 OCAK 2027 Cumartesi - Pazar Turnuva Yeri KARS ÖRNEK MİLLET BAHÇESİ Kay"
+   "kaynak_metin": "SARIKAMIŞ ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI SARIKAMIŞ ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI DİKKAT! Turnuvaya katılacak olan tüm sporcuların Whatsapp grubuna dahil olmaları gerekmektedir. Whatsapp grubu bağlantı adresi; https://chat.whatsapp.com/DjpzeRqblG1JDHjPIU0Ice İlimizde yapılan tüm etkinliklerden haberdar olmak için Kars TSF İl Temsilciliği sosyal medya hesabını takip ediniz. Bağlantı adresi https://instagram.com/tsfkars?igshid=NmQ5Y2ExZGE1MQ== Turnuva Tarihi 02-03 OCAK 2027 Cumartesi - Paz"
   },
   {
    "c": "TR",
@@ -3458,9 +3499,9 @@
      "max": null
     }
    ],
-   "url": "https://kars.tsf.org.tr/",
+   "url": "https://kars.tsf.org.tr/satranc-haberleri/363-2027-ocak-turnuva-program",
    "kaynak": "site",
-   "kaynak_metin": "2027 Ocak Turnuva Programı DİKKAT! Turnuva programındaki olası değişiklikleri anlık takip edebilmek için tüm sporcularımızın WhatsApp grubuna katılması önerilir. Whatsapp grubu bağlantı adresi; https://chat.whatsapp.com/DjpzeRqblG1JDHjPIU0Ice"
+   "kaynak_metin": "2027 Ocak Turnuva Programı 2027 Ocak Turnuva Programı DİKKAT! Turnuva programındaki olası değişiklikleri anlık takip edebilmek için tüm sporcularımızın WhatsApp grubuna katılması önerilir. Whatsapp grubu bağlantı adresi; https://chat.whatsapp.com/DjpzeRqblG1JDHjPIU0Ice TURNUVA YERİ: ÖRNEK MİLLET BAHÇESİ TURNUVA ADI KATEGORİLER TARİHLER YÖNERGE KAYIT SAYFASI SARIKAMIŞ ŞEHİTLERİNİ ANMA SATRANÇ TURNUVASI AÇIK (2020 ve Önceki Yıllarda Doğan Sporcular) 02-03 OCAK 2027 YÖNERGE KAYIT OL! YILDIRIM SATRA"
   },
   {
    "c": "TR",
@@ -4577,6 +4618,27 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Muğla",
+   "name": "TURNUVA KAYIT ›",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "http://www.mugla.tsf.org.tr/turnuva-kayit-form",
+   "kaynak": "site",
+   "kaynak_metin": "TURNUVA KAYIT › Ana Sayfa Federasyon TSF Organizasyon TSF İletişim İl Temsilciliği Organizasyon Kulüplerimiz Turnuvalar Turnuva Haberleri Bağlantılar TSF Web Sitesi FIDE Spor Genel Müdürlüğü Resmi Gazete İletişim Kayıt yaptırmak istediğiniz turnuvayı tıklayınız ŞEHİT YILMAZ MAYUK YILDIRIM SATRANÇ TURNUVASI SON BAŞVURU TARİHİ 14.01.2027 SAAT 17.00 TÜRKİYE YAŞ GRUPLARINA HAZIRLIK SATRANÇ TURNUVASI SON KAYIT TARİHİ 14.01.2027 SAAT 17.00 MUĞLA MİNİK KAHRAMANLAR SATRANÇ ŞENLİĞİ SON KAYIT TARİHİ 08.01"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Muğla",
    "name": "TURNUVA KAYIT →",
    "start": "2026-12-30",
    "end": "2026-12-30",
@@ -5101,6 +5163,26 @@
    "url": "https://sakarya.tsf.org.tr/satranc-haberleri",
    "kaynak": "site",
    "kaynak_metin": "Küçükler 07-12 Yaş İl Birinciliği Satranç Haberleri 2027 Türkiye Küçükler ve Yıldızlar Şampiyonası 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası 23 – 30 Ocak 2027 tarihleri arasında Antalya, EXPO FUAR alanında gerçekleştirilecektir. 18 Yaşından küçük, kendi imkanlarıyla veya kafileyle seyahat edecek sporcuların Veli İzin Dilekçesi vermeleri zorunludur. ( Veli izin dilekçe örneği için tıklayınız. ) Sayın velilerimiz, kayıt yaptırmış olsanız bile \"Veli İzin Formunu\" ve ''Türkiye Küçükler "
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Sakarya",
+   "name": "NATO Satranç Şampiyonası’nda 2 Altın 1 Bronz Madalya!",
+   "start": "2027-01-23",
+   "end": "2027-01-30",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://sakarya.tsf.org.tr/satranc-haberleri",
+   "kaynak": "site",
+   "kaynak_metin": "NATO Satranç Şampiyonası’nda 2 Altın 1 Bronz Madalya! Satranç Haberleri 2027 Türkiye Küçükler ve Yıldızlar Şampiyonası 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası 23 – 30 Ocak 2027 tarihleri arasında Antalya, EXPO FUAR alanında gerçekleştirilecektir. 18 Yaşından küçük, kendi imkanlarıyla veya kafileyle seyahat edecek sporcuların Veli İzin Dilekçesi vermeleri zorunludur. ( Veli izin dilekçe örneği için tıklayınız. ) Sayın velilerimiz, kayıt yaptırmış olsanız bile \"Veli İzin Formunu\" ve"
   },
   {
    "c": "TR",
