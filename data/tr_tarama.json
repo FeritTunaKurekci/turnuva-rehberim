@@ -1,5 +1,5 @@
 {
- "taranma": "2026-12-30T11:17",
+ "taranma": "2026-12-30T19:11",
  "surum": "0.4",
  "iller": [
   {
@@ -168,7 +168,7 @@
    "il": "Edirne",
    "durum": "ok",
    "host": "edirne.tsf.org.tr",
-   "adet": 7
+   "adet": 5
   },
   {
    "il": "Elazığ",
@@ -306,7 +306,7 @@
    "il": "Kırşehir",
    "durum": "ok",
    "host": "kirsehir.tsf.org.tr",
-   "adet": 0
+   "adet": 1
   },
   {
    "il": "Kocaeli",
@@ -354,7 +354,7 @@
    "il": "Muğla",
    "durum": "ok",
    "host": "mugla.tsf.org.tr",
-   "adet": 4
+   "adet": 3
   },
   {
    "il": "Muş",
@@ -396,7 +396,7 @@
    "il": "Sakarya",
    "durum": "ok",
    "host": "sakarya.tsf.org.tr",
-   "adet": 4
+   "adet": 5
   },
   {
    "il": "Samsun",
@@ -426,7 +426,7 @@
    "il": "Şanlıurfa",
    "durum": "ok",
    "host": "sanliurfa.tsf.org.tr",
-   "adet": 12
+   "adet": 11
   },
   {
    "il": "Şırnak",
@@ -480,13 +480,13 @@
    "il": "Yozgat",
    "durum": "ok",
    "host": "yozgat.tsf.org.tr",
-   "adet": 3
+   "adet": 5
   },
   {
    "il": "Zonguldak",
    "durum": "ok",
    "host": "zonguldak.tsf.org.tr",
-   "adet": 9
+   "adet": 10
   }
  ],
  "turnuvalar": [
@@ -569,7 +569,7 @@
    ],
    "url": "https://adiyaman.tsf.org.tr/satranc-haberleri/471-2027-tuerkiye-kupasi-kadinlar-adiyaman-il-birinciligi-satranc-turnuvasi-basliyor",
    "kaynak": "site",
-   "kaynak_metin": "2027 TÜRKİYE KUPASI KADINLAR ADIYAMAN İL BİRİNCİLİĞİ SATRANÇ TURNUVASI BAŞLIYOR 2027 TÜRKİYE KUPASI KADINLAR ADIYAMAN İL BİRİNCİLİĞİ SATRANÇ TURNUVASI BAŞLIYOR Türkiye Kupası Kadınlar Adıyaman İl Birinciliği Satranç Turnuvası 16-17 Ocak 2027 tarihleri arasında Y eni Mahalle Kapalı Spor Salalonunda düzenlenecektir. Turnuvada yaş sınırlaması yoktur. 2020 ve Öncesi doğan bütün KADIN sporcular başvurabilir. Turnuvaya kayıt yapan sporcular turnuva öncesi turnuvanın yapılacağı salonda 14.01.2027 tarih"
+   "kaynak_metin": "2027 TÜRKİYE KUPASI KADINLAR ADIYAMAN İL BİRİNCİLİĞİ SATRANÇ TURNUVASI BAŞLIYOR 2027 TÜRKİYE KUPASI KADINLAR ADIYAMAN İL BİRİNCİLİĞİ SATRANÇ TURNUVASI BAŞLIYOR Türkiye Kupası Kadınlar Adıyaman İl Birinciliği Satranç Turnuvası 16-17 Ocak 2027 tarihleri arasında Y eni Mahalle Kapalı Spor Salalonunda düzenlenecektir. Turnuvada yaş sınırlaması yoktur. 2020 ve Öncesi doğan bütün KADIN sporcular başvurabilir. Turnuvaya kayıt yapan sporcular turnuva öncesi turnuvanın yapılacağı salonda 16.01.2027 tarih"
   },
   {
    "c": "TR",
@@ -800,7 +800,7 @@
    "c": "TR",
    "ulke": "Türkiye",
    "bayrak": "tr",
-   "il": "Antalya",
+   "il": "Türkiye geneli",
    "name": "2027 TÜRKİYE KÜÇÜKLER VE YILDIZLAR SATRANÇ ŞAMPİYONASI",
    "start": "2027-01-23",
    "end": "2027-01-30",
@@ -1698,27 +1698,6 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Balıkesir",
-   "name": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası",
-   "start": "2027-01-23",
-   "end": "2027-01-30",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://balikesir.tsf.org.tr/satranc-haberleri/990-2027-tuerkiye-kuecuekler-ve-yldzlar-satranc-sampiyonas",
-   "kaynak": "site",
-   "kaynak_metin": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası, 23-30 Ocak 2027 tarihleri arasında Antalya EXPO Alanı'nda gerçekleşecek. Kayıtlar ve Detaylı bilgi için İl Müdürlüklerinden onaylı kafile listelerinde yer almayan sporcular final yarışmalarına katılamayacaktır.Kafile listesinde yer almak için aşağıdaki belgeyi doldurup bize ulaştırmanız gerekmektedir. Veli Seyahat İzin Belgesi 2027 "
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Balıkesir",
    "name": "ÖZEL BANDIRMA BAHÇEŞEHİR SATRANÇ TURNUVASI",
    "start": "2027-01-14",
    "end": "2027-01-14",
@@ -1965,47 +1944,6 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Burdur",
-   "name": "BURDUR TİCARET VE SANAYİ ODASI ELO TURNUVASI",
-   "start": "2027-01-14",
-   "end": "2027-01-14",
-   "status": "a",
-   "reyting_turu": "ELO",
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://burdur.tsf.org.tr/84-satranc-haberleri/854-burdurdanturkiyeye",
-   "kaynak": "site",
-   "kaynak_metin": "BURDUR TİCARET VE SANAYİ ODASI ELO TURNUVASI BURDUR TİCARET VE SANAYİ ODASI ELO TURNUVASI TURNUVA TA RİHİ: 16-17 (CUMARTESİ-PAZAR) OCAK 2027 SON BAŞVURU TARİHİ: 14 OCAK 2027 - 17.00 TURNUVA BAŞHAKEMİ TURNUVA YERİ: Burdur Merkez Kapalı Spor Salonu A KATEGORİSİ KAYIT B KATEGORİSİ KAYIT 8 YAŞ VE ALTI KATEGORİSİ KAYIT HER KATEGORİ 64 SPORCU İLE SINIRLIDIR. MAĞDURİYET YAŞAMAMAK AÇISINDAN LÜTFEN DOĞRU KATEGORİYE KAYIT YAPTIRMAYA DİKKAT EDİNİZ! TURNUVA YÖNERGESİ Turnuva Sayfası"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Burdur",
-   "name": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası",
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://burdur.tsf.org.tr/84-satranc-haberleri/857-2027-tuerkiye-kuecuekler-ve-yldzlar-satranc-sampiyonas",
-   "kaynak": "site",
-   "kaynak_metin": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonasına katılacak Lisans İli Burdur olan sporcularımızın 30.12.2026 tarihine kadar Burdur Satranç İl temsilcisi Ahmet ÇÖĞÜR ile iletişime geçmeleri gerekmektedir Ahmet ÇÖĞÜR - Burdur Satranç İl Temsilcisi- 0505 586 01 02"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Burdur",
    "name": "TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ",
    "start": "2026-12-31",
    "end": "2026-12-31",
@@ -2021,6 +1959,26 @@
    "url": "https://burdur.tsf.org.tr/84-satranc-haberleri/856-turkkadnhepondedir",
    "kaynak": "site",
    "kaynak_metin": "TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TÜRKİYE KADINLAR SATRANÇ BURDUR İL BİRİNCİLİĞİ TURNUVA TA RİHİ: 02-03 (CUMARTESİ-PAZAR) OCAK 2027 SON BAŞVURU TARİHİ: 31 ARALIK 2026 - 17.00 TURNUVA BAŞHAKEMİ NA Recep GÜLEK 536 696 53 19 TURNUVA YERİ: Burdur Merkez Kapalı Spor Salonu TURNUVA KAYIT TURNUVA YÖNERGESİ Turnuva Sayfası"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Burdur",
+   "name": "BURDUR TİCARET VE SANAYİ ODASI ELO TURNUVASI",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "status": "a",
+   "reyting_turu": "ELO",
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://burdur.tsf.org.tr/84-satranc-haberleri/854-burdurdanturkiyeye",
+   "kaynak": "site",
+   "kaynak_metin": "BURDUR TİCARET VE SANAYİ ODASI ELO TURNUVASI BURDUR TİCARET VE SANAYİ ODASI ELO TURNUVASI TURNUVA TA RİHİ: 16-17 (CUMARTESİ-PAZAR) OCAK 2027 SON BAŞVURU TARİHİ: 14 OCAK 2027 - 17.00 TURNUVA BAŞHAKEMİ TURNUVA YERİ: Burdur Merkez Kapalı Spor Salonu A KATEGORİSİ KAYIT B KATEGORİSİ KAYIT 8 YAŞ VE ALTI KATEGORİSİ KAYIT HER KATEGORİ 64 SPORCU İLE SINIRLIDIR. MAĞDURİYET YAŞAMAMAK AÇISINDAN LÜTFEN DOĞRU KATEGORİYE KAYIT YAPTIRMAYA DİKKAT EDİNİZ! TURNUVA YÖNERGESİ Turnuva Sayfası"
   },
   {
    "c": "TR",
@@ -2166,27 +2124,6 @@
    "url": "https://corum.tsf.org.tr/haberler",
    "kaynak": "site",
    "kaynak_metin": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek Haberler 2027 Yılı Antrenörlük Kursları Ön Talep Başvuruları Başladı Federasyonumuzun 2027 yılı antrenörlük kurs takvimini, il ve kademe bazında iletilecek talepler doğrultusunda planlamak amacıyla ön talepler alınmaya başlanmıştır. Kurslara katılmayı planlayan adayların en geç 31 Aralık 2026 tarihine kadar ön talep formunu çevrim içi olarak doldurmaları önemle rica olunur. Önemli Not: Ön talep başvuruları yalnızca pl"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Denizli",
-   "name": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası",
-   "start": "2027-01-23",
-   "end": "2027-01-30",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://denizli.tsf.org.tr/",
-   "kaynak": "site",
-   "kaynak_metin": "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Doldurulacak Belgeler Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası 23 – 30 Ocak 2027 tarihleri arasında Antalya'da gerçekleştirilecektir. Başvurular (Sporcu Yarışma Kayıtları) Federasyon resmi internet sitesinde yer alan Çevrimiçi Yarışma Kayıt Sistemi üzerinden bireysel olarak 18 Ocak 2027 Pazartesi saat 20:00’ ye kadar yapılacaktır. Türkiye Küçükler Sayfası Türkiye Yıldızlar Sayfası Sporcularımızın şampiyonaya kayıt işlemleri şampiyon"
   },
   {
    "c": "TR",
@@ -2585,60 +2522,21 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Edirne",
-   "name": "2026 Türkiye Hızlı ve Yıldırım Satranç Şampiyonası",
-   "start": "2027-01-23",
-   "end": "2027-01-30",
-   "status": "a",
-   "reyting_turu": "ELO",
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://edirne.tsf.org.tr/turnuva-duyurular/turnuva-haberleri",
-   "kaynak": "site",
-   "kaynak_metin": "2026 Türkiye Hızlı ve Yıldırım Satranç Şampiyonası Turnuva Haberleri 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası, 23-30 Ocak 2027 tarihleri arasında Antalya EXPO Alanı'nda gerçekleşecek. Türkiye'nin en büyük satranç buluşması olan şampiyona, 24 kategoride mücadele edecek 3.000'i aşkın sporcuyu, ailelerini ve antrenörlerini tek çatı altında bir araya getirecek. Birleşmiş Milletler İklim Zirvesi COP31'e de ev"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Edirne",
    "name": "2023 Türkiye Gençler Satranç Şampiyonası 19-25 Mayıs’ta Samsun’da",
    "start": "2027-05-19",
    "end": "2027-05-25",
    "status": "a",
-   "reyting_turu": "ELO",
+   "reyting_turu": null,
    "sections": [
     {
-     "n": "Yaş kategorileri",
-     "age": true
+     "n": "Genel",
+     "min": null,
+     "max": null
     }
    ],
-   "url": "https://edirne.tsf.org.tr/turnuva-duyurular/turnuva-haberleri",
+   "url": "https://edirne.tsf.org.tr/turnuva-haberleri/401-2023-tuerkiye-gencler-satranc-sampiyonas-19-25-maysta-samsunda",
    "kaynak": "site",
-   "kaynak_metin": "2023 Türkiye Gençler Satranç Şampiyonası 19-25 Mayıs’ta Samsun’da Turnuva Haberleri 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası, 23-30 Ocak 2027 tarihleri arasında Antalya EXPO Alanı'nda gerçekleşecek. Türkiye'nin en büyük satranç buluşması olan şampiyona, 24 kategoride mücadele edecek 3.000'i aşkın sporcuyu, ailelerini ve antrenörlerini tek çatı altında bir araya getirecek. Birleşmiş Milletler İklim Zirves"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Edirne",
-   "name": "Keşan Belediyesi Uluslararası Açık Satranç Turnuvası 2-7 Ağustos'ta",
-   "start": "2027-01-23",
-   "end": "2027-01-30",
-   "status": "a",
-   "reyting_turu": "ELO",
-   "sections": [
-    {
-     "n": "Yaş kategorileri",
-     "age": true
-    }
-   ],
-   "url": "https://edirne.tsf.org.tr/turnuva-duyurular/turnuva-haberleri",
-   "kaynak": "site",
-   "kaynak_metin": "Keşan Belediyesi Uluslararası Açık Satranç Turnuvası 2-7 Ağustos'ta Turnuva Haberleri 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası, 23-30 Ocak 2027 tarihleri arasında Antalya EXPO Alanı'nda gerçekleşecek. Türkiye'nin en büyük satranç buluşması olan şampiyona, 24 kategoride mücadele edecek 3.000'i aşkın sporcuyu, ailelerini ve antrenörlerini tek çatı altında bir araya getirecek. Birleşmiş Milletler İklim Zirv"
+   "kaynak_metin": "2023 Türkiye Gençler Satranç Şampiyonası 19-25 Mayıs’ta Samsun’da 2023 Türkiye Gençler Satranç Şampiyonası 19-25 Mayıs’ta Samsun’da Cumhuriyetimizin kuruluşunun 100. yılı ve Gazi Mustafa Kemal Atatürk’ün Samsun’a çıkarak milli mücadelemizi başlatmasının 104. yıldönümünde, 2023 Türkiye Gençler Satranç Şampiyonamızı Samsun’da gerçekleştiriyoruz. Şampiyona 19 Mayıs Atatürk’ü Anma Gençlik ve Spor Bayramı’nı da içine alan 19-25 Mayıs 2023 tarihleri arasında gerçekleştirilecek. Toplam 100 bin lira tut"
   },
   {
    "c": "TR",
@@ -3917,6 +3815,27 @@
    "c": "TR",
    "ulke": "Türkiye",
    "bayrak": "tr",
+   "il": "Kırşehir",
+   "name": "KAMAN SATRANÇ TURNUVASI",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://kirsehir.tsf.org.tr/",
+   "kaynak": "site",
+   "kaynak_metin": "KAMAN SATRANÇ TURNUVASI 09-10 Ocak 2027 tarihlerinde Kaman Satranç Turnuvası düzenlenecektir . Turnuvaya Kırşehir İli Lisanslı Sporcular ve/veya Kırşehir'de ikamet eden sporcular katılabilir. Her kategoride ilk 3 dereceyi elde eden sporculara kupa ve madalya verilecektir. Turnuvada sporcular 4 kategoride yarışacaktır. Detaylar yönergede yer almaktadır . Turnuva Kayıt / Turnuva Yönerge Turnuva Son Kayıt Tarihi: 08 Ocak 2027 17.00 Turnuva Yeri: Kaman Spor Salonu KAYIT-KONTROL: 08.30-09.30 (09 Ocak"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
    "il": "Kocaeli",
    "name": "23 NİSAN ULUSAL EGEMENLİK VE ÇOCUK BAYRAMI SATRANÇ TURNUVASI",
    "start": "2027-04-23",
@@ -4741,27 +4660,6 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Muğla",
-   "name": "TURNUVA KAYIT →",
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "status": "a",
-   "reyting_turu": "ELO",
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://mugla.tsf.org.tr/turnuva-kayit-form?layout=girisform&tid=1124",
-   "kaynak": "site",
-   "kaynak_metin": "TURNUVA KAYIT → Ana Sayfa Federasyon TSF Organizasyon TSF İletişim İl Temsilciliği Organizasyon Kulüplerimiz Turnuvalar Turnuva Haberleri Bağlantılar TSF Web Sitesi FIDE Spor Genel Müdürlüğü Resmi Gazete İletişim TÜRKİYE KUPASI SATRANÇ MUĞLA İL BİRİNCİLİĞİ SON KAYIT TARİHİ 30.12.2026 SAAT 17.00 KAYIT FORMU Turnuva kaydının gerçekleşmesi için vizeli olmak gerekmektedir. Bilgiler lisans bilgi sisteminden kontrol edilecektir. TC Kimlik No Giriniz Baba Adı Giriniz İşleme devam etmek için lütfen KVKK"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
-   "il": "Muğla",
    "name": "TURNUVALAR 26-27",
    "start": "2027-01-01",
    "end": "2027-01-03",
@@ -5244,6 +5142,26 @@
    "url": "https://sakarya.tsf.org.tr/satranc-haberleri",
    "kaynak": "site",
    "kaynak_metin": "Küçükler 07-12 Yaş İl Birinciliği Satranç Haberleri 2027 Türkiye Küçükler ve Yıldızlar Şampiyonası 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası 23 – 30 Ocak 2027 tarihleri arasında Antalya, EXPO FUAR alanında gerçekleştirilecektir. 18 Yaşından küçük, kendi imkanlarıyla veya kafileyle seyahat edecek sporcuların Veli İzin Dilekçesi vermeleri zorunludur. ( Veli izin dilekçe örneği için tıklayınız. ) Sayın velilerimiz, kayıt yaptırmış olsanız bile \"Veli İzin Formunu\" ve ''Türkiye Küçükler "
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Sakarya",
+   "name": "NATO Satranç Şampiyonası’nda 2 Altın 1 Bronz Madalya!",
+   "start": "2027-01-23",
+   "end": "2027-01-30",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://sakarya.tsf.org.tr/satranc-haberleri",
+   "kaynak": "site",
+   "kaynak_metin": "NATO Satranç Şampiyonası’nda 2 Altın 1 Bronz Madalya! Satranç Haberleri 2027 Türkiye Küçükler ve Yıldızlar Şampiyonası 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası 23 – 30 Ocak 2027 tarihleri arasında Antalya, EXPO FUAR alanında gerçekleştirilecektir. 18 Yaşından küçük, kendi imkanlarıyla veya kafileyle seyahat edecek sporcuların Veli İzin Dilekçesi vermeleri zorunludur. ( Veli izin dilekçe örneği için tıklayınız. ) Sayın velilerimiz, kayıt yaptırmış olsanız bile \"Veli İzin Formunu\" ve"
   },
   {
    "c": "TR",
@@ -5864,27 +5782,6 @@
    "c": "TR",
    "ulke": "Türkiye",
    "bayrak": "tr",
-   "il": "Şanlıurfa",
-   "name": "2026 23 NİSAN ULUSAL EGEMENLİK VE ÇOCUK BAYRAMI SATRANÇ TURNUVASI",
-   "start": "2027-04-23",
-   "end": "2027-04-23",
-   "status": "a",
-   "reyting_turu": null,
-   "sections": [
-    {
-     "n": "Genel",
-     "min": null,
-     "max": null
-    }
-   ],
-   "url": "https://sanliurfa.tsf.org.tr/satranc-haberleri/467-2026-23-nisan-ulusal-egemenlik-ve-cocuk-bayrami-satranc-turnuvasi",
-   "kaynak": "site",
-   "kaynak_metin": "2026 23 NİSAN ULUSAL EGEMENLİK VE ÇOCUK BAYRAMI SATRANÇ TURNUVASI 2026 23 NİSAN ULUSAL EGEMENLİK VE ÇOCUK BAYRAMI SATRANÇ TURNUVASI Şanlıurfa Gençlik ve Spor İl Müdürlüğü ile Şanlıurfa Satranç İl Temsilciliği iş birliği içerisinde 23 Nisan Ulusal Egemenlik Ve Çocuk Bayramı Satranç Turnuvası düzenlenmiştir. Turnuva Yeni Bir Adım Koleji'nde yapılacaktır. 23 Nisan Ulusal Egemenlik Ve Çocuk Bayramı Satranç Turnuvası 25-26 Nisan tarihlerinde yapılacaktır. Turnuva başvurularının 24 Nisan Saat:17.00'da"
-  },
-  {
-   "c": "TR",
-   "ulke": "Türkiye",
-   "bayrak": "tr",
    "il": "Şırnak",
    "name": "Şırnak 19 Mayıs Atatürk'ü Anma Gençlik ve Spor Bayramı Satranç Turnuvası",
    "start": "2027-05-19",
@@ -6281,6 +6178,47 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Yozgat",
+   "name": "SARIKAYA PARLAYAN ŞAHLAR SATRANÇ TURNUVASI(16-17 Ocak 2027)",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "https://yozgat.tsf.org.tr/",
+   "kaynak": "site",
+   "kaynak_metin": "SARIKAYA PARLAYAN ŞAHLAR SATRANÇ TURNUVASI(16-17 Ocak 2027) İlimiz Sarıkaya İlçesinde Kapalı Spor Salonu'nda 16-17 Ocak 2027 tarihlerinde SARIKAYA PARLAYAN ŞAHLAR SATRANÇ TURNUVASI yapılacaktır.Turnuva 10 Yaş ve Altı ile Açık olmak üzere iki kategoride yapılacaktır. İletişim:Alper Erman TUNÇYÜREKLİ: 0 545 476 00 35 Turnuva yönergesine ve Turnuva Kayıt linkine aşağıdan ulaşabilirsiniz. YÖNERGE TURNUVA KAYIT "
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Yozgat",
+   "name": "TÜRKİYE KUPASI YOZGAT İL BİRİNCİLİĞİ SATRANÇ TURNUVASI(9-10 OCAK 2027)",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Genel",
+     "min": null,
+     "max": null
+    }
+   ],
+   "url": "https://yozgat.tsf.org.tr/",
+   "kaynak": "site",
+   "kaynak_metin": "TÜRKİYE KUPASI YOZGAT İL BİRİNCİLİĞİ SATRANÇ TURNUVASI(9-10 OCAK 2027) İlimiz Merkez İlçesinde Kentpark Çok Amaçlı Spor Salonu'nda 9-10 Ocak 2027 tarihlerinde TÜRKİYE KUPASI YOZGAT İL BİRİNCİLİĞİ SATRANÇ TURNUVASI yapılacaktır.Turnuva Açık kategoride yapılacaktır. İletişim:Alper Erman TUNÇYÜREKLİ: 0 545 476 00 35 Turnuva yönergesine ve Turnuva Kayıt linkine aşağıdan ulaşabilirsiniz. YÖNERGE TURNUVA KAYIT "
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Yozgat",
    "name": "Turnuva Haberleri",
    "start": "2027-05-19",
    "end": "2027-05-19",
@@ -6446,6 +6384,26 @@
    "ulke": "Türkiye",
    "bayrak": "tr",
    "il": "Zonguldak",
+   "name": "Turnuva Haberleri",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "status": "a",
+   "reyting_turu": null,
+   "sections": [
+    {
+     "n": "Yaş kategorileri",
+     "age": true
+    }
+   ],
+   "url": "http://www.zonguldak.tsf.org.tr/",
+   "kaynak": "site",
+   "kaynak_metin": "Turnuva Haberleri Satranç Haberleri HIZLI SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ Hızlı Satranç Çaycuma İlçe Birinciliği 02 Ocak 2027 Cumartesi günü Barbaros Kutlutaş Ortaokulunda düzenlenecektir. Ayrıntılar yönergede yer almaktadır. YÖNERGE TURNUVA KAYIT YILDIRIM SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ Yıldırım Satranç Çaycuma İlçe Birinciliği 03 Ocak 2027 tarihinde Barbaros Kutlutaş Ortaokulunda düzenlenecektir. Ayrıntılar yönergededir. YÖNERGE TURNUVA KAYIT HIZLI SATRANÇ KDZ. EREĞLİ İLÇE BİRİNCİLİĞİ 16 Oca"
+  },
+  {
+   "c": "TR",
+   "ulke": "Türkiye",
+   "bayrak": "tr",
+   "il": "Zonguldak",
    "name": "HIZLI SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ",
    "start": "2027-01-03",
    "end": "2027-01-03",
@@ -6457,7 +6415,7 @@
      "age": true
     }
    ],
-   "url": "https://zonguldak.tsf.org.tr/satranc-haberleri-ve-duyurulari",
+   "url": "http://www.zonguldak.tsf.org.tr/",
    "kaynak": "site",
    "kaynak_metin": "HIZLI SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ Satranç Haberleri HIZLI SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ Hızlı Satranç Çaycuma İlçe Birinciliği 02 Ocak 2027 Cumartesi günü Barbaros Kutlutaş Ortaokulunda düzenlenecektir. Ayrıntılar yönergede yer almaktadır. YÖNERGE TURNUVA KAYIT YILDIRIM SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ Yıldırım Satranç Çaycuma İlçe Birinciliği 03 Ocak 2027 tarihinde Barbaros Kutlutaş Ortaokulunda düzenlenecektir. Ayrıntılar yönergededir. YÖNERGE TURNUVA KAYIT HIZLI SATRANÇ KDZ. EREĞLİ İL"
   },
@@ -6477,7 +6435,7 @@
      "age": true
     }
    ],
-   "url": "https://zonguldak.tsf.org.tr/satranc-haberleri-ve-duyurulari",
+   "url": "http://www.zonguldak.tsf.org.tr/",
    "kaynak": "site",
    "kaynak_metin": "HIZLI SATRANÇ KDZ. EREĞLİ İLÇE BİRİNCİLİĞİ Satranç Haberleri HIZLI SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ Hızlı Satranç Çaycuma İlçe Birinciliği 02 Ocak 2027 Cumartesi günü Barbaros Kutlutaş Ortaokulunda düzenlenecektir. Ayrıntılar yönergede yer almaktadır. YÖNERGE TURNUVA KAYIT YILDIRIM SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ Yıldırım Satranç Çaycuma İlçe Birinciliği 03 Ocak 2027 tarihinde Barbaros Kutlutaş Ortaokulunda düzenlenecektir. Ayrıntılar yönergededir. YÖNERGE TURNUVA KAYIT HIZLI SATRANÇ KDZ. EREĞL"
   },
@@ -6497,7 +6455,7 @@
      "age": true
     }
    ],
-   "url": "https://zonguldak.tsf.org.tr/satranc-haberleri-ve-duyurulari",
+   "url": "http://www.zonguldak.tsf.org.tr/",
    "kaynak": "site",
    "kaynak_metin": "YILDIRIM SATRANÇ KDZ. EREĞLİ İLÇE BİRİNCİLİĞİ Satranç Haberleri HIZLI SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ Hızlı Satranç Çaycuma İlçe Birinciliği 02 Ocak 2027 Cumartesi günü Barbaros Kutlutaş Ortaokulunda düzenlenecektir. Ayrıntılar yönergede yer almaktadır. YÖNERGE TURNUVA KAYIT YILDIRIM SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ Yıldırım Satranç Çaycuma İlçe Birinciliği 03 Ocak 2027 tarihinde Barbaros Kutlutaş Ortaokulunda düzenlenecektir. Ayrıntılar yönergededir. YÖNERGE TURNUVA KAYIT HIZLI SATRANÇ KDZ. ER"
   }
